@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.rss_cache.json
+.rss_cache.json.tmp
+data.json.tmp
+.DS_Store
