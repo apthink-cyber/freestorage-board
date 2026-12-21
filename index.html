@@ -1,10 +1,13 @@
 <!DOCTYPE html>
-<html lang="ko" data-wide>
+<html lang="ko" data-wide data-theme="light">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<meta name="color-scheme" content="light">
+<meta name="color-scheme" content="light dark">
 <title>프리스토리지 3채널 · 파트너스</title>
+<script>
+(function(){try{var t=localStorage.getItem('ui_theme_mode');if(t!=='light'&&t!=='dark')t='light';document.documentElement.setAttribute('data-theme',t);}catch(e){document.documentElement.setAttribute('data-theme','light');}})();
+</script>
 <style>
   :root {
     --bg: #f2f0ea;
@@ -39,6 +42,38 @@
     --f-num: "Barlow Condensed", Pretendard, "Helvetica Neue", sans-serif;
     --f-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
   }
+
+  [data-theme="dark"] {
+    --bg: #0f1115;
+    --bg-line: rgba(255, 255, 255, 0.035);
+    --panel: #171a20;
+    --panel-2: #1d2129;
+    --ink: #ecebe5;
+    --ink-2: #b3b0a6;
+    --ink-3: #827f76;
+    --line: #2b303b;
+    --line-2: #3a4050;
+
+    --studio: #12141a;
+    --studio-2: #1c1f27;
+    --studio-line: #30343e;
+    --studio-ink: #f7f5ef;
+    --studio-dim: #9c9a93;
+
+    --red: #ff6b60;
+    --red-soft: rgba(255, 107, 96, 0.15);
+    --amber: #e0a43c;
+    --amber-soft: rgba(224, 164, 60, 0.16);
+    --blue: #7aa2ff;
+    --blue-soft: rgba(122, 162, 255, 0.15);
+    --green: #45c79a;
+    --green-soft: rgba(69, 199, 154, 0.15);
+
+    --shadow: 0 1px 2px rgba(0, 0, 0, 0.4), 0 8px 24px -18px rgba(0, 0, 0, 0.9);
+  }
+
+  html { color-scheme: light; }
+  html[data-theme="dark"] { color-scheme: dark; }
 
   * { box-sizing: border-box; }
 
@@ -128,6 +163,49 @@
   .refresh svg { width: 17px; height: 17px; }
   .refresh.spin svg { animation: spin 0.9s linear infinite; }
   @keyframes spin { to { transform: rotate(360deg); } }
+
+  .top-actions { display: flex; align-items: center; gap: 8px; flex: 0 0 auto; }
+
+  .theme-toggle {
+    display: inline-flex;
+    align-items: center;
+    gap: 2px;
+    height: 40px;
+    padding: 3px;
+    border-radius: 12px;
+    border: 1px solid var(--line);
+    background: var(--panel-2);
+    box-shadow: var(--shadow);
+    color: var(--ink-3);
+  }
+
+  .theme-toggle span {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 3px;
+    height: 32px;
+    padding: 0 9px;
+    border-radius: 9px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    line-height: 1;
+    white-space: nowrap;
+    transition: background 0.15s ease, color 0.15s ease;
+  }
+
+  html[data-theme="light"] .theme-toggle .tt-light { background: var(--panel); color: var(--ink); box-shadow: 0 1px 2px rgba(22, 22, 19, 0.12); }
+  html[data-theme="dark"] .theme-toggle .tt-dark { background: var(--panel); color: var(--ink); box-shadow: 0 1px 2px rgba(0, 0, 0, 0.5); }
+
+  @media (max-width: 400px) {
+    .theme-toggle span { padding: 0 7px; font-size: 10px; }
+  }
+  @media (max-width: 460px) {
+    .top { flex-wrap: wrap; }
+    .top > div:first-child { flex: 1 1 100%; }
+    .top-actions { margin-left: auto; }
+  }
 
   /* --------------------------------------------------------------- console */
 
@@ -1141,12 +1219,17 @@
       <div class="eyebrow">Studio control · @freestorage_kr</div>
       <h1>프리스토리지 <span>3채널 보드</span></h1>
     </div>
-    <button class="refresh" id="refreshBtn" aria-label="새로고침" title="새로고침">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M20.5 12a8.5 8.5 0 1 1-2.6-6.1"></path>
-        <path d="M20.5 4.5v4.6h-4.6"></path>
-      </svg>
-    </button>
+    <div class="top-actions">
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="라이트/다크 테마 전환" title="화이트/다크 테마 전환">
+        <span class="tt-light">☀️ 화이트</span><span class="tt-dark">🌙 다크</span>
+      </button>
+      <button class="refresh" id="refreshBtn" aria-label="새로고침" title="새로고침">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M20.5 12a8.5 8.5 0 1 1-2.6-6.1"></path>
+          <path d="M20.5 4.5v4.6h-4.6"></path>
+        </svg>
+      </button>
+    </div>
   </header>
 
   <section class="console" aria-label="채널 요약">
@@ -1963,6 +2046,22 @@
   } else {
     start();
   }
+})();
+</script>
+<script>
+(function () {
+  var KEY = "ui_theme_mode";
+  var root = document.documentElement;
+  var btn = document.getElementById("themeToggle");
+  if (!btn) return;
+  function sync() { btn.setAttribute("aria-pressed", root.getAttribute("data-theme") === "dark" ? "true" : "false"); }
+  sync();
+  btn.addEventListener("click", function () {
+    var next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+    root.setAttribute("data-theme", next);
+    try { localStorage.setItem(KEY, next); } catch (e) {}
+    sync();
+  });
 })();
 </script>
 </body>
