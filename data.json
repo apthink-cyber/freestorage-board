@@ -81,7 +81,10 @@
    "slot": "17:30",
    "link": "https://www.youtube.com/shorts/7aU81v0-jSg",
    "ep": "35",
-   "product": "쿠첸 전자레인지 다이얼식 20L, CMW-N201W (화이트)"
+   "product": "쿠첸 전자레인지 다이얼식 20L, CMW-N201W (화이트)",
+   "threads_url": "https://www.threads.com/@freestorage_kr/post/DhOqhORE8IX",
+   "threads_reply_url": "https://www.threads.com/@freestorage_kr/post/DhOqnFcE_LW",
+   "instagram_url": "https://www.instagram.com/reel/DhOq6BIBfiZ/"
   },
   {
    "id": "hWlH--dmcB8",
@@ -1039,10 +1042,10 @@
    "weekday": "일",
    "is_today": false,
    "yt_done": 4,
-   "th_done": 3,
-   "ig_done": 3,
-   "complete_slots": 3,
-   "missing": 8,
+   "th_done": 4,
+   "ig_done": 4,
+   "complete_slots": 4,
+   "missing": 6,
    "slots": [
     {
      "slot": "07:30",
@@ -1136,12 +1139,12 @@
       "id": "7aU81v0-jSg"
      },
      "th": {
-      "done": false,
-      "url": null
+      "done": true,
+      "url": "https://www.threads.com/@freestorage_kr/post/DhOqhORE8IX"
      },
      "ig": {
-      "done": false,
-      "url": null
+      "done": true,
+      "url": "https://www.instagram.com/reel/DhOq6BIBfiZ/"
      }
     },
     {
@@ -2839,8 +2842,8 @@
   "shorts_total": 44,
   "shorts_issue": 23,
   "shorts_coupang": 21,
-  "th_total": 45,
-  "ig_total": 36,
+  "th_total": 46,
+  "ig_total": 37,
   "today": "2026-12-22",
   "today_yt": 2,
   "today_th": 2,
@@ -2856,6 +2859,6 @@
   "deals_url": "https://apthink-cyber.github.io/deals/",
   "partners_id": "AF5328756",
   "target": 150000,
-  "generated_at": "2026-12-22T08:30:33+09:00"
+  "generated_at": "2026-12-22T08:37:28+09:00"
  }
 }
