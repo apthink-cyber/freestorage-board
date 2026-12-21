@@ -1,16 +1,24 @@
 {
  "shorts": [
   {
+   "id": "KUOwsyqPLa0",
+   "title": "현역병 대신 3년 기술부사관…전역 때 최대 1억, 60%는 내 돈",
+   "kind": "issue",
+   "published": "2026-12-21T11:08:45+00:00",
+   "date": "2026-12-21",
+   "slot": "20:00",
+   "link": "https://www.youtube.com/shorts/KUOwsyqPLa0"
+  },
+  {
    "id": "2N99cMqgjZU",
-   "title": "프리티케어 로봇청소기 물걸레 겸용 자율주행 강력흡입 자동충전 대용량, C2",
+   "title": "로봇청소기가 12만 원, 프리티케어 C2 물걸레 겸용이 골드박스인 이유",
    "kind": "coupang",
-   "published": "2026-12-21T16:25:00+09:00",
+   "published": "2026-12-21T07:25:42+00:00",
    "date": "2026-12-21",
    "slot": "17:30",
-   "link": "https://youtube.com/shorts/2N99cMqgjZU",
+   "link": "https://www.youtube.com/shorts/2N99cMqgjZU",
    "ep": "36",
    "product": "프리티케어 로봇청소기 물걸레 겸용 자율주행 강력흡입 자동충전 대용량, C2",
-   "approx": true,
    "threads_url": "https://www.threads.com/@freestorage_kr/post/DhM8YLOE-RV",
    "threads_reply_url": "https://www.threads.com/@freestorage_kr/post/DhM8cKCk0JN",
    "instagram_url": "https://www.instagram.com/p/DhM80qOhCko/"
@@ -177,23 +185,25 @@
    "id": "xMIbaZXQzio",
    "title": "서울 집값 3주째 내렸는데…토허제 6개월 더 연장한 이유",
    "kind": "issue",
-   "published": "2026-12-18T05:41:24+00:00",
+   "published": "2026-12-18T14:30:00+09:00",
    "date": "2026-12-18",
    "slot": "14:30",
-   "link": "https://www.youtube.com/shorts/xMIbaZXQzio",
+   "link": "https://youtube.com/shorts/xMIbaZXQzio",
+   "approx": true,
    "threads_url": "https://www.threads.com/@freestorage_kr/post/DhFBzGQE_N3",
    "instagram_url": "https://www.instagram.com/reel/DhFCXokhJC2/"
   },
   {
    "id": "OPN3Lck-gdc",
-   "title": "빨래는 깨끗한데 냄새가 나는 이유, 세탁조 세정제 3개 10,410원",
+   "title": "유한락스 멀티액션 세탁조 세정제 500ml × 3개 (일반·드럼 겸용)",
    "kind": "coupang",
-   "published": "2026-12-18T02:15:32+00:00",
+   "published": "2026-12-18T11:15:00+09:00",
    "date": "2026-12-18",
    "slot": "11:00",
-   "link": "https://www.youtube.com/shorts/OPN3Lck-gdc",
+   "link": "https://youtube.com/shorts/OPN3Lck-gdc",
    "ep": "29",
    "product": "유한락스 멀티액션 세탁조 세정제 500ml × 3개 (일반·드럼 겸용)",
+   "approx": true,
    "threads_url": "https://www.threads.com/@freestorage_kr/post/DhErFqTE83K",
    "threads_reply_url": "https://www.threads.com/@freestorage_kr/post/DhErIsek0Xy",
    "instagram_url": "https://www.instagram.com/p/DhErsMNPk2N/"
@@ -602,8 +612,8 @@
    },
    "yt": {
     "done": true,
-    "url": "https://youtube.com/shorts/2N99cMqgjZU",
-    "title": "프리티케어 로봇청소기 물걸레 겸용 자율주행 강력흡입 자동충전 대용량, C2",
+    "url": "https://www.youtube.com/shorts/2N99cMqgjZU",
+    "title": "로봇청소기가 12만 원, 프리티케어 C2 물걸레 겸용이 골드박스인 이유",
     "ep": "36"
    },
    "th": {
@@ -625,9 +635,9 @@
     "ig": "20:12"
    },
    "yt": {
-    "done": false,
-    "url": null,
-    "title": null,
+    "done": true,
+    "url": "https://www.youtube.com/shorts/KUOwsyqPLa0",
+    "title": "현역병 대신 3년 기술부사관…전역 때 최대 1억, 60%는 내 돈",
     "ep": null
    },
    "th": {
@@ -1156,19 +1166,19 @@
   "source": "사용자 캡처(12-19, ~12/18 집계)"
  },
  "summary": {
-  "shorts_total": 41,
-  "shorts_issue": 21,
+  "shorts_total": 42,
+  "shorts_issue": 22,
   "shorts_coupang": 20,
   "th_total": 42,
   "ig_total": 33,
   "today": "2026-12-21",
-  "today_yt": 3,
+  "today_yt": 4,
   "today_th": 3,
   "today_ig": 3,
   "deals_count": 36,
   "deals_latest": 36,
   "deals_updated": "2026-12-21",
-  "last_published": "2026-12-21T16:25:00+09:00",
+  "last_published": "2026-12-21T11:08:45+00:00",
   "channel": "프리스토리지",
   "channel_url": "https://www.youtube.com/@프리스토리지",
   "threads_url": "https://www.threads.com/@freestorage_kr",
@@ -1176,6 +1186,6 @@
   "deals_url": "https://apthink-cyber.github.io/deals/",
   "partners_id": "AF5328756",
   "target": 150000,
-  "generated_at": "2026-12-21T16:34:22+09:00"
+  "generated_at": "2026-12-21T20:11:04+09:00"
  }
 }
