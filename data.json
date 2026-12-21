@@ -1,6 +1,20 @@
 {
  "shorts": [
   {
+   "id": "bEBHfI2OyGQ",
+   "title": "발 시린 겨울 출근길, 르무통 버디 메리노울 운동화가 11만 원인 이유",
+   "kind": "coupang",
+   "published": "2026-12-21T22:18:00+00:00",
+   "date": "2026-12-22",
+   "slot": "11:00",
+   "link": "https://www.youtube.com/shorts/bEBHfI2OyGQ",
+   "ep": "38",
+   "product": "르무통 버디 발 편한 메리노울 운동화",
+   "threads_url": "https://www.threads.com/@freestorage_kr/post/DhOicuik8ss",
+   "threads_reply_url": "https://www.threads.com/@freestorage_kr/post/DhOihHSE7Ri",
+   "instagram_url": "https://www.instagram.com/reel/DhOi2visfbw/"
+  },
+  {
    "id": "KUOwsyqPLa0",
    "title": "현역병 대신 3년 기술부사관…전역 때 최대 1억, 60%는 내 돈",
    "kind": "issue",
@@ -171,14 +185,15 @@
   },
   {
    "id": "k5xcBrXWEBo",
-   "title": "린스까지 따로 샀다면, 한 알에 세제·효소·린스 다 든 식기세척기 세제 22,900원",
+   "title": "자연퐁 스팀워시 식기세척기용 세제 베이킹소다 55입 × 2개 (총 110알)",
    "kind": "coupang",
-   "published": "2026-12-18T08:43:09+00:00",
+   "published": "2026-12-18T17:43:00+09:00",
    "date": "2026-12-18",
    "slot": "17:30",
-   "link": "https://www.youtube.com/shorts/k5xcBrXWEBo",
+   "link": "https://youtube.com/shorts/k5xcBrXWEBo",
    "ep": "30",
    "product": "자연퐁 스팀워시 식기세척기용 세제 베이킹소다 55입 × 2개 (총 110알)",
+   "approx": true,
    "threads_url": "https://www.threads.com/@freestorage_kr/post/DhFXwLWE-0T",
    "threads_reply_url": "https://www.threads.com/@freestorage_kr/post/DhFXyYmkxQN",
    "instagram_url": "https://www.instagram.com/p/DhFYTmwsmFZ/"
@@ -541,18 +556,18 @@
     "ig": "07:42"
    },
    "yt": {
-    "done": true,
-    "url": "https://www.youtube.com/shorts/2-_wdTmTS8M",
-    "title": "딸기 값 한 달 새 42% 뚝…애호박은 62% 껑충인 진짜 이유",
+    "done": false,
+    "url": null,
+    "title": null,
     "ep": null
    },
    "th": {
-    "done": true,
-    "url": "https://www.threads.com/@freestorage_kr/post/DhMAKlhkwzH"
+    "done": false,
+    "url": null
    },
    "ig": {
-    "done": true,
-    "url": "https://www.instagram.com/reel/DhMA1n3PV8x/"
+    "done": false,
+    "url": null
    }
   },
   {
@@ -563,6 +578,30 @@
     "yt": "11:00",
     "th": "11:20",
     "ig": "11:24"
+   },
+   "yt": {
+    "done": true,
+    "url": "https://www.youtube.com/shorts/bEBHfI2OyGQ",
+    "title": "발 시린 겨울 출근길, 르무통 버디 메리노울 운동화가 11만 원인 이유",
+    "ep": "38"
+   },
+   "th": {
+    "done": true,
+    "url": "https://www.threads.com/@freestorage_kr/post/DhOicuik8ss"
+   },
+   "ig": {
+    "done": true,
+    "url": "https://www.instagram.com/reel/DhOi2visfbw/"
+   }
+  },
+  {
+   "slot": "14:30",
+   "kind": "issue",
+   "label": "오후 이슈",
+   "times": {
+    "yt": "14:30",
+    "th": "14:38",
+    "ig": "14:42"
    },
    "yt": {
     "done": false,
@@ -580,30 +619,6 @@
    }
   },
   {
-   "slot": "14:30",
-   "kind": "issue",
-   "label": "오후 이슈",
-   "times": {
-    "yt": "14:30",
-    "th": "14:38",
-    "ig": "14:42"
-   },
-   "yt": {
-    "done": true,
-    "url": "https://www.youtube.com/shorts/3Y9Rem86mu0",
-    "title": "AI에 주식 맡겼더니 36% 손실…4개 중 유일하게 수익 낸 이유",
-    "ep": null
-   },
-   "th": {
-    "done": true,
-    "url": "https://www.threads.com/@freestorage_kr/post/DhMwcrJk0V9"
-   },
-   "ig": {
-    "done": true,
-    "url": "https://www.instagram.com/p/DhMwwEihm_B/"
-   }
-  },
-  {
    "slot": "17:30",
    "kind": "coupang",
    "label": "저녁 쿠팡",
@@ -613,18 +628,18 @@
     "ig": "17:54"
    },
    "yt": {
-    "done": true,
-    "url": "https://www.youtube.com/shorts/2N99cMqgjZU",
-    "title": "로봇청소기가 12만 원, 프리티케어 C2 물걸레 겸용이 골드박스인 이유",
-    "ep": "36"
+    "done": false,
+    "url": null,
+    "title": null,
+    "ep": null
    },
    "th": {
-    "done": true,
-    "url": "https://www.threads.com/@freestorage_kr/post/DhM8YLOE-RV"
+    "done": false,
+    "url": null
    },
    "ig": {
-    "done": true,
-    "url": "https://www.instagram.com/p/DhM80qOhCko/"
+    "done": false,
+    "url": null
    }
   },
   {
@@ -637,18 +652,18 @@
     "ig": "20:12"
    },
    "yt": {
-    "done": true,
-    "url": "https://www.youtube.com/shorts/KUOwsyqPLa0",
-    "title": "현역병 대신 3년 기술부사관…전역 때 최대 1억, 60%는 내 돈",
+    "done": false,
+    "url": null,
+    "title": null,
     "ep": null
    },
    "th": {
-    "done": true,
-    "url": "https://www.threads.com/@freestorage_kr/post/DhNWMVVk1mI"
+    "done": false,
+    "url": null
    },
    "ig": {
-    "done": true,
-    "url": "https://www.instagram.com/p/DhNWh3MhKQn/"
+    "done": false,
+    "url": null
    }
   },
   {
@@ -677,6 +692,19 @@
   }
  ],
  "deals": [
+  {
+   "id": 38,
+   "name": "르무통 버디 발 편한 메리노울 운동화",
+   "point": "메리노울 운동화, 골드박스 111,900원",
+   "category": "생활·패션",
+   "price": 111900,
+   "listPrice": 149000,
+   "discount": 24,
+   "url": "https://link.coupang.com/a/jFSdkT4T0K",
+   "updated": "2026-12-21",
+   "reason": "겨울 출근길과 일상 산책에 발이 시릴 때 신기 좋은 메리노울 운동화입니다. 안감은 울 65%·폴리에스터 35%, 겉감은 울 73%·폴리에스터 27%의 메리노울 소재에 굽높이 4cm의 두툼한 화이트 아웃솔, 넉넉한 발등 공간과 굵은 신발끈이 특징입니다. 12월 21일 오",
+   "image": "images/p38.jpg"
+  },
   {
    "id": 36,
    "name": "프리티케어 로봇청소기 물걸레 겸용 자율주행 강력흡입 자동충전 대용량, C2",
@@ -1063,7 +1091,7 @@
    "listPrice": 17800,
    "discount": 38,
    "url": "https://link.coupang.com/a/jiRw4AFvHg",
-   "updated": "2026-12-21",
+   "updated": "2026-12-22",
    "reason": "김장철 할머니·엄마 조끼로 인기, 꽃무늬 누빔에 무료배송 10,900원(38% 할인) — 상품평 799개 평점 4.5",
    "image": "images/p7.jpg"
   },
@@ -1076,7 +1104,7 @@
    "listPrice": null,
    "discount": 31,
    "url": "https://link.coupang.com/a/jhWPexWT4m",
-   "updated": "2026-12-21",
+   "updated": "2026-12-22",
    "reason": "선 없이 책상에 두는 충전식 500ml 가습기, 듀얼 분사에 무드등까지 2만 원대",
    "image": "images/p6.jpg"
   },
@@ -1089,7 +1117,7 @@
    "listPrice": 28500,
    "discount": 41,
    "url": "https://link.coupang.com/a/jgeYrAvo3E",
-   "updated": "2026-12-21",
+   "updated": "2026-12-22",
    "reason": "모니터 위에 얹기만 하면 화면 반사 없이 책상만 밝히는 1만 원대 눈편한 조명",
    "image": "images/p5.jpg"
   },
@@ -1102,7 +1130,7 @@
    "listPrice": 22500,
    "discount": 28,
    "url": "https://link.coupang.com/a/jfAE5cr86m",
-   "updated": "2026-12-21",
+   "updated": "2026-12-22",
    "reason": "C타입 포트 부족할 때 HDMI·USB 한 번에 해결하는 5포트 허브",
    "image": "images/p4.jpg"
   },
@@ -1115,7 +1143,7 @@
    "listPrice": 32000,
    "discount": 15,
    "url": "https://link.coupang.com/a/jfADC6vWoK",
-   "updated": "2026-12-21",
+   "updated": "2026-12-22",
    "reason": "오래 마우스 잡아도 손목 편한 저소음 충전식 버티컬 마우스",
    "image": "images/p3.jpg"
   },
@@ -1128,7 +1156,7 @@
    "listPrice": null,
    "discount": null,
    "url": "https://link.coupang.com/a/jfACk4qBpY",
-   "updated": "2026-12-21",
+   "updated": "2026-12-22",
    "reason": "노트북·폰·워치 한 번에 65W 초고속 충전, 책상 위 선 정리 끝",
    "image": "images/p2.jpg"
   },
@@ -1141,7 +1169,7 @@
    "listPrice": null,
    "discount": null,
    "url": "https://link.coupang.com/a/jfAAUo3fiu",
-   "updated": "2026-12-21",
+   "updated": "2026-12-22",
    "reason": "목·어깨 뻐근할 때 시선 높이 딱 잡아 주는 1만 원대 국민 거치대",
    "image": "images/p1.jpg"
   }
@@ -1168,19 +1196,19 @@
   "source": "사용자 캡처(12-19, ~12/18 집계)"
  },
  "summary": {
-  "shorts_total": 42,
+  "shorts_total": 43,
   "shorts_issue": 22,
-  "shorts_coupang": 20,
-  "th_total": 43,
-  "ig_total": 34,
-  "today": "2026-12-21",
-  "today_yt": 4,
-  "today_th": 4,
-  "today_ig": 4,
-  "deals_count": 36,
-  "deals_latest": 36,
-  "deals_updated": "2026-12-21",
-  "last_published": "2026-12-21T11:08:45+00:00",
+  "shorts_coupang": 21,
+  "th_total": 44,
+  "ig_total": 35,
+  "today": "2026-12-22",
+  "today_yt": 1,
+  "today_th": 1,
+  "today_ig": 1,
+  "deals_count": 37,
+  "deals_latest": 38,
+  "deals_updated": "2026-12-22",
+  "last_published": "2026-12-21T22:18:00+00:00",
   "channel": "프리스토리지",
   "channel_url": "https://www.youtube.com/@프리스토리지",
   "threads_url": "https://www.threads.com/@freestorage_kr",
@@ -1188,6 +1216,6 @@
   "deals_url": "https://apthink-cyber.github.io/deals/",
   "partners_id": "AF5328756",
   "target": 150000,
-  "generated_at": "2026-12-21T20:20:22+09:00"
+  "generated_at": "2026-12-22T07:27:00+09:00"
  }
 }
