@@ -1,6 +1,21 @@
 {
  "shorts": [
   {
+   "id": "2N99cMqgjZU",
+   "title": "프리티케어 로봇청소기 물걸레 겸용 자율주행 강력흡입 자동충전 대용량, C2",
+   "kind": "coupang",
+   "published": "2026-12-21T16:25:00+09:00",
+   "date": "2026-12-21",
+   "slot": "17:30",
+   "link": "https://youtube.com/shorts/2N99cMqgjZU",
+   "ep": "36",
+   "product": "프리티케어 로봇청소기 물걸레 겸용 자율주행 강력흡입 자동충전 대용량, C2",
+   "approx": true,
+   "threads_url": "https://www.threads.com/@freestorage_kr/post/DhM8YLOE-RV",
+   "threads_reply_url": "https://www.threads.com/@freestorage_kr/post/DhM8cKCk0JN",
+   "instagram_url": "https://www.instagram.com/p/DhM80qOhCko/"
+  },
+  {
    "id": "3Y9Rem86mu0",
    "title": "AI에 주식 맡겼더니 36% 손실…4개 중 유일하게 수익 낸 이유",
    "kind": "issue",
@@ -586,18 +601,18 @@
     "ig": "17:54"
    },
    "yt": {
-    "done": false,
-    "url": null,
-    "title": null,
-    "ep": null
+    "done": true,
+    "url": "https://youtube.com/shorts/2N99cMqgjZU",
+    "title": "프리티케어 로봇청소기 물걸레 겸용 자율주행 강력흡입 자동충전 대용량, C2",
+    "ep": "36"
    },
    "th": {
-    "done": false,
-    "url": null
+    "done": true,
+    "url": "https://www.threads.com/@freestorage_kr/post/DhM8YLOE-RV"
    },
    "ig": {
-    "done": false,
-    "url": null
+    "done": true,
+    "url": "https://www.instagram.com/p/DhM80qOhCko/"
    }
   },
   {
@@ -650,6 +665,19 @@
   }
  ],
  "deals": [
+  {
+   "id": 36,
+   "name": "프리티케어 로봇청소기 물걸레 겸용 자율주행 강력흡입 자동충전 대용량, C2",
+   "point": "10만 원대 물걸레 로봇청소기, 골드박스 121,900원",
+   "category": "생활·가전",
+   "price": 121900,
+   "listPrice": 199900,
+   "discount": 39,
+   "url": "https://link.coupang.com/a/jEQmeTT1Qy",
+   "updated": "2026-12-21",
+   "reason": "흡입과 물걸레를 한 대로 겸하는 가정용 로봇청소기 C2입니다. 자동 물분사·사이드 브러시·자율주행·자동충전 복귀·리모컨·스마트폰 앱 조작을 지원합니다. 12월 21일 오늘의 골드박스 특가로 정가 199,900원 표기 기준 39% 할인한 121,900원(와우회원 115,",
+   "image": "images/p36.jpg"
+  },
   {
    "id": 35,
    "name": "쿠첸 전자레인지 다이얼식 20L, CMW-N201W",
@@ -1023,7 +1051,7 @@
    "listPrice": 17800,
    "discount": 38,
    "url": "https://link.coupang.com/a/jiRw4AFvHg",
-   "updated": "2026-12-20",
+   "updated": "2026-12-21",
    "reason": "김장철 할머니·엄마 조끼로 인기, 꽃무늬 누빔에 무료배송 10,900원(38% 할인) — 상품평 799개 평점 4.5",
    "image": "images/p7.jpg"
   },
@@ -1036,7 +1064,7 @@
    "listPrice": null,
    "discount": 31,
    "url": "https://link.coupang.com/a/jhWPexWT4m",
-   "updated": "2026-12-20",
+   "updated": "2026-12-21",
    "reason": "선 없이 책상에 두는 충전식 500ml 가습기, 듀얼 분사에 무드등까지 2만 원대",
    "image": "images/p6.jpg"
   },
@@ -1049,7 +1077,7 @@
    "listPrice": 28500,
    "discount": 41,
    "url": "https://link.coupang.com/a/jgeYrAvo3E",
-   "updated": "2026-12-20",
+   "updated": "2026-12-21",
    "reason": "모니터 위에 얹기만 하면 화면 반사 없이 책상만 밝히는 1만 원대 눈편한 조명",
    "image": "images/p5.jpg"
   },
@@ -1062,7 +1090,7 @@
    "listPrice": 22500,
    "discount": 28,
    "url": "https://link.coupang.com/a/jfAE5cr86m",
-   "updated": "2026-12-20",
+   "updated": "2026-12-21",
    "reason": "C타입 포트 부족할 때 HDMI·USB 한 번에 해결하는 5포트 허브",
    "image": "images/p4.jpg"
   },
@@ -1075,7 +1103,7 @@
    "listPrice": 32000,
    "discount": 15,
    "url": "https://link.coupang.com/a/jfADC6vWoK",
-   "updated": "2026-12-20",
+   "updated": "2026-12-21",
    "reason": "오래 마우스 잡아도 손목 편한 저소음 충전식 버티컬 마우스",
    "image": "images/p3.jpg"
   },
@@ -1088,7 +1116,7 @@
    "listPrice": null,
    "discount": null,
    "url": "https://link.coupang.com/a/jfACk4qBpY",
-   "updated": "2026-12-20",
+   "updated": "2026-12-21",
    "reason": "노트북·폰·워치 한 번에 65W 초고속 충전, 책상 위 선 정리 끝",
    "image": "images/p2.jpg"
   },
@@ -1101,7 +1129,7 @@
    "listPrice": null,
    "discount": null,
    "url": "https://link.coupang.com/a/jfAAUo3fiu",
-   "updated": "2026-12-20",
+   "updated": "2026-12-21",
    "reason": "목·어깨 뻐근할 때 시선 높이 딱 잡아 주는 1만 원대 국민 거치대",
    "image": "images/p1.jpg"
   }
@@ -1128,19 +1156,19 @@
   "source": "사용자 캡처(12-19, ~12/18 집계)"
  },
  "summary": {
-  "shorts_total": 40,
+  "shorts_total": 41,
   "shorts_issue": 21,
-  "shorts_coupang": 19,
-  "th_total": 41,
-  "ig_total": 32,
+  "shorts_coupang": 20,
+  "th_total": 42,
+  "ig_total": 33,
   "today": "2026-12-21",
-  "today_yt": 2,
-  "today_th": 2,
-  "today_ig": 2,
-  "deals_count": 35,
-  "deals_latest": 35,
-  "deals_updated": "2026-12-20",
-  "last_published": "2026-12-21T05:39:06+00:00",
+  "today_yt": 3,
+  "today_th": 3,
+  "today_ig": 3,
+  "deals_count": 36,
+  "deals_latest": 36,
+  "deals_updated": "2026-12-21",
+  "last_published": "2026-12-21T16:25:00+09:00",
   "channel": "프리스토리지",
   "channel_url": "https://www.youtube.com/@프리스토리지",
   "threads_url": "https://www.threads.com/@freestorage_kr",
@@ -1148,6 +1176,6 @@
   "deals_url": "https://apthink-cyber.github.io/deals/",
   "partners_id": "AF5328756",
   "target": 150000,
-  "generated_at": "2026-12-21T14:49:11+09:00"
+  "generated_at": "2026-12-21T16:34:22+09:00"
  }
 }
