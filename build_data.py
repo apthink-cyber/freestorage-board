@@ -531,31 +531,100 @@ def _build_shorts_and_social(ws, rss):
     return shorts, th_rows, ig_rows
 
 
-def _today_matrix(shorts, th_rows, ig_rows, now=None):
-    today = (now or datetime.now(KST)).astimezone(KST).strftime("%Y-%m-%d")
-    yt_by_slot = {}
-    for s in shorts:
-        if s.get("date") == today and s.get("slot") and s["slot"] not in yt_by_slot:
-            yt_by_slot[s["slot"]] = s
-    th_by_slot = {r["slot"]: r for r in th_rows if r.get("date") == today and r.get("slot")}
-    ig_by_slot = {r["slot"]: r for r in ig_rows if r.get("date") == today and r.get("slot")}
+WEEKDAYS_KO = ["월", "화", "수", "목", "금", "토", "일"]
 
-    matrix = []
-    for meta in SLOTS_META:
-        sl = meta["slot"]
-        yt = yt_by_slot.get(sl)
-        th = th_by_slot.get(sl)
-        ig = ig_by_slot.get(sl)
-        matrix.append({
-            "slot": sl,
-            "kind": meta["kind"],
-            "label": meta["label"],
-            "times": {"yt": meta["yt"], "th": meta["th"], "ig": meta["ig"]},
-            "yt": {"done": bool(yt), "url": yt["link"] if yt else None, "title": yt["title"] if yt else None, "ep": yt.get("ep") if yt else None},
-            "th": {"done": bool(th), "url": th["url"] if th else None},
-            "ig": {"done": bool(ig), "url": ig["url"] if ig else None},
+
+def _weekday_ko(date):
+    try:
+        return WEEKDAYS_KO[datetime.strptime(date, "%Y-%m-%d").weekday()]
+    except Exception:
+        return ""
+
+
+def _daily_matrix(shorts, th_rows, ig_rows, now=None):
+    """모든 날짜(최신순)별 6개 회차 × YT/TH/IG 발행 현황을 만든다."""
+    today = (now or datetime.now(KST)).astimezone(KST).strftime("%Y-%m-%d")
+
+    dates = {today}
+    for s in shorts:
+        if s.get("date"):
+            dates.add(s["date"])
+    for r in th_rows + ig_rows:
+        if r.get("date"):
+            dates.add(r["date"])
+    dates = sorted((d for d in dates if re.fullmatch(r"\d{4}-\d{2}-\d{2}", d)), reverse=True)
+
+    yt_by = {}
+    for s in shorts:
+        if s.get("date") and s.get("slot"):
+            yt_by.setdefault((s["date"], s["slot"]), s)
+    th_by = {}
+    for r in th_rows:
+        if r.get("date") and r.get("slot"):
+            th_by.setdefault((r["date"], r["slot"]), r)
+    ig_by = {}
+    for r in ig_rows:
+        if r.get("date") and r.get("slot"):
+            ig_by.setdefault((r["date"], r["slot"]), r)
+
+    daily = []
+    for d in dates:
+        matrix = []
+        yt_done = th_done = ig_done = complete_slots = 0
+        for meta in SLOTS_META:
+            sl = meta["slot"]
+            yt = yt_by.get((d, sl))
+            th = th_by.get((d, sl))
+            ig = ig_by.get((d, sl))
+            # 쇼츠에 매칭된 링크를 우선하고, 없으면 같은 날짜·회차의 소셜 기록을 쓴다.
+            th_url = (yt.get("threads_url") if yt else None) or (th.get("url") if th else None)
+            ig_url = (yt.get("instagram_url") if yt else None) or (ig.get("url") if ig else None)
+            yt_obj = {
+                "done": bool(yt),
+                "url": yt["link"] if yt else None,
+                "title": yt["title"] if yt else None,
+                "ep": yt.get("ep") if yt else None,
+                "id": yt["id"] if yt else None,
+            }
+            th_obj = {"done": bool(th_url), "url": th_url}
+            ig_obj = {"done": bool(ig_url), "url": ig_url}
+            if yt_obj["done"]:
+                yt_done += 1
+            if th_obj["done"]:
+                th_done += 1
+            if ig_obj["done"]:
+                ig_done += 1
+            if yt_obj["done"] and th_obj["done"] and ig_obj["done"]:
+                complete_slots += 1
+            matrix.append({
+                "slot": sl,
+                "kind": meta["kind"],
+                "label": meta["label"],
+                "times": {"yt": meta["yt"], "th": meta["th"], "ig": meta["ig"]},
+                "yt": yt_obj,
+                "th": th_obj,
+                "ig": ig_obj,
+            })
+        daily.append({
+            "date": d,
+            "weekday": _weekday_ko(d),
+            "is_today": d == today,
+            "yt_done": yt_done,
+            "th_done": th_done,
+            "ig_done": ig_done,
+            "complete_slots": complete_slots,
+            "missing": 18 - (yt_done + th_done + ig_done),
+            "slots": matrix,
         })
-    return today, matrix
+    return today, daily
+
+
+def _today_matrix(shorts, th_rows, ig_rows, now=None):
+    today, daily = _daily_matrix(shorts, th_rows, ig_rows, now=now)
+    for entry in daily:
+        if entry["date"] == today:
+            return today, entry["slots"]
+    return today, []
 
 
 def _partners_snapshot(out_dir):
@@ -583,13 +652,15 @@ def build_payload(ws, out_dir, rss):
     deals, deals_updated = _products(
         os.path.join(ws, "deals", "products.json"), os.path.join(ws, "deals", "images")
     )
-    today, matrix = _today_matrix(shorts, th_rows, ig_rows)
+    today, daily = _daily_matrix(shorts, th_rows, ig_rows)
+    today_entry = next((e for e in daily if e["date"] == today), None)
+    matrix = today_entry["slots"] if today_entry else []
 
     issue = sum(1 for s in shorts if s["kind"] == "issue")
     coupang = sum(1 for s in shorts if s["kind"] == "coupang")
-    today_yt = sum(1 for m in matrix if m["yt"]["done"])
-    today_th = sum(1 for m in matrix if m["th"]["done"])
-    today_ig = sum(1 for m in matrix if m["ig"]["done"])
+    today_yt = today_entry["yt_done"] if today_entry else 0
+    today_th = today_entry["th_done"] if today_entry else 0
+    today_ig = today_entry["ig_done"] if today_entry else 0
 
     summary = {
         "shorts_total": len(shorts),
@@ -617,6 +688,7 @@ def build_payload(ws, out_dir, rss):
     return {
         "shorts": shorts,
         "today_matrix": matrix,
+        "daily_status": daily,
         "deals": deals,
         "schedule": SCHEDULE,
         "partners": _partners_snapshot(out_dir),
@@ -669,6 +741,9 @@ def main(argv=None):
     print("shorts    : %d (issue %d / coupang %d) · threads %d · instagram %d" % (
         s["shorts_total"], s["shorts_issue"], s["shorts_coupang"], s["th_total"], s["ig_total"]))
     print("today     : %s · YT %d/6 · TH %d/6 · IG %d/6" % (s["today"], s["today_yt"], s["today_th"], s["today_ig"]))
+    for e in payload.get("daily_status", []):
+        print("daily     : %s (%s) · YT %d/6 · TH %d/6 · IG %d/6%s" % (
+            e["date"], e["weekday"], e["yt_done"], e["th_done"], e["ig_done"], " · today" if e["is_today"] else ""))
     print("deals     : %d (latest #%s, updated %s) · images %d" % (s["deals_count"], s["deals_latest"], s["deals_updated"], n_img))
     print("data.json : %s (%d bytes)" % (data_path, os.path.getsize(data_path)))
     return 0

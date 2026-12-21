@@ -1082,8 +1082,109 @@
     gap: 8px;
     margin-bottom: 8px;
   }
-  .matrix-head h2 { font-size: 12.5px; font-weight: 750; letter-spacing: -0.01em; }
-  .matrix-head span { font-family: var(--f-mono); font-size: 10px; color: var(--ink-3); }
+  .matrix-head h2 {
+    font-size: 12.5px;
+    font-weight: 750;
+    letter-spacing: -0.01em;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    min-width: 0;
+  }
+  .matrix-head > span { font-family: var(--f-mono); font-size: 10px; color: var(--ink-3); white-space: nowrap; }
+  .mx-badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 1px 6px;
+    border-radius: 99px;
+    background: var(--green-soft);
+    color: var(--green);
+    font-size: 9.5px;
+    font-weight: 750;
+    letter-spacing: 0;
+    line-height: 1.45;
+  }
+  .mx-badge[hidden] { display: none; }
+  .mx-nav {
+    display: grid;
+    grid-template-columns: 34px minmax(0, 1fr) 34px;
+    align-items: center;
+    gap: 6px;
+    margin: 2px 0 7px;
+  }
+  .mx-arrow {
+    display: grid;
+    place-items: center;
+    height: 32px;
+    border-radius: 9px;
+    border: 1px solid var(--line);
+    background: var(--panel-2);
+    color: var(--ink-2);
+    font-size: 11px;
+    line-height: 1;
+  }
+  .mx-arrow:active:not(:disabled) { background: var(--line); }
+  .mx-arrow:disabled { opacity: 0.3; cursor: default; }
+  .mx-cd {
+    display: flex;
+    align-items: baseline;
+    justify-content: center;
+    gap: 6px;
+    min-width: 0;
+  }
+  .mx-cd b {
+    font-family: var(--f-num);
+    font-size: 20px;
+    font-weight: 600;
+    letter-spacing: 0.01em;
+    line-height: 1;
+    font-variant-numeric: tabular-nums;
+    color: var(--ink);
+  }
+  .mx-cd span { font-size: 10.5px; font-weight: 650; color: var(--ink-3); }
+  .mx-dates {
+    display: flex;
+    gap: 5px;
+    overflow-x: auto;
+    padding: 1px 0 8px;
+    scrollbar-width: none;
+    min-width: 0;
+  }
+  .mx-dates::-webkit-scrollbar { display: none; }
+  .mx-dchip {
+    flex: 0 0 auto;
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 5px 9px;
+    border-radius: 99px;
+    border: 1px solid var(--line);
+    background: var(--panel-2);
+    color: var(--ink-2);
+    font-family: var(--f-mono);
+    font-size: 10px;
+    font-weight: 700;
+    line-height: 1.2;
+    white-space: nowrap;
+  }
+  .mx-dchip .mx-dot {
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background: var(--line-2);
+    flex: 0 0 auto;
+  }
+  .mx-dchip.miss { border-color: var(--amber); color: var(--amber); }
+  .mx-dchip.miss .mx-dot { background: #f5ac26; box-shadow: 0 0 0 2px var(--amber-soft); }
+  .mx-dchip.clean .mx-dot { background: var(--green); }
+  .mx-dchip.today .mx-dot { background: var(--blue); }
+  .mx-dchip[aria-pressed="true"] {
+    background: var(--ink);
+    border-color: var(--ink);
+    color: var(--bg);
+  }
+  .mx-dchip[aria-pressed="true"] .mx-dot { background: var(--bg); box-shadow: none; }
+  .mx-dchip[aria-pressed="true"].miss .mx-dot { background: #f5ac26; }
   .matrix-grid {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -1121,7 +1222,7 @@
     min-height: 30px;
     text-align: center;
     font-family: var(--f-mono);
-    font-size: 10.5px;
+    font-size: 9.5px;
     font-weight: 700;
     padding: 4px 0;
     border-radius: 6px;
@@ -1129,12 +1230,22 @@
     color: var(--ink-3);
     background: transparent;
     text-decoration: none;
+    white-space: nowrap;
+    letter-spacing: -0.02em;
   }
   .mx-p.on { border-style: solid; cursor: pointer; }
   .mx-p.on:active { opacity: 0.7; }
   .mx-p.yt.on { background: var(--red-soft); border-color: transparent; color: var(--red); }
   .mx-p.th.on { background: var(--blue-soft); border-color: transparent; color: var(--blue); }
   .mx-p.ig.on { background: var(--amber-soft); border-color: transparent; color: var(--amber); }
+  .mx-slot.partial { border-color: var(--amber); }
+  .mx-slot.has-yt { cursor: pointer; }
+  .mx-slot.has-yt:active { opacity: 0.85; }
+  .cue.flash { animation: cueflash 1.5s ease; }
+  @keyframes cueflash {
+    0%, 100% { box-shadow: var(--shadow); }
+    12%, 60% { box-shadow: 0 0 0 2px var(--blue), var(--shadow); }
+  }
 
   .ch-links {
     display: flex;
@@ -1305,9 +1416,15 @@
     <section class="panel" id="panel-feed" role="tabpanel" aria-labelledby="tab-feed">
       <div class="matrix-box">
         <div class="matrix-head">
-          <h2>오늘 3채널 발행 현황</h2>
+          <h2>3채널 발행 현황<span class="mx-badge" id="mxTodayBadge">오늘</span></h2>
           <span id="mxDate">YT · TH · IG</span>
         </div>
+        <div class="mx-nav">
+          <button class="mx-arrow" id="mxPrev" type="button" aria-label="이전 날">◀</button>
+          <div class="mx-cd"><b id="mxCurDate">--</b><span id="mxCurRel"></span></div>
+          <button class="mx-arrow" id="mxNext" type="button" aria-label="다음 날">▶</button>
+        </div>
+        <div class="mx-dates" id="mxDates" role="group" aria-label="날짜 선택"></div>
         <div class="matrix-grid" id="todayMatrix"></div>
       </div>
       <div class="chips" id="feedChips" role="group" aria-label="쇼츠 필터">
@@ -1484,7 +1601,7 @@
   function pad(n) { return (n < 10 ? "0" : "") + n; }
 
   var DATA = null;
-  var state = { tab: "feed", feed: "all", deal: "all" };
+  var state = { tab: "feed", feed: "all", deal: "all", mxDate: null };
   var openMemos = {};
 
   /* -------------------------------------------------------------- storage */
@@ -1619,34 +1736,152 @@
 
   /* ------------------------------------------------------------- summary */
 
+  function weekdayOf(date) {
+    var p = String(date || "").split("-");
+    if (p.length !== 3) return "";
+    var d = new Date(Date.UTC(parseInt(p[0], 10), parseInt(p[1], 10) - 1, parseInt(p[2], 10)));
+    return isNaN(d.getTime()) ? "" : "일월화수목금토".charAt(d.getUTCDay());
+  }
+
+  function kstDayShift(days) {
+    var p = todayKst().split("-");
+    var d = new Date(Date.UTC(parseInt(p[0], 10), parseInt(p[1], 10) - 1, parseInt(p[2], 10)) + days * 86400000);
+    return d.getUTCFullYear() + "-" + pad(d.getUTCMonth() + 1) + "-" + pad(d.getUTCDate());
+  }
+
+  function mxDays() {
+    var d = (DATA && DATA.daily_status) || [];
+    if (d.length) return d;
+    // 구버전 data.json 호환: today_matrix만 있을 때
+    var s = (DATA && DATA.summary) || {};
+    var m = (DATA && DATA.today_matrix) || [];
+    if (!m.length) return [];
+    var date = s.today || todayKst();
+    var y = s.today_yt || 0, t = s.today_th || 0, i = s.today_ig || 0;
+    return [{
+      date: date, weekday: weekdayOf(date), is_today: date === todayKst(),
+      yt_done: y, th_done: t, ig_done: i, missing: 18 - (y + t + i), slots: m
+    }];
+  }
+
+  function mxMissing(entry) {
+    if (entry.date === todayKst()) {
+      var n = nowKst(), cur = n.h * 60 + n.m;
+      var slots = entry.slots || [];
+      for (var i = 0; i < slots.length; i++) {
+        var p = String(slots[i].slot || "00:00").split(":");
+        var due = parseInt(p[0], 10) * 60 + parseInt(p[1], 10) + 25;
+        if (due > cur) continue;
+        var m = slots[i];
+        if (!(m.yt && m.yt.done) || !(m.th && m.th.done) || !(m.ig && m.ig.done)) return true;
+      }
+      return false;
+    }
+    return (entry.yt_done + entry.th_done + entry.ig_done) < 18;
+  }
+
+  function shiftMx(delta) {
+    var days = mxDays();
+    var idx = days.findIndex(function (e) { return e.date === state.mxDate; });
+    if (idx < 0) idx = 0;
+    var ni = idx + delta;
+    if (ni < 0 || ni >= days.length) return;
+    state.mxDate = days[ni].date;
+    renderMatrix();
+  }
+
+  function focusShort(id) {
+    var safeId = String(id).replace(/["\\]/g, "");
+    var el = document.querySelector('.cue[data-id="' + safeId + '"]');
+    if (!el) {
+      state.feed = "all";
+      Array.prototype.forEach.call(document.querySelectorAll("#feedChips .chip"), function (c) {
+        c.setAttribute("aria-pressed", c.dataset.f === "all" ? "true" : "false");
+      });
+      renderFeed();
+      el = document.querySelector('.cue[data-id="' + safeId + '"]');
+    }
+    if (!el) { toast("피드에서 해당 영상을 찾지 못했습니다"); return; }
+    el.scrollIntoView({ behavior: "smooth", block: "center" });
+    el.classList.remove("flash");
+    void el.offsetWidth;
+    el.classList.add("flash");
+    setTimeout(function () { el.classList.remove("flash"); }, 1600);
+  }
+
   function renderMatrix() {
     var box = $("#todayMatrix");
     if (!box) return;
-    var list = (DATA && DATA.today_matrix) || [];
-    var s = (DATA && DATA.summary) || {};
+    var days = mxDays();
+    if (!days.length) { box.innerHTML = ""; return; }
+    var hasSel = days.some(function (e) { return e.date === state.mxDate; });
+    if (!hasSel) state.mxDate = days[0].date; // 기본: 오늘(최신 날짜)
+    var idx = days.findIndex(function (e) { return e.date === state.mxDate; });
+    if (idx < 0) idx = 0;
+    var day = days[idx];
+    var today = todayKst();
+
     if ($("#mxDate")) {
-      $("#mxDate").textContent = (s.today ? s.today.slice(5) + " · " : "") +
-        "YT " + (s.today_yt || 0) + "/6 · TH " + (s.today_th || 0) + "/6 · IG " + (s.today_ig || 0) + "/6";
+      $("#mxDate").textContent = "YT " + (day.yt_done || 0) + "/6 · TH " + (day.th_done || 0) + "/6 · IG " + (day.ig_done || 0) + "/6";
     }
+    if ($("#mxCurDate")) $("#mxCurDate").textContent = day.date.slice(5) + " (" + (day.weekday || weekdayOf(day.date)) + ")";
+    if ($("#mxCurRel")) {
+      $("#mxCurRel").textContent = day.date === today ? "오늘" : (day.date === kstDayShift(-1) ? "어제" : "");
+    }
+    if ($("#mxTodayBadge")) $("#mxTodayBadge").hidden = day.date !== today;
+    if ($("#mxPrev")) $("#mxPrev").disabled = idx >= days.length - 1;
+    if ($("#mxNext")) $("#mxNext").disabled = idx <= 0;
+
+    var chips = $("#mxDates");
+    if (chips) {
+      chips.innerHTML = "";
+      days.forEach(function (d) {
+        var b = document.createElement("button");
+        b.type = "button";
+        var miss = mxMissing(d);
+        b.className = "mx-dchip" + (d.date === today ? " today" : "") + (miss ? " miss" : (d.date === today ? "" : " clean"));
+        b.dataset.d = d.date;
+        b.setAttribute("aria-pressed", d.date === day.date ? "true" : "false");
+        b.setAttribute("aria-label", d.date.slice(5) + " " + (d.weekday || weekdayOf(d.date)) + (miss ? " 누락 있음" : ""));
+        b.innerHTML = "<span>" + esc(d.date.slice(5)) + "</span><i class=\"mx-dot\"></i>";
+        chips.appendChild(b);
+      });
+    }
+
     box.innerHTML = "";
-    list.forEach(function (m) {
+    (day.slots || []).forEach(function (m) {
       var el = document.createElement("div");
-      el.className = "mx-slot " + m.kind;
+      var ytDone = !!(m.yt && m.yt.done);
+      var thDone = !!(m.th && m.th.done);
+      var igDone = !!(m.ig && m.ig.done);
+      var partial = ytDone && (!thDone || !igDone);
+      el.className = "mx-slot " + m.kind + (ytDone && m.yt.id ? " has-yt" : "") + (partial ? " partial" : "");
+      if (ytDone && m.yt.id) {
+        el.dataset.id = m.yt.id;
+        el.setAttribute("role", "button");
+        el.tabIndex = 0;
+        el.title = m.slot + " " + (m.label || "") + " · " + (m.yt.title || "영상 보기");
+      }
       function pill(cls, lbl, obj) {
         if (obj && obj.done && obj.url) {
-          return '<a class="mx-p ' + cls + ' on" href="' + esc(obj.url) + '" target="_blank" rel="noopener">' + lbl + "</a>";
+          return '<a class="mx-p ' + cls + ' on" href="' + esc(obj.url) + '" target="_blank" rel="noopener" title="' + esc(lbl) + ' 발행 완료 · 새 창에서 열기">' + lbl + " ✓</a>";
         }
-        return '<span class="mx-p ' + cls + '">' + lbl + "</span>";
+        return '<span class="mx-p ' + cls + '" title="' + esc(lbl) + ' 미발행">' + lbl + " –</span>";
       }
       el.innerHTML =
         '<div class="mx-top"><b>' + esc(m.slot) + "</b><span>" + esc(m.kind === "coupang" ? "쿠팡" : "이슈") + "</span></div>" +
-        '<div class="mx-pills">' +
-          pill("yt", "YT", m.yt) +
-          pill("th", "TH", m.th) +
-          pill("ig", "IG", m.ig) +
-        "</div>";
+        '<div class="mx-pills">' + pill("yt", "YT", m.yt) + pill("th", "TH", m.th) + pill("ig", "IG", m.ig) + "</div>";
       box.appendChild(el);
     });
+
+    // 선택한 날짜 칩이 보이도록 가로 스크롤 위치를 맞춘다.
+    if (chips && chips.scrollWidth > chips.clientWidth) {
+      var cur = chips.querySelector('[data-d="' + day.date + '"]');
+      if (cur) {
+        var left = cur.offsetLeft - (chips.clientWidth - cur.offsetWidth) / 2;
+        chips.scrollLeft = Math.max(0, left);
+      }
+    }
   }
 
   function renderSummary() {
@@ -2009,6 +2244,29 @@
       state.deal = b.dataset.c;
       renderDeals();
     });
+
+    if ($("#mxPrev")) $("#mxPrev").addEventListener("click", function () { shiftMx(1); });
+    if ($("#mxNext")) $("#mxNext").addEventListener("click", function () { shiftMx(-1); });
+    if ($("#mxDates")) $("#mxDates").addEventListener("click", function (e) {
+      var b = e.target.closest(".mx-dchip");
+      if (!b || !b.dataset.d) return;
+      state.mxDate = b.dataset.d;
+      renderMatrix();
+    });
+    if ($("#todayMatrix")) {
+      $("#todayMatrix").addEventListener("click", function (e) {
+        if (e.target.closest(".mx-p.on")) return;
+        var slot = e.target.closest(".mx-slot.has-yt");
+        if (slot && slot.dataset.id) focusShort(slot.dataset.id);
+      });
+      $("#todayMatrix").addEventListener("keydown", function (e) {
+        if (e.key !== "Enter" && e.key !== " ") return;
+        var slot = e.target.closest(".mx-slot.has-yt");
+        if (!slot || !slot.dataset.id) return;
+        e.preventDefault();
+        focusShort(slot.dataset.id);
+      });
+    }
 
     $("#apprSeg").addEventListener("click", function (e) {
       var b = e.target.closest("button");

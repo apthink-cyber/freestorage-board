@@ -571,7 +571,8 @@
     "done": true,
     "url": "https://www.youtube.com/shorts/P0w88X4QGs8",
     "title": "기말고사에 '함정 문제' 하나…고려대 120명 AI 커닝에 걸린 이유",
-    "ep": null
+    "ep": null,
+    "id": "P0w88X4QGs8"
    },
    "th": {
     "done": true,
@@ -595,7 +596,8 @@
     "done": true,
     "url": "https://www.youtube.com/shorts/bEBHfI2OyGQ",
     "title": "발 시린 겨울 출근길, 르무통 버디 메리노울 운동화가 11만 원인 이유",
-    "ep": "38"
+    "ep": "38",
+    "id": "bEBHfI2OyGQ"
    },
    "th": {
     "done": true,
@@ -619,7 +621,8 @@
     "done": false,
     "url": null,
     "title": null,
-    "ep": null
+    "ep": null,
+    "id": null
    },
    "th": {
     "done": false,
@@ -643,7 +646,8 @@
     "done": false,
     "url": null,
     "title": null,
-    "ep": null
+    "ep": null,
+    "id": null
    },
    "th": {
     "done": false,
@@ -667,7 +671,8 @@
     "done": false,
     "url": null,
     "title": null,
-    "ep": null
+    "ep": null,
+    "id": null
    },
    "th": {
     "done": false,
@@ -691,7 +696,8 @@
     "done": false,
     "url": null,
     "title": null,
-    "ep": null
+    "ep": null,
+    "id": null
    },
    "th": {
     "done": false,
@@ -701,6 +707,1628 @@
     "done": false,
     "url": null
    }
+  }
+ ],
+ "daily_status": [
+  {
+   "date": "2026-12-22",
+   "weekday": "화",
+   "is_today": true,
+   "yt_done": 2,
+   "th_done": 2,
+   "ig_done": 2,
+   "complete_slots": 2,
+   "missing": 12,
+   "slots": [
+    {
+     "slot": "07:30",
+     "kind": "issue",
+     "label": "아침 이슈",
+     "times": {
+      "yt": "07:30",
+      "th": "07:38",
+      "ig": "07:42"
+     },
+     "yt": {
+      "done": true,
+      "url": "https://www.youtube.com/shorts/P0w88X4QGs8",
+      "title": "기말고사에 '함정 문제' 하나…고려대 120명 AI 커닝에 걸린 이유",
+      "ep": null,
+      "id": "P0w88X4QGs8"
+     },
+     "th": {
+      "done": true,
+      "url": "https://www.threads.com/@freestorage_kr/post/DhOmLNGE6I2"
+     },
+     "ig": {
+      "done": true,
+      "url": "https://www.instagram.com/reel/DhOmGyQOGvI/"
+     }
+    },
+    {
+     "slot": "11:00",
+     "kind": "coupang",
+     "label": "오전 쿠팡",
+     "times": {
+      "yt": "11:00",
+      "th": "11:20",
+      "ig": "11:24"
+     },
+     "yt": {
+      "done": true,
+      "url": "https://www.youtube.com/shorts/bEBHfI2OyGQ",
+      "title": "발 시린 겨울 출근길, 르무통 버디 메리노울 운동화가 11만 원인 이유",
+      "ep": "38",
+      "id": "bEBHfI2OyGQ"
+     },
+     "th": {
+      "done": true,
+      "url": "https://www.threads.com/@freestorage_kr/post/DhOicuik8ss"
+     },
+     "ig": {
+      "done": true,
+      "url": "https://www.instagram.com/reel/DhOi2visfbw/"
+     }
+    },
+    {
+     "slot": "14:30",
+     "kind": "issue",
+     "label": "오후 이슈",
+     "times": {
+      "yt": "14:30",
+      "th": "14:38",
+      "ig": "14:42"
+     },
+     "yt": {
+      "done": false,
+      "url": null,
+      "title": null,
+      "ep": null,
+      "id": null
+     },
+     "th": {
+      "done": false,
+      "url": null
+     },
+     "ig": {
+      "done": false,
+      "url": null
+     }
+    },
+    {
+     "slot": "17:30",
+     "kind": "coupang",
+     "label": "저녁 쿠팡",
+     "times": {
+      "yt": "17:30",
+      "th": "17:50",
+      "ig": "17:54"
+     },
+     "yt": {
+      "done": false,
+      "url": null,
+      "title": null,
+      "ep": null,
+      "id": null
+     },
+     "th": {
+      "done": false,
+      "url": null
+     },
+     "ig": {
+      "done": false,
+      "url": null
+     }
+    },
+    {
+     "slot": "20:00",
+     "kind": "issue",
+     "label": "밤 이슈",
+     "times": {
+      "yt": "20:00",
+      "th": "20:08",
+      "ig": "20:12"
+     },
+     "yt": {
+      "done": false,
+      "url": null,
+      "title": null,
+      "ep": null,
+      "id": null
+     },
+     "th": {
+      "done": false,
+      "url": null
+     },
+     "ig": {
+      "done": false,
+      "url": null
+     }
+    },
+    {
+     "slot": "22:30",
+     "kind": "coupang",
+     "label": "야간 쿠팡",
+     "times": {
+      "yt": "22:30",
+      "th": "22:50",
+      "ig": "22:54"
+     },
+     "yt": {
+      "done": false,
+      "url": null,
+      "title": null,
+      "ep": null,
+      "id": null
+     },
+     "th": {
+      "done": false,
+      "url": null
+     },
+     "ig": {
+      "done": false,
+      "url": null
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "weekday": "월",
+   "is_today": false,
+   "yt_done": 4,
+   "th_done": 4,
+   "ig_done": 4,
+   "complete_slots": 4,
+   "missing": 6,
+   "slots": [
+    {
+     "slot": "07:30",
+     "kind": "issue",
+     "label": "아침 이슈",
+     "times": {
+      "yt": "07:30",
+      "th": "07:38",
+      "ig": "07:42"
+     },
+     "yt": {
+      "done": true,
+      "url": "https://www.youtube.com/shorts/2-_wdTmTS8M",
+      "title": "딸기 값 한 달 새 42% 뚝…애호박은 62% 껑충인 진짜 이유",
+      "ep": null,
+      "id": "2-_wdTmTS8M"
+     },
+     "th": {
+      "done": true,
+      "url": "https://www.threads.com/@freestorage_kr/post/DhMAKlhkwzH"
+     },
+     "ig": {
+      "done": true,
+      "url": "https://www.instagram.com/reel/DhMA1n3PV8x/"
+     }
+    },
+    {
+     "slot": "11:00",
+     "kind": "coupang",
+     "label": "오전 쿠팡",
+     "times": {
+      "yt": "11:00",
+      "th": "11:20",
+      "ig": "11:24"
+     },
+     "yt": {
+      "done": false,
+      "url": null,
+      "title": null,
+      "ep": null,
+      "id": null
+     },
+     "th": {
+      "done": false,
+      "url": null
+     },
+     "ig": {
+      "done": false,
+      "url": null
+     }
+    },
+    {
+     "slot": "14:30",
+     "kind": "issue",
+     "label": "오후 이슈",
+     "times": {
+      "yt": "14:30",
+      "th": "14:38",
+      "ig": "14:42"
+     },
+     "yt": {
+      "done": true,
+      "url": "https://www.youtube.com/shorts/3Y9Rem86mu0",
+      "title": "AI에 주식 맡겼더니 36% 손실…4개 중 유일하게 수익 낸 이유",
+      "ep": null,
+      "id": "3Y9Rem86mu0"
+     },
+     "th": {
+      "done": true,
+      "url": "https://www.threads.com/@freestorage_kr/post/DhMwcrJk0V9"
+     },
+     "ig": {
+      "done": true,
+      "url": "https://www.instagram.com/p/DhMwwEihm_B/"
+     }
+    },
+    {
+     "slot": "17:30",
+     "kind": "coupang",
+     "label": "저녁 쿠팡",
+     "times": {
+      "yt": "17:30",
+      "th": "17:50",
+      "ig": "17:54"
+     },
+     "yt": {
+      "done": true,
+      "url": "https://www.youtube.com/shorts/2N99cMqgjZU",
+      "title": "로봇청소기가 12만 원, 프리티케어 C2 물걸레 겸용이 골드박스인 이유",
+      "ep": "36",
+      "id": "2N99cMqgjZU"
+     },
+     "th": {
+      "done": true,
+      "url": "https://www.threads.com/@freestorage_kr/post/DhM8YLOE-RV"
+     },
+     "ig": {
+      "done": true,
+      "url": "https://www.instagram.com/p/DhM80qOhCko/"
+     }
+    },
+    {
+     "slot": "20:00",
+     "kind": "issue",
+     "label": "밤 이슈",
+     "times": {
+      "yt": "20:00",
+      "th": "20:08",
+      "ig": "20:12"
+     },
+     "yt": {
+      "done": true,
+      "url": "https://www.youtube.com/shorts/KUOwsyqPLa0",
+      "title": "현역병 대신 3년 기술부사관…전역 때 최대 1억, 60%는 내 돈",
+      "ep": null,
+      "id": "KUOwsyqPLa0"
+     },
+     "th": {
+      "done": true,
+      "url": "https://www.threads.com/@freestorage_kr/post/DhNWMVVk1mI"
+     },
+     "ig": {
+      "done": true,
+      "url": "https://www.instagram.com/p/DhNWh3MhKQn/"
+     }
+    },
+    {
+     "slot": "22:30",
+     "kind": "coupang",
+     "label": "야간 쿠팡",
+     "times": {
+      "yt": "22:30",
+      "th": "22:50",
+      "ig": "22:54"
+     },
+     "yt": {
+      "done": false,
+      "url": null,
+      "title": null,
+      "ep": null,
+      "id": null
+     },
+     "th": {
+      "done": false,
+      "url": null
+     },
+     "ig": {
+      "done": false,
+      "url": null
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "weekday": "일",
+   "is_today": false,
+   "yt_done": 4,
+   "th_done": 3,
+   "ig_done": 3,
+   "complete_slots": 3,
+   "missing": 8,
+   "slots": [
+    {
+     "slot": "07:30",
+     "kind": "issue",
+     "label": "아침 이슈",
+     "times": {
+      "yt": "07:30",
+      "th": "07:38",
+      "ig": "07:42"
+     },
+     "yt": {
+      "done": true,
+      "url": "https://www.youtube.com/shorts/i3eRJ43MUek",
+      "title": "정년연장 첫 수혜 11만 명…10년 뒤엔 61만 명이 일터에 남는다",
+      "ep": null,
+      "id": "i3eRJ43MUek"
+     },
+     "th": {
+      "done": true,
+      "url": "https://www.threads.com/@freestorage_kr/post/DhJbj84k4vT"
+     },
+     "ig": {
+      "done": true,
+      "url": "https://www.instagram.com/reel/DhJcVIiNF23/"
+     }
+    },
+    {
+     "slot": "11:00",
+     "kind": "coupang",
+     "label": "오전 쿠팡",
+     "times": {
+      "yt": "11:00",
+      "th": "11:20",
+      "ig": "11:24"
+     },
+     "yt": {
+      "done": true,
+      "url": "https://www.youtube.com/shorts/8AMXdJxegMc",
+      "title": "겨울 밤 목이 칼칼할 때, 8L 가습기가 59,900원인 이유",
+      "ep": "34",
+      "id": "8AMXdJxegMc"
+     },
+     "th": {
+      "done": true,
+      "url": "https://www.threads.com/@freestorage_kr/post/DhJ1TXgkx5Z"
+     },
+     "ig": {
+      "done": true,
+      "url": "https://www.instagram.com/p/DhJ1gWfB4-b/"
+     }
+    },
+    {
+     "slot": "14:30",
+     "kind": "issue",
+     "label": "오후 이슈",
+     "times": {
+      "yt": "14:30",
+      "th": "14:38",
+      "ig": "14:42"
+     },
+     "yt": {
+      "done": true,
+      "url": "https://www.youtube.com/shorts/hWlH--dmcB8",
+      "title": "24일부터 비대면 진료 정식 시행…초진은 7일치, 같은 시·도만 가능한 이유",
+      "ep": null,
+      "id": "hWlH--dmcB8"
+     },
+     "th": {
+      "done": true,
+      "url": "https://www.threads.com/@freestorage_kr/post/DhKLmYpE8tA"
+     },
+     "ig": {
+      "done": true,
+      "url": "https://www.instagram.com/reel/DhKMJXKPM6X/"
+     }
+    },
+    {
+     "slot": "17:30",
+     "kind": "coupang",
+     "label": "저녁 쿠팡",
+     "times": {
+      "yt": "17:30",
+      "th": "17:50",
+      "ig": "17:54"
+     },
+     "yt": {
+      "done": true,
+      "url": "https://www.youtube.com/shorts/7aU81v0-jSg",
+      "title": "전자레인지가 7만 5천 원, 쿠첸 20L 다이얼식이 골드박스인 이유",
+      "ep": "35",
+      "id": "7aU81v0-jSg"
+     },
+     "th": {
+      "done": false,
+      "url": null
+     },
+     "ig": {
+      "done": false,
+      "url": null
+     }
+    },
+    {
+     "slot": "20:00",
+     "kind": "issue",
+     "label": "밤 이슈",
+     "times": {
+      "yt": "20:00",
+      "th": "20:08",
+      "ig": "20:12"
+     },
+     "yt": {
+      "done": false,
+      "url": null,
+      "title": null,
+      "ep": null,
+      "id": null
+     },
+     "th": {
+      "done": false,
+      "url": null
+     },
+     "ig": {
+      "done": false,
+      "url": null
+     }
+    },
+    {
+     "slot": "22:30",
+     "kind": "coupang",
+     "label": "야간 쿠팡",
+     "times": {
+      "yt": "22:30",
+      "th": "22:50",
+      "ig": "22:54"
+     },
+     "yt": {
+      "done": false,
+      "url": null,
+      "title": null,
+      "ep": null,
+      "id": null
+     },
+     "th": {
+      "done": false,
+      "url": null
+     },
+     "ig": {
+      "done": false,
+      "url": null
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "weekday": "토",
+   "is_today": false,
+   "yt_done": 6,
+   "th_done": 6,
+   "ig_done": 6,
+   "complete_slots": 6,
+   "missing": 0,
+   "slots": [
+    {
+     "slot": "07:30",
+     "kind": "issue",
+     "label": "아침 이슈",
+     "times": {
+      "yt": "07:30",
+      "th": "07:38",
+      "ig": "07:42"
+     },
+     "yt": {
+      "done": true,
+      "url": "https://youtube.com/shorts/zSeXkAlaI_8",
+      "title": "AI가 비트코인 암호 뚫었다고?…GPU 100만 대도 279조년 걸리는 이유",
+      "ep": null,
+      "id": "zSeXkAlaI_8"
+     },
+     "th": {
+      "done": true,
+      "url": "https://www.threads.com/@freestorage_kr/post/DhG27qkE9Do"
+     },
+     "ig": {
+      "done": true,
+      "url": "https://www.instagram.com/reel/DhG3abLpFEP/"
+     }
+    },
+    {
+     "slot": "11:00",
+     "kind": "coupang",
+     "label": "오전 쿠팡",
+     "times": {
+      "yt": "11:00",
+      "th": "11:20",
+      "ig": "11:24"
+     },
+     "yt": {
+      "done": true,
+      "url": "https://www.youtube.com/shorts/FIIq67yI5Z0",
+      "title": "휴지 30롤이 11,890원, 골드박스 1위인 이유",
+      "ep": "31",
+      "id": "FIIq67yI5Z0"
+     },
+     "th": {
+      "done": true,
+      "url": "https://www.threads.com/@freestorage_kr/post/DhHQIP1kzyd"
+     },
+     "ig": {
+      "done": true,
+      "url": "https://www.instagram.com/reel/DhHQua0xj1B/"
+     }
+    },
+    {
+     "slot": "14:30",
+     "kind": "issue",
+     "label": "오후 이슈",
+     "times": {
+      "yt": "14:30",
+      "th": "14:38",
+      "ig": "14:42"
+     },
+     "yt": {
+      "done": true,
+      "url": "https://www.youtube.com/shorts/5H0rnqsQ96c",
+      "title": "챗GPT 구독료·마라탕도 소비자물가에…땅콩·도라지 빠진 이유",
+      "ep": null,
+      "id": "5H0rnqsQ96c"
+     },
+     "th": {
+      "done": true,
+      "url": "https://www.threads.com/@freestorage_kr/post/DhHmyr_E8DT"
+     },
+     "ig": {
+      "done": true,
+      "url": "https://www.instagram.com/reel/DhHnV8syT1R/"
+     }
+    },
+    {
+     "slot": "17:30",
+     "kind": "coupang",
+     "label": "저녁 쿠팡",
+     "times": {
+      "yt": "17:30",
+      "th": "17:50",
+      "ig": "17:54"
+     },
+     "yt": {
+      "done": true,
+      "url": "https://www.youtube.com/shorts/r9JfL93dBtw",
+      "title": "보일러 켜기 아까운 아침, 3초 발열 온풍기가 99,000원인 이유",
+      "ep": "32",
+      "id": "r9JfL93dBtw"
+     },
+     "th": {
+      "done": true,
+      "url": "https://www.threads.com/@freestorage_kr/post/DhH80sdE8Aj"
+     },
+     "ig": {
+      "done": true,
+      "url": "https://www.instagram.com/p/DhH9XaPx65m/"
+     }
+    },
+    {
+     "slot": "20:00",
+     "kind": "issue",
+     "label": "밤 이슈",
+     "times": {
+      "yt": "20:00",
+      "th": "20:08",
+      "ig": "20:12"
+     },
+     "yt": {
+      "done": true,
+      "url": "https://www.youtube.com/shorts/T0X6P0zsQX4",
+      "title": "한국에선 흔한 냉동김밥인데…중국서 580만 줄 팔린 이유",
+      "ep": null,
+      "id": "T0X6P0zsQX4"
+     },
+     "th": {
+      "done": true,
+      "url": "https://www.threads.com/@freestorage_kr/post/DhIMkhck_ba"
+     },
+     "ig": {
+      "done": true,
+      "url": "https://www.instagram.com/reel/DhINGP7yRJs/"
+     }
+    },
+    {
+     "slot": "22:30",
+     "kind": "coupang",
+     "label": "야간 쿠팡",
+     "times": {
+      "yt": "22:30",
+      "th": "22:50",
+      "ig": "22:54"
+     },
+     "yt": {
+      "done": true,
+      "url": "https://www.youtube.com/shorts/4Cz7jHhshVk",
+      "title": "연말 홈파티 통닭도 들어가는 6.2L 에어프라이어, 7만 원대인 이유",
+      "ep": "33",
+      "id": "4Cz7jHhshVk"
+     },
+     "th": {
+      "done": true,
+      "url": "https://www.threads.com/@freestorage_kr/post/DhIfHCYE4ac"
+     },
+     "ig": {
+      "done": true,
+      "url": "https://www.instagram.com/p/DhIfv8zJ8bb/"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "weekday": "금",
+   "is_today": false,
+   "yt_done": 4,
+   "th_done": 4,
+   "ig_done": 4,
+   "complete_slots": 4,
+   "missing": 6,
+   "slots": [
+    {
+     "slot": "07:30",
+     "kind": "issue",
+     "label": "아침 이슈",
+     "times": {
+      "yt": "07:30",
+      "th": "07:38",
+      "ig": "07:42"
+     },
+     "yt": {
+      "done": true,
+      "url": "https://youtube.com/shorts/jBq96u0OHHY",
+      "title": "100만 원이던 금 한 돈이 60만 원…값 떨어지는데 한은이 산 이유",
+      "ep": null,
+      "id": "jBq96u0OHHY"
+     },
+     "th": {
+      "done": true,
+      "url": "https://www.threads.com/@freestorage_kr/post/DhER2a5k49Z"
+     },
+     "ig": {
+      "done": true,
+      "url": "https://www.instagram.com/reel/DhESfkrhvFs/"
+     }
+    },
+    {
+     "slot": "11:00",
+     "kind": "coupang",
+     "label": "오전 쿠팡",
+     "times": {
+      "yt": "11:00",
+      "th": "11:20",
+      "ig": "11:24"
+     },
+     "yt": {
+      "done": true,
+      "url": "https://youtube.com/shorts/OPN3Lck-gdc",
+      "title": "유한락스 멀티액션 세탁조 세정제 500ml × 3개 (일반·드럼 겸용)",
+      "ep": "29",
+      "id": "OPN3Lck-gdc"
+     },
+     "th": {
+      "done": true,
+      "url": "https://www.threads.com/@freestorage_kr/post/DhErFqTE83K"
+     },
+     "ig": {
+      "done": true,
+      "url": "https://www.instagram.com/p/DhErsMNPk2N/"
+     }
+    },
+    {
+     "slot": "14:30",
+     "kind": "issue",
+     "label": "오후 이슈",
+     "times": {
+      "yt": "14:30",
+      "th": "14:38",
+      "ig": "14:42"
+     },
+     "yt": {
+      "done": true,
+      "url": "https://youtube.com/shorts/xMIbaZXQzio",
+      "title": "서울 집값 3주째 내렸는데…토허제 6개월 더 연장한 이유",
+      "ep": null,
+      "id": "xMIbaZXQzio"
+     },
+     "th": {
+      "done": true,
+      "url": "https://www.threads.com/@freestorage_kr/post/DhFBzGQE_N3"
+     },
+     "ig": {
+      "done": true,
+      "url": "https://www.instagram.com/reel/DhFCXokhJC2/"
+     }
+    },
+    {
+     "slot": "17:30",
+     "kind": "coupang",
+     "label": "저녁 쿠팡",
+     "times": {
+      "yt": "17:30",
+      "th": "17:50",
+      "ig": "17:54"
+     },
+     "yt": {
+      "done": true,
+      "url": "https://youtube.com/shorts/k5xcBrXWEBo",
+      "title": "자연퐁 스팀워시 식기세척기용 세제 베이킹소다 55입 × 2개 (총 110알)",
+      "ep": "30",
+      "id": "k5xcBrXWEBo"
+     },
+     "th": {
+      "done": true,
+      "url": "https://www.threads.com/@freestorage_kr/post/DhFXwLWE-0T"
+     },
+     "ig": {
+      "done": true,
+      "url": "https://www.instagram.com/p/DhFYTmwsmFZ/"
+     }
+    },
+    {
+     "slot": "20:00",
+     "kind": "issue",
+     "label": "밤 이슈",
+     "times": {
+      "yt": "20:00",
+      "th": "20:08",
+      "ig": "20:12"
+     },
+     "yt": {
+      "done": false,
+      "url": null,
+      "title": null,
+      "ep": null,
+      "id": null
+     },
+     "th": {
+      "done": false,
+      "url": null
+     },
+     "ig": {
+      "done": false,
+      "url": null
+     }
+    },
+    {
+     "slot": "22:30",
+     "kind": "coupang",
+     "label": "야간 쿠팡",
+     "times": {
+      "yt": "22:30",
+      "th": "22:50",
+      "ig": "22:54"
+     },
+     "yt": {
+      "done": false,
+      "url": null,
+      "title": null,
+      "ep": null,
+      "id": null
+     },
+     "th": {
+      "done": false,
+      "url": null
+     },
+     "ig": {
+      "done": false,
+      "url": null
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "weekday": "목",
+   "is_today": false,
+   "yt_done": 6,
+   "th_done": 6,
+   "ig_done": 6,
+   "complete_slots": 6,
+   "missing": 0,
+   "slots": [
+    {
+     "slot": "07:30",
+     "kind": "issue",
+     "label": "아침 이슈",
+     "times": {
+      "yt": "07:30",
+      "th": "07:38",
+      "ig": "07:42"
+     },
+     "yt": {
+      "done": true,
+      "url": "https://youtube.com/shorts/uTwxsBCyf-k",
+      "title": "삼성전자 107조 벌었는데…임원 600명 연봉 동결된 진짜 이유",
+      "ep": null,
+      "id": "uTwxsBCyf-k"
+     },
+     "th": {
+      "done": true,
+      "url": "https://www.threads.com/@freestorage_kr/post/DhBtsq5k32y"
+     },
+     "ig": {
+      "done": true,
+      "url": "https://www.instagram.com/p/DhBtyyBuzgT/"
+     }
+    },
+    {
+     "slot": "11:00",
+     "kind": "coupang",
+     "label": "오전 쿠팡",
+     "times": {
+      "yt": "11:00",
+      "th": "11:20",
+      "ig": "11:24"
+     },
+     "yt": {
+      "done": true,
+      "url": "https://youtube.com/shorts/AL3ypeaQYHg",
+      "title": "앤커 사운드코어 셀렉트4 Go 블루투스 스피커 미니 휴대용 무선 방수 (A31X1)",
+      "ep": "26",
+      "id": "AL3ypeaQYHg"
+     },
+     "th": {
+      "done": true,
+      "url": "https://www.threads.com/@freestorage_kr/post/DhCFGFGE5Tn"
+     },
+     "ig": {
+      "done": true,
+      "url": "https://www.instagram.com/p/DhCFmsJxA8d/"
+     }
+    },
+    {
+     "slot": "14:30",
+     "kind": "issue",
+     "label": "오후 이슈",
+     "times": {
+      "yt": "14:30",
+      "th": "14:38",
+      "ig": "14:42"
+     },
+     "yt": {
+      "done": true,
+      "url": "https://youtube.com/shorts/lmbogvQoh_g",
+      "title": "오늘 통장에 평균 49만원…110만 가구 근로장려금 받는 이유",
+      "ep": null,
+      "id": "lmbogvQoh_g"
+     },
+     "th": {
+      "done": true,
+      "url": "https://www.threads.com/@freestorage_kr/post/DhCdNH1k8UI"
+     },
+     "ig": {
+      "done": true,
+      "url": "https://www.instagram.com/p/DhCdqZjusAy/"
+     }
+    },
+    {
+     "slot": "17:30",
+     "kind": "coupang",
+     "label": "저녁 쿠팡",
+     "times": {
+      "yt": "17:30",
+      "th": "17:50",
+      "ig": "17:54"
+     },
+     "yt": {
+      "done": true,
+      "url": "https://youtube.com/shorts/GBcKqu0Qac8",
+      "title": "스타벅스 네스프레소 하우스블렌드 커피 (5.2g × 10개입 × 2개, 총 20캡슐)",
+      "ep": "27",
+      "id": "GBcKqu0Qac8"
+     },
+     "th": {
+      "done": true,
+      "url": "https://www.threads.com/@freestorage_kr/post/DhCza0bk8HY"
+     },
+     "ig": {
+      "done": true,
+      "url": "https://www.instagram.com/p/DhCzn6MOVtJ/"
+     }
+    },
+    {
+     "slot": "20:00",
+     "kind": "issue",
+     "label": "밤 이슈",
+     "times": {
+      "yt": "20:00",
+      "th": "20:08",
+      "ig": "20:12"
+     },
+     "yt": {
+      "done": true,
+      "url": "https://youtube.com/shorts/yxQKwTROnbE",
+      "title": "운 좋았다던 우리은행도…4대 은행 다 뚫린 이유",
+      "ep": null,
+      "id": "yxQKwTROnbE"
+     },
+     "th": {
+      "done": true,
+      "url": "https://www.threads.com/@freestorage_kr/post/DhDC8JAE0Fe"
+     },
+     "ig": {
+      "done": true,
+      "url": "https://www.instagram.com/p/DhDDtvCOBVC/"
+     }
+    },
+    {
+     "slot": "22:30",
+     "kind": "coupang",
+     "label": "야간 쿠팡",
+     "times": {
+      "yt": "22:30",
+      "th": "22:50",
+      "ig": "22:54"
+     },
+     "yt": {
+      "done": true,
+      "url": "https://youtube.com/shorts/CUreilRUDwg",
+      "title": "한일의료기 탄소열선 고급 전기요 HL-D205(25), 북극곰 / L (135×180cm)",
+      "ep": "28",
+      "id": "CUreilRUDwg"
+     },
+     "th": {
+      "done": true,
+      "url": "https://www.threads.com/@freestorage_kr/post/DhDVYj_k_2a"
+     },
+     "ig": {
+      "done": true,
+      "url": "https://www.instagram.com/p/DhDV4jTB1p8/"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "weekday": "수",
+   "is_today": false,
+   "yt_done": 4,
+   "th_done": 4,
+   "ig_done": 4,
+   "complete_slots": 4,
+   "missing": 6,
+   "slots": [
+    {
+     "slot": "07:30",
+     "kind": "issue",
+     "label": "아침 이슈",
+     "times": {
+      "yt": "07:30",
+      "th": "07:38",
+      "ig": "07:42"
+     },
+     "yt": {
+      "done": true,
+      "url": "https://youtube.com/shorts/FH8Ld3Oh2hM",
+      "title": "아파트 지하에 데이터센터가…수돗물이 45도가 된 이유",
+      "ep": null,
+      "id": "FH8Ld3Oh2hM"
+     },
+     "th": {
+      "done": true,
+      "url": "https://www.threads.com/@freestorage_kr/post/Dg_IRZkk2Pg"
+     },
+     "ig": {
+      "done": true,
+      "url": "https://www.instagram.com/p/Dg_IlCSJJRS/"
+     }
+    },
+    {
+     "slot": "11:00",
+     "kind": "coupang",
+     "label": "오전 쿠팡",
+     "times": {
+      "yt": "11:00",
+      "th": "11:20",
+      "ig": "11:24"
+     },
+     "yt": {
+      "done": true,
+      "url": "https://youtube.com/shorts/sT0qLWfei_E",
+      "title": "홈플래닛 3in1 23W 멀티 무선 충전기 + CtoC 1.5m 케이블 세트 (삼성 갤럭시워치 전용, 블랙, 1개)",
+      "ep": "24",
+      "id": "sT0qLWfei_E"
+     },
+     "th": {
+      "done": true,
+      "url": "https://www.threads.com/@freestorage_kr/post/DhAMn0ZkwFt"
+     },
+     "ig": {
+      "done": true,
+      "url": "https://www.instagram.com/p/DhCFmsJxA8d/"
+     }
+    },
+    {
+     "slot": "14:30",
+     "kind": "issue",
+     "label": "오후 이슈",
+     "times": {
+      "yt": "14:30",
+      "th": "14:38",
+      "ig": "14:42"
+     },
+     "yt": {
+      "done": true,
+      "url": "https://youtube.com/shorts/nOtQZiRol18",
+      "title": "변호사 없이 챗GPT로 소송…대형 보험사 이긴 진짜 이유",
+      "ep": null,
+      "id": "nOtQZiRol18"
+     },
+     "th": {
+      "done": true,
+      "url": "https://www.threads.com/@freestorage_kr/post/Dg_4VCRk0Zp"
+     },
+     "ig": {
+      "done": true,
+      "url": "https://www.instagram.com/p/Dg_4kT4ur7p/"
+     }
+    },
+    {
+     "slot": "17:30",
+     "kind": "coupang",
+     "label": "저녁 쿠팡",
+     "times": {
+      "yt": "17:30",
+      "th": "17:50",
+      "ig": "17:54"
+     },
+     "yt": {
+      "done": true,
+      "url": "https://youtube.com/shorts/Naropd-R8DM",
+      "title": "에코파워탭 순동 고용량 16A 개별스위치 멀티탭 5구 CSG-40425+안전커버, 3m, 1개",
+      "ep": "25",
+      "id": "Naropd-R8DM"
+     },
+     "th": {
+      "done": true,
+      "url": "https://www.threads.com/@freestorage_kr/post/DhCFGFGE5Tn"
+     },
+     "ig": {
+      "done": true,
+      "url": "https://www.instagram.com/p/DhANLADPlIS/"
+     }
+    },
+    {
+     "slot": "20:00",
+     "kind": "issue",
+     "label": "밤 이슈",
+     "times": {
+      "yt": "20:00",
+      "th": "20:08",
+      "ig": "20:12"
+     },
+     "yt": {
+      "done": false,
+      "url": null,
+      "title": null,
+      "ep": null,
+      "id": null
+     },
+     "th": {
+      "done": false,
+      "url": null
+     },
+     "ig": {
+      "done": false,
+      "url": null
+     }
+    },
+    {
+     "slot": "22:30",
+     "kind": "coupang",
+     "label": "야간 쿠팡",
+     "times": {
+      "yt": "22:30",
+      "th": "22:50",
+      "ig": "22:54"
+     },
+     "yt": {
+      "done": false,
+      "url": null,
+      "title": null,
+      "ep": null,
+      "id": null
+     },
+     "th": {
+      "done": false,
+      "url": null
+     },
+     "ig": {
+      "done": false,
+      "url": null
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "weekday": "화",
+   "is_today": false,
+   "yt_done": 4,
+   "th_done": 4,
+   "ig_done": 4,
+   "complete_slots": 4,
+   "missing": 6,
+   "slots": [
+    {
+     "slot": "07:30",
+     "kind": "issue",
+     "label": "아침 이슈",
+     "times": {
+      "yt": "07:30",
+      "th": "07:38",
+      "ig": "07:42"
+     },
+     "yt": {
+      "done": true,
+      "url": "https://youtube.com/shorts/GKKTnWM6nbs",
+      "title": "신혼부부 평균소득 8천만원…그런데 절반은 아이가 없다",
+      "ep": null,
+      "id": "GKKTnWM6nbs"
+     },
+     "th": {
+      "done": true,
+      "url": "https://www.threads.com/@freestorage_kr/post/Dg8jjqjk9uv"
+     },
+     "ig": {
+      "done": true,
+      "url": "https://www.instagram.com/p/Dg8kGCQBNxF/"
+     }
+    },
+    {
+     "slot": "11:00",
+     "kind": "coupang",
+     "label": "오전 쿠팡",
+     "times": {
+      "yt": "11:00",
+      "th": "11:20",
+      "ig": "11:24"
+     },
+     "yt": {
+      "done": true,
+      "url": "https://youtube.com/shorts/SCMRrTxWiZM",
+      "title": "QCY 블루투스 이어폰 QCY-T13 APP (화이트, 1개)",
+      "ep": "22",
+      "id": "SCMRrTxWiZM"
+     },
+     "th": {
+      "done": true,
+      "url": "https://www.threads.com/@freestorage_kr/post/Dg9n7yek0NS"
+     },
+     "ig": {
+      "done": true,
+      "url": "https://www.instagram.com/p/Dg_gugtJY1s/"
+     }
+    },
+    {
+     "slot": "14:30",
+     "kind": "issue",
+     "label": "오후 이슈",
+     "times": {
+      "yt": "14:30",
+      "th": "14:38",
+      "ig": "14:42"
+     },
+     "yt": {
+      "done": true,
+      "url": "https://youtube.com/shorts/sgQlolNYTL4",
+      "title": "코스피 5000선 붕괴…외국인이 8일 연속 판 이유",
+      "ep": null,
+      "id": "sgQlolNYTL4"
+     },
+     "th": {
+      "done": true,
+      "url": "https://www.threads.com/@freestorage_kr/post/Dg9TwYJE8Tr"
+     },
+     "ig": {
+      "done": true,
+      "url": "https://www.instagram.com/p/Dg9UKbhhEmi/"
+     }
+    },
+    {
+     "slot": "17:30",
+     "kind": "coupang",
+     "label": "저녁 쿠팡",
+     "times": {
+      "yt": "17:30",
+      "th": "17:50",
+      "ig": "17:54"
+     },
+     "yt": {
+      "done": true,
+      "url": "https://youtube.com/shorts/lJF2Z8sfGTA",
+      "title": "파나소닉 접이식 LED 스탠드 HHLT0339 (화이트, 1개)",
+      "ep": "23",
+      "id": "lJF2Z8sfGTA"
+     },
+     "th": {
+      "done": true,
+      "url": "https://www.threads.com/@freestorage_kr/post/Dg_gIL0E_E3"
+     },
+     "ig": {
+      "done": true,
+      "url": "https://www.instagram.com/p/DhANLADPlIS/"
+     }
+    },
+    {
+     "slot": "20:00",
+     "kind": "issue",
+     "label": "밤 이슈",
+     "times": {
+      "yt": "20:00",
+      "th": "20:08",
+      "ig": "20:12"
+     },
+     "yt": {
+      "done": false,
+      "url": null,
+      "title": null,
+      "ep": null,
+      "id": null
+     },
+     "th": {
+      "done": false,
+      "url": null
+     },
+     "ig": {
+      "done": false,
+      "url": null
+     }
+    },
+    {
+     "slot": "22:30",
+     "kind": "coupang",
+     "label": "야간 쿠팡",
+     "times": {
+      "yt": "22:30",
+      "th": "22:50",
+      "ig": "22:54"
+     },
+     "yt": {
+      "done": false,
+      "url": null,
+      "title": null,
+      "ep": null,
+      "id": null
+     },
+     "th": {
+      "done": false,
+      "url": null
+     },
+     "ig": {
+      "done": false,
+      "url": null
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "weekday": "월",
+   "is_today": false,
+   "yt_done": 4,
+   "th_done": 4,
+   "ig_done": 2,
+   "complete_slots": 2,
+   "missing": 8,
+   "slots": [
+    {
+     "slot": "07:30",
+     "kind": "issue",
+     "label": "아침 이슈",
+     "times": {
+      "yt": "07:30",
+      "th": "07:38",
+      "ig": "07:42"
+     },
+     "yt": {
+      "done": true,
+      "url": "https://youtube.com/shorts/110tVkqZnL8",
+      "title": "기사 없는 택시가 서울에 뜬다…운전석 비운 무인 택시, 내일부터 무료",
+      "ep": null,
+      "id": "110tVkqZnL8"
+     },
+     "th": {
+      "done": true,
+      "url": "https://www.threads.com/@freestorage_kr/post/Dg5-stvEw1e"
+     },
+     "ig": {
+      "done": false,
+      "url": null
+     }
+    },
+    {
+     "slot": "11:00",
+     "kind": "coupang",
+     "label": "오전 쿠팡",
+     "times": {
+      "yt": "11:00",
+      "th": "11:20",
+      "ig": "11:24"
+     },
+     "yt": {
+      "done": true,
+      "url": "https://youtube.com/shorts/igdTc4_3Sy4",
+      "title": "세종 참숯 옥 맥반석 허리복부 찜질기 (SH1200, 혼합색상)",
+      "ep": "20",
+      "id": "igdTc4_3Sy4"
+     },
+     "th": {
+      "done": true,
+      "url": "https://www.threads.com/@freestorage_kr/post/Dg7DWMXkw5w"
+     },
+     "ig": {
+      "done": true,
+      "url": "https://www.instagram.com/p/Dg6XVD_AbD8/"
+     }
+    },
+    {
+     "slot": "14:30",
+     "kind": "issue",
+     "label": "오후 이슈",
+     "times": {
+      "yt": "14:30",
+      "th": "14:38",
+      "ig": "14:42"
+     },
+     "yt": {
+      "done": true,
+      "url": "https://youtube.com/shorts/ZU0nTwPxOk8",
+      "title": "앱 없이 전화 한 통…내일부터 AI가 기차표 잡아주는 이유",
+      "ep": null,
+      "id": "ZU0nTwPxOk8"
+     },
+     "th": {
+      "done": true,
+      "url": "https://www.threads.com/@freestorage_kr/post/Dg6vfozk1VW"
+     },
+     "ig": {
+      "done": false,
+      "url": null
+     }
+    },
+    {
+     "slot": "17:30",
+     "kind": "coupang",
+     "label": "저녁 쿠팡",
+     "times": {
+      "yt": "17:30",
+      "th": "17:50",
+      "ig": "17:54"
+     },
+     "yt": {
+      "done": true,
+      "url": "https://youtube.com/shorts/03sWulCge80",
+      "title": "락앤락 메트로 머그 텀블러 (올드타운아이보리, 600ml, 1개)",
+      "ep": "21",
+      "id": "03sWulCge80"
+     },
+     "th": {
+      "done": true,
+      "url": "https://www.threads.com/@freestorage_kr/post/Dg87O4aEwrb"
+     },
+     "ig": {
+      "done": true,
+      "url": "https://www.instagram.com/p/Dg87-SOPsPN/"
+     }
+    },
+    {
+     "slot": "20:00",
+     "kind": "issue",
+     "label": "밤 이슈",
+     "times": {
+      "yt": "20:00",
+      "th": "20:08",
+      "ig": "20:12"
+     },
+     "yt": {
+      "done": false,
+      "url": null,
+      "title": null,
+      "ep": null,
+      "id": null
+     },
+     "th": {
+      "done": false,
+      "url": null
+     },
+     "ig": {
+      "done": false,
+      "url": null
+     }
+    },
+    {
+     "slot": "22:30",
+     "kind": "coupang",
+     "label": "야간 쿠팡",
+     "times": {
+      "yt": "22:30",
+      "th": "22:50",
+      "ig": "22:54"
+     },
+     "yt": {
+      "done": false,
+      "url": null,
+      "title": null,
+      "ep": null,
+      "id": null
+     },
+     "th": {
+      "done": false,
+      "url": null
+     },
+     "ig": {
+      "done": false,
+      "url": null
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-12-13",
+   "weekday": "일",
+   "is_today": false,
+   "yt_done": 6,
+   "th_done": 6,
+   "ig_done": 1,
+   "complete_slots": 1,
+   "missing": 5,
+   "slots": [
+    {
+     "slot": "07:30",
+     "kind": "issue",
+     "label": "아침 이슈",
+     "times": {
+      "yt": "07:30",
+      "th": "07:38",
+      "ig": "07:42"
+     },
+     "yt": {
+      "done": true,
+      "url": "https://youtube.com/shorts/Ey2V7IjgFag",
+      "title": "카트 끌고 약 쇼핑…약사 대신 챗GPT에 묻는 진짜 이유",
+      "ep": null,
+      "id": "Ey2V7IjgFag"
+     },
+     "th": {
+      "done": true,
+      "url": "https://www.threads.com/@freestorage_kr/post/Dg4ZI0qk_QL"
+     },
+     "ig": {
+      "done": false,
+      "url": null
+     }
+    },
+    {
+     "slot": "11:00",
+     "kind": "coupang",
+     "label": "오전 쿠팡",
+     "times": {
+      "yt": "11:00",
+      "th": "11:20",
+      "ig": "11:24"
+     },
+     "yt": {
+      "done": true,
+      "url": "https://youtube.com/shorts/DKTS3ajsRe0",
+      "title": "로지텍 무선 키보드 마우스 세트 MK235 (혼합색상, 일반형)",
+      "ep": "17",
+      "id": "DKTS3ajsRe0"
+     },
+     "th": {
+      "done": true,
+      "url": "https://www.threads.com/@freestorage_kr/post/Dg4ZQzEE9tC"
+     },
+     "ig": {
+      "done": false,
+      "url": null
+     }
+    },
+    {
+     "slot": "14:30",
+     "kind": "issue",
+     "label": "오후 이슈",
+     "times": {
+      "yt": "14:30",
+      "th": "14:38",
+      "ig": "14:42"
+     },
+     "yt": {
+      "done": true,
+      "url": "https://youtube.com/shorts/6LPupvWNBzs",
+      "title": "월급 500만원 넘어도 안심 못 하는 이유…직장인 3명 중 1명 '구조조정 공포'",
+      "ep": null,
+      "id": "6LPupvWNBzs"
+     },
+     "th": {
+      "done": true,
+      "url": "https://www.threads.com/@freestorage_kr/post/Dg4TIVwE7zT"
+     },
+     "ig": {
+      "done": false,
+      "url": null
+     }
+    },
+    {
+     "slot": "17:30",
+     "kind": "coupang",
+     "label": "저녁 쿠팡",
+     "times": {
+      "yt": "17:30",
+      "th": "17:50",
+      "ig": "17:54"
+     },
+     "yt": {
+      "done": true,
+      "url": "https://youtube.com/shorts/p-BZwlWmVrA",
+      "title": "디누스 밤하늘고래 1인용 양면 전기방석 JH1018A (그레이, 44×44cm)",
+      "ep": "18",
+      "id": "p-BZwlWmVrA"
+     },
+     "th": {
+      "done": true,
+      "url": "https://www.threads.com/@freestorage_kr/post/Dg6Wv-5E_Cg"
+     },
+     "ig": {
+      "done": false,
+      "url": null
+     }
+    },
+    {
+     "slot": "20:00",
+     "kind": "issue",
+     "label": "밤 이슈",
+     "times": {
+      "yt": "20:00",
+      "th": "20:08",
+      "ig": "20:12"
+     },
+     "yt": {
+      "done": true,
+      "url": "https://youtube.com/shorts/l-fN028s_P4",
+      "title": "택배비 4천원 내려다…270만원 결제된 이유",
+      "ep": null,
+      "id": "l-fN028s_P4"
+     },
+     "th": {
+      "done": true,
+      "url": "https://www.threads.com/@freestorage_kr/post/Dg48ehvk9kZ"
+     },
+     "ig": {
+      "done": false,
+      "url": null
+     }
+    },
+    {
+     "slot": "22:30",
+     "kind": "coupang",
+     "label": "야간 쿠팡",
+     "times": {
+      "yt": "22:30",
+      "th": "22:50",
+      "ig": "22:54"
+     },
+     "yt": {
+      "done": true,
+      "url": "https://youtube.com/shorts/aV7-9BQPT1M",
+      "title": "에어보나 판넬식 접이식 파티션 히터 AB-992PH (혼합색상, 1000×520mm)",
+      "ep": "19",
+      "id": "aV7-9BQPT1M"
+     },
+     "th": {
+      "done": true,
+      "url": "https://www.threads.com/@freestorage_kr/post/Dg5BngDkw-K"
+     },
+     "ig": {
+      "done": true,
+      "url": "https://www.instagram.com/p/Dg6XVD_AbD8/"
+     }
+    }
+   ]
   }
  ],
  "deals": [
@@ -1228,6 +2856,6 @@
   "deals_url": "https://apthink-cyber.github.io/deals/",
   "partners_id": "AF5328756",
   "target": 150000,
-  "generated_at": "2026-12-22T07:55:28+09:00"
+  "generated_at": "2026-12-22T08:30:33+09:00"
  }
 }
