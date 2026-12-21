@@ -1,6 +1,15 @@
 {
  "shorts": [
   {
+   "id": "3Y9Rem86mu0",
+   "title": "AI에 주식 맡겼더니 36% 손실…4개 중 유일하게 수익 낸 이유",
+   "kind": "issue",
+   "published": "2026-12-21T05:39:06+00:00",
+   "date": "2026-12-21",
+   "slot": "14:30",
+   "link": "https://www.youtube.com/shorts/3Y9Rem86mu0"
+  },
+  {
    "id": "2-_wdTmTS8M",
    "title": "딸기 값 한 달 새 42% 뚝…애호박은 62% 껑충인 진짜 이유",
    "kind": "issue",
@@ -176,10 +185,11 @@
    "id": "jBq96u0OHHY",
    "title": "100만 원이던 금 한 돈이 60만 원…값 떨어지는데 한은이 산 이유",
    "kind": "issue",
-   "published": "2026-12-17T22:41:04+00:00",
+   "published": "2026-12-18T07:30:00+09:00",
    "date": "2026-12-18",
    "slot": "07:30",
-   "link": "https://www.youtube.com/shorts/jBq96u0OHHY",
+   "link": "https://youtube.com/shorts/jBq96u0OHHY",
+   "approx": true,
    "threads_url": "https://www.threads.com/@freestorage_kr/post/DhER2a5k49Z",
    "instagram_url": "https://www.instagram.com/reel/DhESfkrhvFs/"
   },
@@ -489,61 +499,6 @@
    "link": "https://youtube.com/shorts/Ey2V7IjgFag",
    "approx": true,
    "threads_url": "https://www.threads.com/@freestorage_kr/post/Dg4ZI0qk_QL"
-  },
-  {
-   "id": "V98DsK4VKHM",
-   "title": "레토 2단 서랍형 모니터 받침대 LMS-DT08 (혼합 색상, 1개)",
-   "kind": "coupang",
-   "published": "2026-12-12T22:44:00+09:00",
-   "date": "2026-12-12",
-   "slot": "22:30",
-   "link": "https://youtube.com/shorts/V98DsK4VKHM",
-   "ep": "16",
-   "product": "레토 2단 서랍형 모니터 받침대 LMS-DT08 (혼합 색상, 1개)",
-   "approx": true,
-   "threads_url": "https://www.threads.com/@freestorage_kr/post/Dg4ZXsdE1bq"
-  },
-  {
-   "id": "mQCrJHe5Z5k",
-   "title": "일 맡기면 24시간 혼자 하는 AI…오픈AI가 3주 만에 또 낸 이유",
-   "kind": "issue",
-   "published": "2026-12-12T20:00:00+09:00",
-   "date": "2026-12-12",
-   "slot": "20:00",
-   "link": "https://youtube.com/shorts/mQCrJHe5Z5k",
-   "approx": true
-  },
-  {
-   "id": "8efjR-25H5M",
-   "title": "듀플렉스 쎄라아이 무선 온열 눈마사지기 (DP-EM50, 화이트)",
-   "kind": "coupang",
-   "published": "2026-12-12T17:44:00+09:00",
-   "date": "2026-12-12",
-   "slot": "17:30",
-   "link": "https://youtube.com/shorts/8efjR-25H5M",
-   "ep": "15",
-   "product": "듀플렉스 쎄라아이 무선 온열 눈마사지기 (DP-EM50, 화이트)",
-   "approx": true
-  },
-  {
-   "id": "355I6vw2L4k",
-   "title": "수능 만점자 4명 중 유일한 얼굴 공개…중3부터 폴더폰 쓴 진짜 이유",
-   "kind": "issue",
-   "published": "2026-12-12T01:20:00+09:00",
-   "date": "2026-12-12",
-   "slot": "07:30",
-   "link": "https://youtube.com/shorts/355I6vw2L4k",
-   "approx": true
-  },
-  {
-   "id": "FPmck1MlFWA",
-   "title": "일본 주식시장 점심시간에 문 닫는데…한국 때문에 결국 없애는 이유",
-   "kind": "issue",
-   "published": "2026-12-12T01:15:00+09:00",
-   "date": "2026-12-12",
-   "slot": "07:30",
-   "link": "https://youtube.com/shorts/FPmck1MlFWA",
-   "approx": true
   }
  ],
  "today_matrix": [
@@ -605,9 +560,9 @@
     "ig": "14:42"
    },
    "yt": {
-    "done": false,
-    "url": null,
-    "title": null,
+    "done": true,
+    "url": "https://www.youtube.com/shorts/3Y9Rem86mu0",
+    "title": "AI에 주식 맡겼더니 36% 손실…4개 중 유일하게 수익 낸 이유",
     "ep": null
    },
    "th": {
@@ -1171,19 +1126,19 @@
   "source": "사용자 캡처(12-19, ~12/18 집계)"
  },
  "summary": {
-  "shorts_total": 44,
-  "shorts_issue": 23,
-  "shorts_coupang": 21,
+  "shorts_total": 40,
+  "shorts_issue": 21,
+  "shorts_coupang": 19,
   "th_total": 40,
   "ig_total": 31,
   "today": "2026-12-21",
-  "today_yt": 1,
+  "today_yt": 2,
   "today_th": 1,
   "today_ig": 1,
   "deals_count": 35,
   "deals_latest": 35,
   "deals_updated": "2026-12-20",
-  "last_published": "2026-12-20T22:38:54+00:00",
+  "last_published": "2026-12-21T05:39:06+00:00",
   "channel": "프리스토리지",
   "channel_url": "https://www.youtube.com/@프리스토리지",
   "threads_url": "https://www.threads.com/@freestorage_kr",
@@ -1191,6 +1146,6 @@
   "deals_url": "https://apthink-cyber.github.io/deals/",
   "partners_id": "AF5328756",
   "target": 150000,
-  "generated_at": "2026-12-21T07:50:54+09:00"
+  "generated_at": "2026-12-21T14:42:05+09:00"
  }
 }
