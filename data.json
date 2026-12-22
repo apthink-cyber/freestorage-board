@@ -1,6 +1,16 @@
 {
  "shorts": [
   {
+   "id": "KoAzYpy8qu0",
+   "title": "혼인신고하면 100만 원, 아이 낳으면 최대 2000만 원…내년부터 현금으로 받는 이유",
+   "kind": "issue",
+   "published": "2026-12-22T14:30:00+09:00",
+   "date": "2026-12-22",
+   "slot": "14:30",
+   "link": "https://youtube.com/shorts/KoAzYpy8qu0",
+   "approx": true
+  },
+  {
    "id": "P0w88X4QGs8",
    "title": "기말고사에 '함정 문제' 하나…고려대 120명 AI 커닝에 걸린 이유",
    "kind": "issue",
@@ -621,11 +631,11 @@
     "ig": "14:42"
    },
    "yt": {
-    "done": false,
-    "url": null,
-    "title": null,
+    "done": true,
+    "url": "https://youtube.com/shorts/KoAzYpy8qu0",
+    "title": "혼인신고하면 100만 원, 아이 낳으면 최대 2000만 원…내년부터 현금으로 받는 이유",
     "ep": null,
-    "id": null
+    "id": "KoAzYpy8qu0"
    },
    "th": {
     "done": false,
@@ -717,11 +727,11 @@
    "date": "2026-12-22",
    "weekday": "화",
    "is_today": true,
-   "yt_done": 2,
+   "yt_done": 3,
    "th_done": 2,
    "ig_done": 2,
    "complete_slots": 2,
-   "missing": 12,
+   "missing": 11,
    "slots": [
     {
      "slot": "07:30",
@@ -783,11 +793,11 @@
       "ig": "14:42"
      },
      "yt": {
-      "done": false,
-      "url": null,
-      "title": null,
+      "done": true,
+      "url": "https://youtube.com/shorts/KoAzYpy8qu0",
+      "title": "혼인신고하면 100만 원, 아이 낳으면 최대 2000만 원…내년부터 현금으로 받는 이유",
       "ep": null,
-      "id": null
+      "id": "KoAzYpy8qu0"
      },
      "th": {
       "done": false,
@@ -2839,19 +2849,19 @@
   "source": "사용자 캡처(12-19, ~12/18 집계)"
  },
  "summary": {
-  "shorts_total": 44,
-  "shorts_issue": 23,
+  "shorts_total": 45,
+  "shorts_issue": 24,
   "shorts_coupang": 21,
   "th_total": 46,
   "ig_total": 37,
   "today": "2026-12-22",
-  "today_yt": 2,
+  "today_yt": 3,
   "today_th": 2,
   "today_ig": 2,
   "deals_count": 37,
   "deals_latest": 38,
   "deals_updated": "2026-12-22",
-  "last_published": "2026-12-21T22:40:04+00:00",
+  "last_published": "2026-12-22T14:30:00+09:00",
   "channel": "프리스토리지",
   "channel_url": "https://www.youtube.com/@프리스토리지",
   "threads_url": "https://www.threads.com/@freestorage_kr",
@@ -2859,6 +2869,6 @@
   "deals_url": "https://apthink-cyber.github.io/deals/",
   "partners_id": "AF5328756",
   "target": 150000,
-  "generated_at": "2026-12-22T08:37:28+09:00"
+  "generated_at": "2026-12-22T14:47:00+09:00"
  }
 }
