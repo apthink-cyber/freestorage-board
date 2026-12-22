@@ -1,6 +1,15 @@
 {
  "shorts": [
   {
+   "id": "kcTTERjdd8w",
+   "title": "메모리 100%, 가전 12.5%…삼성전자 성과급 8배 격차 난 이유",
+   "kind": "issue",
+   "published": "2026-12-22T11:08:19+00:00",
+   "date": "2026-12-22",
+   "slot": "20:00",
+   "link": "https://www.youtube.com/shorts/kcTTERjdd8w"
+  },
+  {
    "id": "VKBog7KQ5bs",
    "title": "연말 집 비울 때, 360도 회전 500만화소 실외 홈캠이 99,000원인 이유",
    "kind": "coupang",
@@ -179,10 +188,11 @@
    "id": "T0X6P0zsQX4",
    "title": "한국에선 흔한 냉동김밥인데…중국서 580만 줄 팔린 이유",
    "kind": "issue",
-   "published": "2026-12-19T11:12:46+00:00",
+   "published": "2026-12-19T20:00:00+09:00",
    "date": "2026-12-19",
    "slot": "20:00",
-   "link": "https://www.youtube.com/shorts/T0X6P0zsQX4",
+   "link": "https://youtube.com/shorts/T0X6P0zsQX4",
+   "approx": true,
    "threads_url": "https://www.threads.com/@freestorage_kr/post/DhIMkhck_ba",
    "instagram_url": "https://www.instagram.com/reel/DhINGP7yRJs/"
   },
@@ -640,11 +650,11 @@
     "ig": "20:12"
    },
    "yt": {
-    "done": false,
-    "url": null,
-    "title": null,
+    "done": true,
+    "url": "https://www.youtube.com/shorts/kcTTERjdd8w",
+    "title": "메모리 100%, 가전 12.5%…삼성전자 성과급 8배 격차 난 이유",
     "ep": null,
-    "id": null
+    "id": "kcTTERjdd8w"
    },
    "th": {
     "done": false,
@@ -686,11 +696,11 @@
    "date": "2026-12-22",
    "weekday": "화",
    "is_today": true,
-   "yt_done": 4,
+   "yt_done": 5,
    "th_done": 4,
    "ig_done": 4,
    "complete_slots": 4,
-   "missing": 6,
+   "missing": 5,
    "slots": [
     {
      "slot": "07:30",
@@ -802,11 +812,11 @@
       "ig": "20:12"
      },
      "yt": {
-      "done": false,
-      "url": null,
-      "title": null,
+      "done": true,
+      "url": "https://www.youtube.com/shorts/kcTTERjdd8w",
+      "title": "메모리 100%, 가전 12.5%…삼성전자 성과급 8배 격차 난 이유",
       "ep": null,
-      "id": null
+      "id": "kcTTERjdd8w"
      },
      "th": {
       "done": false,
@@ -1289,7 +1299,7 @@
      },
      "yt": {
       "done": true,
-      "url": "https://www.youtube.com/shorts/T0X6P0zsQX4",
+      "url": "https://youtube.com/shorts/T0X6P0zsQX4",
       "title": "한국에선 흔한 냉동김밥인데…중국서 580만 줄 팔린 이유",
       "ep": null,
       "id": "T0X6P0zsQX4"
@@ -2834,19 +2844,19 @@
   "source": "사용자 캡처(12-19, ~12/18 집계)"
  },
  "summary": {
-  "shorts_total": 41,
-  "shorts_issue": 21,
+  "shorts_total": 42,
+  "shorts_issue": 22,
   "shorts_coupang": 20,
   "th_total": 49,
   "ig_total": 40,
   "today": "2026-12-22",
-  "today_yt": 4,
+  "today_yt": 5,
   "today_th": 4,
   "today_ig": 4,
   "deals_count": 39,
   "deals_latest": 40,
   "deals_updated": "2026-12-22",
-  "last_published": "2026-12-22T09:30:24+00:00",
+  "last_published": "2026-12-22T11:08:19+00:00",
   "channel": "프리스토리지",
   "channel_url": "https://www.youtube.com/@프리스토리지",
   "threads_url": "https://www.threads.com/@freestorage_kr",
@@ -2854,6 +2864,6 @@
   "deals_url": "https://apthink-cyber.github.io/deals/",
   "partners_id": "AF5328756",
   "target": 150000,
-  "generated_at": "2026-12-22T18:36:22+09:00"
+  "generated_at": "2026-12-22T20:12:30+09:00"
  }
 }
