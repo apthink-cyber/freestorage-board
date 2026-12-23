@@ -1,6 +1,15 @@
 {
  "shorts": [
   {
+   "id": "ETYvEmYLfuM",
+   "title": "인터넷 로또 1등 당첨금, 이제 은행 안 가고 계좌로 받는 이유",
+   "kind": "issue",
+   "published": "2026-12-23T11:09:50+00:00",
+   "date": "2026-12-23",
+   "slot": "20:00",
+   "link": "https://www.youtube.com/shorts/ETYvEmYLfuM"
+  },
+  {
    "id": "1elQEJIGUDA",
    "title": "연말 손님 오면 침대가 없죠, 3단 접이식 매트리스가 9만 원대인 이유",
    "kind": "coupang",
@@ -179,10 +188,11 @@
    "id": "2-_wdTmTS8M",
    "title": "딸기 값 한 달 새 42% 뚝…애호박은 62% 껑충인 진짜 이유",
    "kind": "issue",
-   "published": "2026-12-20T22:38:54+00:00",
+   "published": "2026-12-21T07:30:00+09:00",
    "date": "2026-12-21",
    "slot": "07:30",
-   "link": "https://www.youtube.com/shorts/2-_wdTmTS8M",
+   "link": "https://youtube.com/shorts/2-_wdTmTS8M",
+   "approx": true,
    "threads_url": "https://www.threads.com/@freestorage_kr/post/DhMAKlhkwzH",
    "instagram_url": "https://www.instagram.com/reel/DhMA1n3PV8x/"
   },
@@ -506,58 +516,6 @@
    "approx": true,
    "threads_url": "https://www.threads.com/@freestorage_kr/post/Dg_IRZkk2Pg",
    "instagram_url": "https://www.instagram.com/p/Dg_IlCSJJRS/"
-  },
-  {
-   "id": "lJF2Z8sfGTA",
-   "title": "파나소닉 접이식 LED 스탠드 HHLT0339 (화이트, 1개)",
-   "kind": "coupang",
-   "published": "2026-12-15T17:44:00+09:00",
-   "date": "2026-12-15",
-   "slot": "17:30",
-   "link": "https://youtube.com/shorts/lJF2Z8sfGTA",
-   "ep": "23",
-   "product": "파나소닉 접이식 LED 스탠드 HHLT0339 (화이트, 1개)",
-   "approx": true,
-   "threads_url": "https://www.threads.com/@freestorage_kr/post/Dg_gIL0E_E3",
-   "instagram_url": "https://www.instagram.com/p/DhANLADPlIS/"
-  },
-  {
-   "id": "sgQlolNYTL4",
-   "title": "코스피 5000선 붕괴…외국인이 8일 연속 판 이유",
-   "kind": "issue",
-   "published": "2026-12-15T14:30:00+09:00",
-   "date": "2026-12-15",
-   "slot": "14:30",
-   "link": "https://youtube.com/shorts/sgQlolNYTL4",
-   "approx": true,
-   "threads_url": "https://www.threads.com/@freestorage_kr/post/Dg9TwYJE8Tr",
-   "instagram_url": "https://www.instagram.com/p/Dg9UKbhhEmi/"
-  },
-  {
-   "id": "SCMRrTxWiZM",
-   "title": "QCY 블루투스 이어폰 QCY-T13 APP (화이트, 1개)",
-   "kind": "coupang",
-   "published": "2026-12-15T11:11:00+09:00",
-   "date": "2026-12-15",
-   "slot": "11:00",
-   "link": "https://youtube.com/shorts/SCMRrTxWiZM",
-   "ep": "22",
-   "product": "QCY 블루투스 이어폰 QCY-T13 APP (화이트, 1개)",
-   "approx": true,
-   "threads_url": "https://www.threads.com/@freestorage_kr/post/Dg9n7yek0NS",
-   "instagram_url": "https://www.instagram.com/p/Dg_gugtJY1s/"
-  },
-  {
-   "id": "GKKTnWM6nbs",
-   "title": "신혼부부 평균소득 8천만원…그런데 절반은 아이가 없다",
-   "kind": "issue",
-   "published": "2026-12-15T07:30:00+09:00",
-   "date": "2026-12-15",
-   "slot": "07:30",
-   "link": "https://youtube.com/shorts/GKKTnWM6nbs",
-   "approx": true,
-   "threads_url": "https://www.threads.com/@freestorage_kr/post/Dg8jjqjk9uv",
-   "instagram_url": "https://www.instagram.com/p/Dg8kGCQBNxF/"
   }
  ],
  "today_matrix": [
@@ -671,11 +629,11 @@
     "ig": "20:12"
    },
    "yt": {
-    "done": false,
-    "url": null,
-    "title": null,
+    "done": true,
+    "url": "https://www.youtube.com/shorts/ETYvEmYLfuM",
+    "title": "인터넷 로또 1등 당첨금, 이제 은행 안 가고 계좌로 받는 이유",
     "ep": null,
-    "id": null
+    "id": "ETYvEmYLfuM"
    },
    "th": {
     "done": false,
@@ -717,11 +675,11 @@
    "date": "2026-12-23",
    "weekday": "수",
    "is_today": true,
-   "yt_done": 4,
+   "yt_done": 5,
    "th_done": 4,
    "ig_done": 4,
    "complete_slots": 4,
-   "missing": 6,
+   "missing": 5,
    "slots": [
     {
      "slot": "07:30",
@@ -833,11 +791,11 @@
       "ig": "20:12"
      },
      "yt": {
-      "done": false,
-      "url": null,
-      "title": null,
+      "done": true,
+      "url": "https://www.youtube.com/shorts/ETYvEmYLfuM",
+      "title": "인터넷 로또 1등 당첨금, 이제 은행 안 가고 계좌로 받는 이유",
       "ep": null,
-      "id": null
+      "id": "ETYvEmYLfuM"
      },
      "th": {
       "done": false,
@@ -1058,7 +1016,7 @@
      },
      "yt": {
       "done": true,
-      "url": "https://www.youtube.com/shorts/2-_wdTmTS8M",
+      "url": "https://youtube.com/shorts/2-_wdTmTS8M",
       "title": "딸기 값 한 달 새 42% 뚝…애호박은 62% 껑충인 진짜 이유",
       "ep": null,
       "id": "2-_wdTmTS8M"
@@ -2013,11 +1971,11 @@
    "date": "2026-12-15",
    "weekday": "화",
    "is_today": false,
-   "yt_done": 4,
+   "yt_done": 0,
    "th_done": 4,
-   "ig_done": 4,
-   "complete_slots": 4,
-   "missing": 6,
+   "ig_done": 3,
+   "complete_slots": 0,
+   "missing": 11,
    "slots": [
     {
      "slot": "07:30",
@@ -2029,11 +1987,11 @@
       "ig": "07:42"
      },
      "yt": {
-      "done": true,
-      "url": "https://youtube.com/shorts/GKKTnWM6nbs",
-      "title": "신혼부부 평균소득 8천만원…그런데 절반은 아이가 없다",
+      "done": false,
+      "url": null,
+      "title": null,
       "ep": null,
-      "id": "GKKTnWM6nbs"
+      "id": null
      },
      "th": {
       "done": true,
@@ -2054,19 +2012,19 @@
       "ig": "11:24"
      },
      "yt": {
-      "done": true,
-      "url": "https://youtube.com/shorts/SCMRrTxWiZM",
-      "title": "QCY 블루투스 이어폰 QCY-T13 APP (화이트, 1개)",
-      "ep": "22",
-      "id": "SCMRrTxWiZM"
+      "done": false,
+      "url": null,
+      "title": null,
+      "ep": null,
+      "id": null
      },
      "th": {
       "done": true,
-      "url": "https://www.threads.com/@freestorage_kr/post/Dg9n7yek0NS"
+      "url": "https://www.threads.com/@freestorage_kr/post/Dg87O4aEwrb"
      },
      "ig": {
       "done": true,
-      "url": "https://www.instagram.com/p/Dg_gugtJY1s/"
+      "url": "https://www.instagram.com/p/Dg87-SOPsPN/"
      }
     },
     {
@@ -2079,11 +2037,11 @@
       "ig": "14:42"
      },
      "yt": {
-      "done": true,
-      "url": "https://youtube.com/shorts/sgQlolNYTL4",
-      "title": "코스피 5000선 붕괴…외국인이 8일 연속 판 이유",
+      "done": false,
+      "url": null,
+      "title": null,
       "ep": null,
-      "id": "sgQlolNYTL4"
+      "id": null
      },
      "th": {
       "done": true,
@@ -2104,19 +2062,19 @@
       "ig": "17:54"
      },
      "yt": {
-      "done": true,
-      "url": "https://youtube.com/shorts/lJF2Z8sfGTA",
-      "title": "파나소닉 접이식 LED 스탠드 HHLT0339 (화이트, 1개)",
-      "ep": "23",
-      "id": "lJF2Z8sfGTA"
+      "done": false,
+      "url": null,
+      "title": null,
+      "ep": null,
+      "id": null
      },
      "th": {
       "done": true,
-      "url": "https://www.threads.com/@freestorage_kr/post/Dg_gIL0E_E3"
+      "url": "https://www.threads.com/@freestorage_kr/post/Dg9n7yek0NS"
      },
      "ig": {
-      "done": true,
-      "url": "https://www.instagram.com/p/DhANLADPlIS/"
+      "done": false,
+      "url": null
      }
     },
     {
@@ -3066,19 +3024,19 @@
   "source": "사용자 캡처(12-19, ~12/18 집계)"
  },
  "summary": {
-  "shorts_total": 43,
-  "shorts_issue": 22,
-  "shorts_coupang": 21,
+  "shorts_total": 40,
+  "shorts_issue": 21,
+  "shorts_coupang": 19,
   "th_total": 55,
   "ig_total": 48,
   "today": "2026-12-23",
-  "today_yt": 4,
+  "today_yt": 5,
   "today_th": 4,
   "today_ig": 4,
   "deals_count": 42,
   "deals_latest": 42,
   "deals_updated": "2026-12-23",
-  "last_published": "2026-12-23T08:54:09+00:00",
+  "last_published": "2026-12-23T11:09:50+00:00",
   "channel": "프리스토리지",
   "channel_url": "https://www.youtube.com/@프리스토리지",
   "threads_url": "https://www.threads.com/@freestorage_kr",
@@ -3086,6 +3044,6 @@
   "deals_url": "https://apthink-cyber.github.io/deals/",
   "partners_id": "AF5328756",
   "target": 150000,
-  "generated_at": "2026-12-23T18:02:45+09:00"
+  "generated_at": "2026-12-23T20:13:42+09:00"
  }
 }
