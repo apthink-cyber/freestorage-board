@@ -117,7 +117,7 @@
    "kind": "coupang",
    "published": "2026-12-22T06:29:18+00:00",
    "date": "2026-12-22",
-   "slot": "17:30",
+   "slot": "22:30",
    "link": "https://www.youtube.com/shorts/0tMSGXXopOU",
    "ep": "39",
    "product": "홈플래닛 리모컨 컨벡션 히터, NDFL1709R",
@@ -1001,11 +1001,11 @@
    "date": "2026-12-22",
    "weekday": "화",
    "is_today": false,
-   "yt_done": 5,
-   "th_done": 5,
-   "ig_done": 5,
-   "complete_slots": 5,
-   "missing": 3,
+   "yt_done": 6,
+   "th_done": 6,
+   "ig_done": 6,
+   "complete_slots": 6,
+   "missing": 0,
    "slots": [
     {
      "slot": "07:30",
@@ -1142,19 +1142,19 @@
       "ig": "22:54"
      },
      "yt": {
-      "done": false,
-      "url": null,
-      "title": null,
-      "ep": null,
-      "id": null
+      "done": true,
+      "url": "https://www.youtube.com/shorts/0tMSGXXopOU",
+      "title": "온풍기 팬 소리 싫었다면, 67% 할인 골드박스 컨벡션 히터 49,990원",
+      "ep": "39",
+      "id": "0tMSGXXopOU"
      },
      "th": {
-      "done": false,
-      "url": null
+      "done": true,
+      "url": "https://www.threads.com/@freestorage_kr/post/DhPasJsEzxp"
      },
      "ig": {
-      "done": false,
-      "url": null
+      "done": true,
+      "url": "https://www.instagram.com/reel/DhPa_AThL2x/"
      }
     }
    ]
@@ -3208,6 +3208,6 @@
   "deals_url": "https://apthink-cyber.github.io/deals/",
   "partners_id": "AF5328756",
   "target": 150000,
-  "generated_at": "2026-12-24T08:10:49+09:00"
+  "generated_at": "2026-12-24T08:30:50+09:00"
  }
 }
