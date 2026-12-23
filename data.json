@@ -1,6 +1,16 @@
 {
  "shorts": [
   {
+   "id": "HEs3Arc-tx4",
+   "title": "한국은행도 세종으로…174개 공공기관 3만 5천 명 지방 이전, 최대 2510만 원",
+   "kind": "issue",
+   "published": "2026-12-23T14:30:00+09:00",
+   "date": "2026-12-23",
+   "slot": "14:30",
+   "link": "https://youtube.com/shorts/HEs3Arc-tx4",
+   "approx": true
+  },
+  {
    "id": "qkGs-p_bsgw",
    "title": "바이탈플랜트 인덕션 롤팬 뉴오리지널 밀크, 25cm, 1개",
    "kind": "coupang",
@@ -594,11 +604,11 @@
     "ig": "14:42"
    },
    "yt": {
-    "done": false,
-    "url": null,
-    "title": null,
+    "done": true,
+    "url": "https://youtube.com/shorts/HEs3Arc-tx4",
+    "title": "한국은행도 세종으로…174개 공공기관 3만 5천 명 지방 이전, 최대 2510만 원",
     "ep": null,
-    "id": null
+    "id": "HEs3Arc-tx4"
    },
    "th": {
     "done": false,
@@ -690,11 +700,11 @@
    "date": "2026-12-23",
    "weekday": "수",
    "is_today": true,
-   "yt_done": 2,
+   "yt_done": 3,
    "th_done": 2,
    "ig_done": 2,
    "complete_slots": 2,
-   "missing": 12,
+   "missing": 11,
    "slots": [
     {
      "slot": "07:30",
@@ -756,11 +766,11 @@
       "ig": "14:42"
      },
      "yt": {
-      "done": false,
-      "url": null,
-      "title": null,
+      "done": true,
+      "url": "https://youtube.com/shorts/HEs3Arc-tx4",
+      "title": "한국은행도 세종으로…174개 공공기관 3만 5천 명 지방 이전, 최대 2510만 원",
       "ep": null,
-      "id": null
+      "id": "HEs3Arc-tx4"
      },
      "th": {
       "done": false,
@@ -3026,19 +3036,19 @@
   "source": "사용자 캡처(12-19, ~12/18 집계)"
  },
  "summary": {
-  "shorts_total": 41,
-  "shorts_issue": 21,
+  "shorts_total": 42,
+  "shorts_issue": 22,
   "shorts_coupang": 20,
   "th_total": 53,
   "ig_total": 46,
   "today": "2026-12-23",
-  "today_yt": 2,
+  "today_yt": 3,
   "today_th": 2,
   "today_ig": 2,
   "deals_count": 41,
   "deals_latest": 41,
   "deals_updated": "2026-12-23",
-  "last_published": "2026-12-23T13:44:00+09:00",
+  "last_published": "2026-12-23T14:30:00+09:00",
   "channel": "프리스토리지",
   "channel_url": "https://www.youtube.com/@프리스토리지",
   "threads_url": "https://www.threads.com/@freestorage_kr",
@@ -3046,6 +3056,6 @@
   "deals_url": "https://apthink-cyber.github.io/deals/",
   "partners_id": "AF5328756",
   "target": 150000,
-  "generated_at": "2026-12-23T13:54:15+09:00"
+  "generated_at": "2026-12-23T14:44:46+09:00"
  }
 }
