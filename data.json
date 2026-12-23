@@ -8,7 +8,8 @@
    "date": "2026-12-23",
    "slot": "20:00",
    "link": "https://www.youtube.com/shorts/ETYvEmYLfuM",
-   "threads_url": "https://www.threads.com/@freestorage_kr/post/DhSf7q1k3rS"
+   "threads_url": "https://www.threads.com/@freestorage_kr/post/DhSf7q1k3rS",
+   "instagram_url": "https://www.instagram.com/reel/DhSgByotu7w/"
   },
   {
    "id": "1elQEJIGUDA",
@@ -641,8 +642,8 @@
     "url": "https://www.threads.com/@freestorage_kr/post/DhSf7q1k3rS"
    },
    "ig": {
-    "done": false,
-    "url": null
+    "done": true,
+    "url": "https://www.instagram.com/reel/DhSgByotu7w/"
    }
   },
   {
@@ -678,9 +679,9 @@
    "is_today": true,
    "yt_done": 5,
    "th_done": 5,
-   "ig_done": 4,
-   "complete_slots": 4,
-   "missing": 4,
+   "ig_done": 5,
+   "complete_slots": 5,
+   "missing": 3,
    "slots": [
     {
      "slot": "07:30",
@@ -803,8 +804,8 @@
       "url": "https://www.threads.com/@freestorage_kr/post/DhSf7q1k3rS"
      },
      "ig": {
-      "done": false,
-      "url": null
+      "done": true,
+      "url": "https://www.instagram.com/reel/DhSgByotu7w/"
      }
     },
     {
@@ -3029,11 +3030,11 @@
   "shorts_issue": 21,
   "shorts_coupang": 19,
   "th_total": 56,
-  "ig_total": 48,
+  "ig_total": 49,
   "today": "2026-12-23",
   "today_yt": 5,
   "today_th": 5,
-  "today_ig": 4,
+  "today_ig": 5,
   "deals_count": 42,
   "deals_latest": 42,
   "deals_updated": "2026-12-23",
@@ -3045,6 +3046,6 @@
   "deals_url": "https://apthink-cyber.github.io/deals/",
   "partners_id": "AF5328756",
   "target": 150000,
-  "generated_at": "2026-12-23T20:17:03+09:00"
+  "generated_at": "2026-12-23T20:18:57+09:00"
  }
 }
