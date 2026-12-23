@@ -1,6 +1,21 @@
 {
  "shorts": [
   {
+   "id": "qkGs-p_bsgw",
+   "title": "바이탈플랜트 인덕션 롤팬 뉴오리지널 밀크, 25cm, 1개",
+   "kind": "coupang",
+   "published": "2026-12-23T13:44:00+09:00",
+   "date": "2026-12-23",
+   "slot": "11:00",
+   "link": "https://youtube.com/shorts/qkGs-p_bsgw",
+   "ep": "41",
+   "product": "바이탈플랜트 인덕션 롤팬 뉴오리지널 밀크, 25cm, 1개",
+   "approx": true,
+   "threads_url": "https://www.threads.com/@freestorage_kr/post/DhRzXYJE-1Y",
+   "threads_reply_url": "https://www.threads.com/@freestorage_kr/post/DhRzaPek0LN",
+   "instagram_url": "https://www.instagram.com/reel/DhRzxQzBHNI/"
+  },
+  {
    "id": "6D0tyo1Q0qs",
    "title": "10인용 압력밥솥이 13만 원, 쿠첸 더 핏 슬림이 골드박스 역대 최저인 이유",
    "kind": "coupang",
@@ -555,18 +570,18 @@
    },
    "yt": {
     "done": true,
-    "url": "https://www.youtube.com/shorts/6D0tyo1Q0qs",
-    "title": "10인용 압력밥솥이 13만 원, 쿠첸 더 핏 슬림이 골드박스 역대 최저인 이유",
-    "ep": "37",
-    "id": "6D0tyo1Q0qs"
+    "url": "https://youtube.com/shorts/qkGs-p_bsgw",
+    "title": "바이탈플랜트 인덕션 롤팬 뉴오리지널 밀크, 25cm, 1개",
+    "ep": "41",
+    "id": "qkGs-p_bsgw"
    },
    "th": {
     "done": true,
-    "url": "https://www.threads.com/@freestorage_kr/post/DhRZ-mZE6Tt"
+    "url": "https://www.threads.com/@freestorage_kr/post/DhRzXYJE-1Y"
    },
    "ig": {
     "done": true,
-    "url": "https://www.instagram.com/reel/DhRak1NtrES/"
+    "url": "https://www.instagram.com/reel/DhRzxQzBHNI/"
    }
   },
   {
@@ -717,18 +732,18 @@
      },
      "yt": {
       "done": true,
-      "url": "https://www.youtube.com/shorts/6D0tyo1Q0qs",
-      "title": "10인용 압력밥솥이 13만 원, 쿠첸 더 핏 슬림이 골드박스 역대 최저인 이유",
-      "ep": "37",
-      "id": "6D0tyo1Q0qs"
+      "url": "https://youtube.com/shorts/qkGs-p_bsgw",
+      "title": "바이탈플랜트 인덕션 롤팬 뉴오리지널 밀크, 25cm, 1개",
+      "ep": "41",
+      "id": "qkGs-p_bsgw"
      },
      "th": {
       "done": true,
-      "url": "https://www.threads.com/@freestorage_kr/post/DhRZ-mZE6Tt"
+      "url": "https://www.threads.com/@freestorage_kr/post/DhRzXYJE-1Y"
      },
      "ig": {
       "done": true,
-      "url": "https://www.instagram.com/reel/DhRak1NtrES/"
+      "url": "https://www.instagram.com/reel/DhRzxQzBHNI/"
      }
     },
     {
@@ -2456,6 +2471,19 @@
  ],
  "deals": [
   {
+   "id": 41,
+   "name": "바이탈플랜트 인덕션 롤팬 뉴오리지널 밀크, 25cm, 1개",
+   "point": "삼겹살 알아서 굽는 롤팬, 골드박스 109,800원",
+   "category": "주방·생활",
+   "price": 109800,
+   "listPrice": 399000,
+   "discount": 72,
+   "url": "https://link.coupang.com/a/jHYIsA73eK",
+   "updated": "2026-12-23",
+   "reason": "연말 홈파티에서 삼겹살을 굽고 볶음밥을 볶을 때 계속 뒤집어야 하는 번거로움을 줄여 주는 자동 회전 냄비입니다. 팬 안의 360도 이중 회전날개가 약 9rpm으로 돌며 재료를 뒤집고 섞어 주고, 기울어진 팬 구조와 주전자형 배출구로 고기 기름을 따라내기 쉽습니다. 25",
+   "image": "images/p41.jpg"
+  },
+  {
    "id": 40,
    "name": "티피링크 500만화소 회전형 홈 카메라 실외용, Tapo C530WS, 1개",
    "point": "연말 빈집 지키는 실외 홈캠 99,000원",
@@ -2998,19 +3026,19 @@
   "source": "사용자 캡처(12-19, ~12/18 집계)"
  },
  "summary": {
-  "shorts_total": 40,
+  "shorts_total": 41,
   "shorts_issue": 21,
-  "shorts_coupang": 19,
-  "th_total": 52,
-  "ig_total": 45,
+  "shorts_coupang": 20,
+  "th_total": 53,
+  "ig_total": 46,
   "today": "2026-12-23",
   "today_yt": 2,
   "today_th": 2,
   "today_ig": 2,
-  "deals_count": 40,
-  "deals_latest": 40,
+  "deals_count": 41,
+  "deals_latest": 41,
   "deals_updated": "2026-12-23",
-  "last_published": "2026-12-23T00:59:30+00:00",
+  "last_published": "2026-12-23T13:44:00+09:00",
   "channel": "프리스토리지",
   "channel_url": "https://www.youtube.com/@프리스토리지",
   "threads_url": "https://www.threads.com/@freestorage_kr",
@@ -3018,6 +3046,6 @@
   "deals_url": "https://apthink-cyber.github.io/deals/",
   "partners_id": "AF5328756",
   "target": 150000,
-  "generated_at": "2026-12-23T10:14:50+09:00"
+  "generated_at": "2026-12-23T13:54:15+09:00"
  }
 }
