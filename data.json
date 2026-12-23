@@ -67,7 +67,7 @@
    "kind": "coupang",
    "published": "2026-12-23T00:59:30+00:00",
    "date": "2026-12-23",
-   "slot": "11:00",
+   "slot": "22:30",
    "link": "https://www.youtube.com/shorts/6D0tyo1Q0qs",
    "ep": "37",
    "product": "쿠첸 더 핏 슬림 전기압력밥솥 10인용, CRS-FSWD1040W, WHITE",
@@ -839,11 +839,11 @@
    "date": "2026-12-23",
    "weekday": "수",
    "is_today": false,
-   "yt_done": 5,
-   "th_done": 5,
-   "ig_done": 5,
-   "complete_slots": 5,
-   "missing": 3,
+   "yt_done": 6,
+   "th_done": 6,
+   "ig_done": 6,
+   "complete_slots": 6,
+   "missing": 0,
    "slots": [
     {
      "slot": "07:30",
@@ -980,19 +980,19 @@
       "ig": "22:54"
      },
      "yt": {
-      "done": false,
-      "url": null,
-      "title": null,
-      "ep": null,
-      "id": null
+      "done": true,
+      "url": "https://www.youtube.com/shorts/6D0tyo1Q0qs",
+      "title": "10인용 압력밥솥이 13만 원, 쿠첸 더 핏 슬림이 골드박스 역대 최저인 이유",
+      "ep": "37",
+      "id": "6D0tyo1Q0qs"
      },
      "th": {
-      "done": false,
-      "url": null
+      "done": true,
+      "url": "https://www.threads.com/@freestorage_kr/post/DhRZ-mZE6Tt"
      },
      "ig": {
-      "done": false,
-      "url": null
+      "done": true,
+      "url": "https://www.instagram.com/reel/DhRak1NtrES/"
      }
     }
    ]
@@ -3208,6 +3208,6 @@
   "deals_url": "https://apthink-cyber.github.io/deals/",
   "partners_id": "AF5328756",
   "target": 150000,
-  "generated_at": "2026-12-24T07:55:16+09:00"
+  "generated_at": "2026-12-24T08:10:49+09:00"
  }
 }

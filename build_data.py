@@ -56,6 +56,13 @@ SLOTS_META = [
 ]
 MAX_SHORTS = 40
 
+# 예정 회차보다 일찍(또는 늦게) 발행돼 시각 기준 자동 배정(_slot_for_clock)이 다른 회차와
+# 겹치는 영상의 회차를 영상 ID 단위로 고정한다. 예: #37은 12-23 09:59 KST 공개라 자동 배정이
+# 11:00(이미 #41)로 가므로, 원래 예정 회차인 야간 쿠팡 22:30으로 둔다.
+SLOT_OVERRIDES = {
+    "6D0tyo1Q0qs": "22:30",  # #37 쿠첸 더 핏 슬림 전기압력밥솥 10인용 (2026-12-23)
+}
+
 NOTES_ISSUE_REL = os.path.join("scheduled-actions", "📰-네이버-첫화면-이슈-쇼츠-매일-업로드", "notes.md")
 NOTES_DEAL_REL = os.path.join("scheduled-actions", "🛍️-매일-저녁-쿠팡-꿀템-쇼츠-업로드", "notes.md")
 NOTES_TH_ISSUE_REL = os.path.join("scheduled-actions", "🧵-쓰레드-네이버-이슈-매일-발행", "notes.md")
@@ -489,7 +496,7 @@ def _build_shorts_and_social(ws, rss):
         kind = rec.get("kind") or ("coupang" if rec.get("product") else "issue")
         kdate = _kst_date(published)
         kclock = _kst_clock(published) or rec.get("clock")
-        kslot = _slot_for_clock(kind, kclock)
+        kslot = SLOT_OVERRIDES.get(vid) or _slot_for_clock(kind, kclock)
         ep = str(rec["ep"]) if rec.get("ep") else None
 
         th_match = th_by_vid.get(vid) or (ep and th_by_ep.get(ep)) or (kslot and th_by_slot.get((kdate, kslot)))
