@@ -1,6 +1,21 @@
 {
  "shorts": [
   {
+   "id": "Hh4pSOjUYcc",
+   "title": "마른파이브 여성용 히트터치 기모 발열내의 세트",
+   "kind": "coupang",
+   "published": "2026-12-24T17:58:00+09:00",
+   "date": "2026-12-24",
+   "slot": "17:30",
+   "link": "https://youtube.com/shorts/Hh4pSOjUYcc",
+   "ep": "44",
+   "product": "마른파이브 여성용 히트터치 기모 발열내의 세트",
+   "approx": true,
+   "threads_url": "https://www.threads.com/@freestorage_kr/post/DhU1O7fEwfQ",
+   "threads_reply_url": "https://www.threads.com/@freestorage_kr/post/DhU1Ts7E0Q1",
+   "instagram_url": "https://www.instagram.com/reel/DhU1jnMO3Rp/"
+  },
+  {
    "id": "jXJJWOp9lfg",
    "title": "9년 만에 끝난 '세기의 이혼'…9천440억, 하루 이자만 1억 3천만 원",
    "kind": "issue",
@@ -622,19 +637,19 @@
     "ig": "17:54"
    },
    "yt": {
-    "done": false,
-    "url": null,
-    "title": null,
-    "ep": null,
-    "id": null
+    "done": true,
+    "url": "https://youtube.com/shorts/Hh4pSOjUYcc",
+    "title": "마른파이브 여성용 히트터치 기모 발열내의 세트",
+    "ep": "44",
+    "id": "Hh4pSOjUYcc"
    },
    "th": {
-    "done": false,
-    "url": null
+    "done": true,
+    "url": "https://www.threads.com/@freestorage_kr/post/DhU1O7fEwfQ"
    },
    "ig": {
-    "done": false,
-    "url": null
+    "done": true,
+    "url": "https://www.instagram.com/reel/DhU1jnMO3Rp/"
    }
   },
   {
@@ -693,11 +708,11 @@
    "date": "2026-12-24",
    "weekday": "목",
    "is_today": true,
-   "yt_done": 3,
-   "th_done": 3,
-   "ig_done": 3,
-   "complete_slots": 3,
-   "missing": 9,
+   "yt_done": 4,
+   "th_done": 4,
+   "ig_done": 4,
+   "complete_slots": 4,
+   "missing": 6,
    "slots": [
     {
      "slot": "07:30",
@@ -784,19 +799,19 @@
       "ig": "17:54"
      },
      "yt": {
-      "done": false,
-      "url": null,
-      "title": null,
-      "ep": null,
-      "id": null
+      "done": true,
+      "url": "https://youtube.com/shorts/Hh4pSOjUYcc",
+      "title": "마른파이브 여성용 히트터치 기모 발열내의 세트",
+      "ep": "44",
+      "id": "Hh4pSOjUYcc"
      },
      "th": {
-      "done": false,
-      "url": null
+      "done": true,
+      "url": "https://www.threads.com/@freestorage_kr/post/DhU1O7fEwfQ"
      },
      "ig": {
-      "done": false,
-      "url": null
+      "done": true,
+      "url": "https://www.instagram.com/reel/DhU1jnMO3Rp/"
      }
     },
     {
@@ -2636,6 +2651,19 @@
  ],
  "deals": [
   {
+   "id": 44,
+   "name": "마른파이브 여성용 히트터치 기모 발열내의 세트",
+   "point": "정가 25,800→와우 12,740원, 발열내의 상하세트",
+   "category": "생활·패션",
+   "price": 16480,
+   "listPrice": 25800,
+   "discount": 36,
+   "url": "https://link.coupang.com/a/jJVQmsISlw",
+   "updated": "2026-12-24",
+   "reason": "마른파이브 히트터치 초극세사 기모 발열내의로, 라운드넥 긴소매 상의와 하의가 한 세트입니다. 폴리에스터 91%·폴리우레탄 9%의 얇고 가벼운 기모 원단이라 겉옷 안에 받쳐 입기 좋고, FREE(44~66)/XL(66~88) 두 사이즈에 블랙·그레이·스킨 3색입니다. 2",
+   "image": "images/p44.jpg"
+  },
+  {
    "id": 43,
    "name": "센텔리안24 마데카 더마 마스크 톤브라이트닝 포뮬러, 3개, 10개입",
    "point": "정가 6만→19,930원, 30매 마스크팩 장당 664원",
@@ -3217,19 +3245,19 @@
   "source": "사용자 캡처(12-19, ~12/18 집계)"
  },
  "summary": {
-  "shorts_total": 41,
+  "shorts_total": 42,
   "shorts_issue": 21,
-  "shorts_coupang": 20,
-  "th_total": 59,
-  "ig_total": 52,
+  "shorts_coupang": 21,
+  "th_total": 60,
+  "ig_total": 53,
   "today": "2026-12-24",
-  "today_yt": 3,
-  "today_th": 3,
-  "today_ig": 3,
-  "deals_count": 43,
-  "deals_latest": 43,
+  "today_yt": 4,
+  "today_th": 4,
+  "today_ig": 4,
+  "deals_count": 44,
+  "deals_latest": 44,
   "deals_updated": "2026-12-24",
-  "last_published": "2026-12-24T05:46:29+00:00",
+  "last_published": "2026-12-24T17:58:00+09:00",
   "channel": "프리스토리지",
   "channel_url": "https://www.youtube.com/@프리스토리지",
   "threads_url": "https://www.threads.com/@freestorage_kr",
@@ -3237,6 +3265,6 @@
   "deals_url": "https://apthink-cyber.github.io/deals/",
   "partners_id": "AF5328756",
   "target": 150000,
-  "generated_at": "2026-12-24T14:59:44+09:00"
+  "generated_at": "2026-12-24T18:06:05+09:00"
  }
 }
