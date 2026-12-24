@@ -1,16 +1,24 @@
 {
  "shorts": [
   {
+   "id": "jXJJWOp9lfg",
+   "title": "9년 만에 끝난 '세기의 이혼'…9천440억, 하루 이자만 1억 3천만 원",
+   "kind": "issue",
+   "published": "2026-12-24T05:46:29+00:00",
+   "date": "2026-12-24",
+   "slot": "14:30",
+   "link": "https://www.youtube.com/shorts/jXJJWOp9lfg"
+  },
+  {
    "id": "1sChdGfj4Dw",
-   "title": "센텔리안24 마데카 더마 마스크 톤브라이트닝 포뮬러, 3개, 10개입",
+   "title": "정가 6만 원 마스크팩이 오늘 19,930원, 후기엔 '금방 마른다'는 말도",
    "kind": "coupang",
-   "published": "2026-12-24T12:05:00+09:00",
+   "published": "2026-12-24T03:06:16+00:00",
    "date": "2026-12-24",
    "slot": "11:00",
-   "link": "https://youtube.com/shorts/1sChdGfj4Dw",
+   "link": "https://www.youtube.com/shorts/1sChdGfj4Dw",
    "ep": "43",
    "product": "센텔리안24 마데카 더마 마스크 톤브라이트닝 포뮬러, 3개, 10개입",
-   "approx": true,
    "threads_url": "https://www.threads.com/@freestorage_kr/post/DhUM90dk8ZH",
    "threads_reply_url": "https://www.threads.com/@freestorage_kr/post/DhUNCTFkzOH",
    "instagram_url": "https://www.instagram.com/reel/DhUNU2pvRia/"
@@ -177,26 +185,16 @@
    "instagram_url": "https://www.instagram.com/reel/DhOi2visfbw/"
   },
   {
-   "id": "KUOwsyqPLa0",
-   "title": "현역병 대신 3년 기술부사관…전역 때 최대 1억, 60%는 내 돈",
-   "kind": "issue",
-   "published": "2026-12-21T11:08:45+00:00",
-   "date": "2026-12-21",
-   "slot": "20:00",
-   "link": "https://www.youtube.com/shorts/KUOwsyqPLa0",
-   "threads_url": "https://www.threads.com/@freestorage_kr/post/DhNWMVVk1mI",
-   "instagram_url": "https://www.instagram.com/p/DhNWh3MhKQn/"
-  },
-  {
    "id": "2N99cMqgjZU",
-   "title": "로봇청소기가 12만 원, 프리티케어 C2 물걸레 겸용이 골드박스인 이유",
+   "title": "프리티케어 로봇청소기 물걸레 겸용 자율주행 강력흡입 자동충전 대용량, C2",
    "kind": "coupang",
-   "published": "2026-12-21T07:25:42+00:00",
+   "published": "2026-12-21T16:25:00+09:00",
    "date": "2026-12-21",
    "slot": "17:30",
-   "link": "https://www.youtube.com/shorts/2N99cMqgjZU",
+   "link": "https://youtube.com/shorts/2N99cMqgjZU",
    "ep": "36",
    "product": "프리티케어 로봇청소기 물걸레 겸용 자율주행 강력흡입 자동충전 대용량, C2",
+   "approx": true,
    "threads_url": "https://www.threads.com/@freestorage_kr/post/DhM8YLOE-RV",
    "threads_reply_url": "https://www.threads.com/@freestorage_kr/post/DhM8cKCk0JN",
    "instagram_url": "https://www.instagram.com/p/DhM80qOhCko/"
@@ -572,8 +570,8 @@
    },
    "yt": {
     "done": true,
-    "url": "https://youtube.com/shorts/1sChdGfj4Dw",
-    "title": "센텔리안24 마데카 더마 마스크 톤브라이트닝 포뮬러, 3개, 10개입",
+    "url": "https://www.youtube.com/shorts/1sChdGfj4Dw",
+    "title": "정가 6만 원 마스크팩이 오늘 19,930원, 후기엔 '금방 마른다'는 말도",
     "ep": "43",
     "id": "1sChdGfj4Dw"
    },
@@ -596,11 +594,11 @@
     "ig": "14:42"
    },
    "yt": {
-    "done": false,
-    "url": null,
-    "title": null,
+    "done": true,
+    "url": "https://www.youtube.com/shorts/jXJJWOp9lfg",
+    "title": "9년 만에 끝난 '세기의 이혼'…9천440억, 하루 이자만 1억 3천만 원",
     "ep": null,
-    "id": null
+    "id": "jXJJWOp9lfg"
    },
    "th": {
     "done": false,
@@ -692,11 +690,11 @@
    "date": "2026-12-24",
    "weekday": "목",
    "is_today": true,
-   "yt_done": 2,
+   "yt_done": 3,
    "th_done": 2,
    "ig_done": 2,
    "complete_slots": 2,
-   "missing": 12,
+   "missing": 11,
    "slots": [
     {
      "slot": "07:30",
@@ -734,8 +732,8 @@
      },
      "yt": {
       "done": true,
-      "url": "https://youtube.com/shorts/1sChdGfj4Dw",
-      "title": "센텔리안24 마데카 더마 마스크 톤브라이트닝 포뮬러, 3개, 10개입",
+      "url": "https://www.youtube.com/shorts/1sChdGfj4Dw",
+      "title": "정가 6만 원 마스크팩이 오늘 19,930원, 후기엔 '금방 마른다'는 말도",
       "ep": "43",
       "id": "1sChdGfj4Dw"
      },
@@ -758,11 +756,11 @@
       "ig": "14:42"
      },
      "yt": {
-      "done": false,
-      "url": null,
-      "title": null,
+      "done": true,
+      "url": "https://www.youtube.com/shorts/jXJJWOp9lfg",
+      "title": "9년 만에 끝난 '세기의 이혼'…9천440억, 하루 이자만 1억 3천만 원",
       "ep": null,
-      "id": null
+      "id": "jXJJWOp9lfg"
      },
      "th": {
       "done": false,
@@ -1178,11 +1176,11 @@
    "date": "2026-12-21",
    "weekday": "월",
    "is_today": false,
-   "yt_done": 3,
+   "yt_done": 2,
    "th_done": 4,
    "ig_done": 4,
-   "complete_slots": 3,
-   "missing": 7,
+   "complete_slots": 2,
+   "missing": 8,
    "slots": [
     {
      "slot": "07:30",
@@ -1270,8 +1268,8 @@
      },
      "yt": {
       "done": true,
-      "url": "https://www.youtube.com/shorts/2N99cMqgjZU",
-      "title": "로봇청소기가 12만 원, 프리티케어 C2 물걸레 겸용이 골드박스인 이유",
+      "url": "https://youtube.com/shorts/2N99cMqgjZU",
+      "title": "프리티케어 로봇청소기 물걸레 겸용 자율주행 강력흡입 자동충전 대용량, C2",
       "ep": "36",
       "id": "2N99cMqgjZU"
      },
@@ -1294,11 +1292,11 @@
       "ig": "20:12"
      },
      "yt": {
-      "done": true,
-      "url": "https://www.youtube.com/shorts/KUOwsyqPLa0",
-      "title": "현역병 대신 3년 기술부사관…전역 때 최대 1억, 60%는 내 돈",
+      "done": false,
+      "url": null,
+      "title": null,
       "ep": null,
-      "id": "KUOwsyqPLa0"
+      "id": null
      },
      "th": {
       "done": true,
@@ -3222,13 +3220,13 @@
   "th_total": 58,
   "ig_total": 51,
   "today": "2026-12-24",
-  "today_yt": 2,
+  "today_yt": 3,
   "today_th": 2,
   "today_ig": 2,
   "deals_count": 43,
   "deals_latest": 43,
   "deals_updated": "2026-12-24",
-  "last_published": "2026-12-24T12:05:00+09:00",
+  "last_published": "2026-12-24T05:46:29+00:00",
   "channel": "프리스토리지",
   "channel_url": "https://www.youtube.com/@프리스토리지",
   "threads_url": "https://www.threads.com/@freestorage_kr",
@@ -3236,6 +3234,6 @@
   "deals_url": "https://apthink-cyber.github.io/deals/",
   "partners_id": "AF5328756",
   "target": 150000,
-  "generated_at": "2026-12-24T12:14:10+09:00"
+  "generated_at": "2026-12-24T14:53:27+09:00"
  }
 }
