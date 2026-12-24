@@ -1,16 +1,24 @@
 {
  "shorts": [
   {
+   "id": "nvkCNS-u9KU",
+   "title": "AI로 돈 번 대만, 전 국민에 40만원 쏜 진짜 이유",
+   "kind": "issue",
+   "published": "2026-12-24T11:11:40+00:00",
+   "date": "2026-12-24",
+   "slot": "20:00",
+   "link": "https://www.youtube.com/shorts/nvkCNS-u9KU"
+  },
+  {
    "id": "Hh4pSOjUYcc",
-   "title": "마른파이브 여성용 히트터치 기모 발열내의 세트",
+   "title": "정가 25,800원 발열내의가 오늘 와우 12,740원, 후기 1위 불만은 '보풀'",
    "kind": "coupang",
-   "published": "2026-12-24T17:58:00+09:00",
+   "published": "2026-12-24T08:59:15+00:00",
    "date": "2026-12-24",
    "slot": "17:30",
-   "link": "https://youtube.com/shorts/Hh4pSOjUYcc",
+   "link": "https://www.youtube.com/shorts/Hh4pSOjUYcc",
    "ep": "44",
    "product": "마른파이브 여성용 히트터치 기모 발열내의 세트",
-   "approx": true,
    "threads_url": "https://www.threads.com/@freestorage_kr/post/DhU1O7fEwfQ",
    "threads_reply_url": "https://www.threads.com/@freestorage_kr/post/DhU1Ts7E0Q1",
    "instagram_url": "https://www.instagram.com/reel/DhU1jnMO3Rp/"
@@ -178,26 +186,16 @@
    "instagram_url": "https://www.instagram.com/reel/DhPWLYgtN4U/"
   },
   {
-   "id": "P0w88X4QGs8",
-   "title": "기말고사에 '함정 문제' 하나…고려대 120명 AI 커닝에 걸린 이유",
-   "kind": "issue",
-   "published": "2026-12-21T22:40:04+00:00",
-   "date": "2026-12-22",
-   "slot": "07:30",
-   "link": "https://www.youtube.com/shorts/P0w88X4QGs8",
-   "threads_url": "https://www.threads.com/@freestorage_kr/post/DhOmLNGE6I2",
-   "instagram_url": "https://www.instagram.com/reel/DhOmGyQOGvI/"
-  },
-  {
    "id": "bEBHfI2OyGQ",
-   "title": "발 시린 겨울 출근길, 르무통 버디 메리노울 운동화가 11만 원인 이유",
+   "title": "르무통 버디 발 편한 메리노울 운동화",
    "kind": "coupang",
-   "published": "2026-12-21T22:18:00+00:00",
+   "published": "2026-12-22T07:18:00+09:00",
    "date": "2026-12-22",
    "slot": "11:00",
-   "link": "https://www.youtube.com/shorts/bEBHfI2OyGQ",
+   "link": "https://youtube.com/shorts/bEBHfI2OyGQ",
    "ep": "38",
    "product": "르무통 버디 발 편한 메리노울 운동화",
+   "approx": true,
    "threads_url": "https://www.threads.com/@freestorage_kr/post/DhOicuik8ss",
    "threads_reply_url": "https://www.threads.com/@freestorage_kr/post/DhOihHSE7Ri",
    "instagram_url": "https://www.instagram.com/reel/DhOi2visfbw/"
@@ -638,8 +636,8 @@
    },
    "yt": {
     "done": true,
-    "url": "https://youtube.com/shorts/Hh4pSOjUYcc",
-    "title": "마른파이브 여성용 히트터치 기모 발열내의 세트",
+    "url": "https://www.youtube.com/shorts/Hh4pSOjUYcc",
+    "title": "정가 25,800원 발열내의가 오늘 와우 12,740원, 후기 1위 불만은 '보풀'",
     "ep": "44",
     "id": "Hh4pSOjUYcc"
    },
@@ -662,11 +660,11 @@
     "ig": "20:12"
    },
    "yt": {
-    "done": false,
-    "url": null,
-    "title": null,
+    "done": true,
+    "url": "https://www.youtube.com/shorts/nvkCNS-u9KU",
+    "title": "AI로 돈 번 대만, 전 국민에 40만원 쏜 진짜 이유",
     "ep": null,
-    "id": null
+    "id": "nvkCNS-u9KU"
    },
    "th": {
     "done": false,
@@ -708,11 +706,11 @@
    "date": "2026-12-24",
    "weekday": "목",
    "is_today": true,
-   "yt_done": 4,
+   "yt_done": 5,
    "th_done": 4,
    "ig_done": 4,
    "complete_slots": 4,
-   "missing": 6,
+   "missing": 5,
    "slots": [
     {
      "slot": "07:30",
@@ -800,8 +798,8 @@
      },
      "yt": {
       "done": true,
-      "url": "https://youtube.com/shorts/Hh4pSOjUYcc",
-      "title": "마른파이브 여성용 히트터치 기모 발열내의 세트",
+      "url": "https://www.youtube.com/shorts/Hh4pSOjUYcc",
+      "title": "정가 25,800원 발열내의가 오늘 와우 12,740원, 후기 1위 불만은 '보풀'",
       "ep": "44",
       "id": "Hh4pSOjUYcc"
      },
@@ -824,11 +822,11 @@
       "ig": "20:12"
      },
      "yt": {
-      "done": false,
-      "url": null,
-      "title": null,
+      "done": true,
+      "url": "https://www.youtube.com/shorts/nvkCNS-u9KU",
+      "title": "AI로 돈 번 대만, 전 국민에 40만원 쏜 진짜 이유",
       "ep": null,
-      "id": null
+      "id": "nvkCNS-u9KU"
      },
      "th": {
       "done": false,
@@ -1032,11 +1030,11 @@
    "date": "2026-12-22",
    "weekday": "화",
    "is_today": false,
-   "yt_done": 6,
+   "yt_done": 5,
    "th_done": 6,
    "ig_done": 6,
-   "complete_slots": 6,
-   "missing": 0,
+   "complete_slots": 5,
+   "missing": 1,
    "slots": [
     {
      "slot": "07:30",
@@ -1048,11 +1046,11 @@
       "ig": "07:42"
      },
      "yt": {
-      "done": true,
-      "url": "https://www.youtube.com/shorts/P0w88X4QGs8",
-      "title": "기말고사에 '함정 문제' 하나…고려대 120명 AI 커닝에 걸린 이유",
+      "done": false,
+      "url": null,
+      "title": null,
       "ep": null,
-      "id": "P0w88X4QGs8"
+      "id": null
      },
      "th": {
       "done": true,
@@ -1074,8 +1072,8 @@
      },
      "yt": {
       "done": true,
-      "url": "https://www.youtube.com/shorts/bEBHfI2OyGQ",
-      "title": "발 시린 겨울 출근길, 르무통 버디 메리노울 운동화가 11만 원인 이유",
+      "url": "https://youtube.com/shorts/bEBHfI2OyGQ",
+      "title": "르무통 버디 발 편한 메리노울 운동화",
       "ep": "38",
       "id": "bEBHfI2OyGQ"
      },
@@ -3251,13 +3249,13 @@
   "th_total": 60,
   "ig_total": 53,
   "today": "2026-12-24",
-  "today_yt": 4,
+  "today_yt": 5,
   "today_th": 4,
   "today_ig": 4,
   "deals_count": 44,
   "deals_latest": 44,
   "deals_updated": "2026-12-24",
-  "last_published": "2026-12-24T17:58:00+09:00",
+  "last_published": "2026-12-24T11:11:40+00:00",
   "channel": "프리스토리지",
   "channel_url": "https://www.youtube.com/@프리스토리지",
   "threads_url": "https://www.threads.com/@freestorage_kr",
@@ -3265,6 +3263,6 @@
   "deals_url": "https://apthink-cyber.github.io/deals/",
   "partners_id": "AF5328756",
   "target": 150000,
-  "generated_at": "2026-12-24T18:06:05+09:00"
+  "generated_at": "2026-12-24T20:15:47+09:00"
  }
 }
