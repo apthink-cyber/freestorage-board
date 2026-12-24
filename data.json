@@ -1,6 +1,21 @@
 {
  "shorts": [
   {
+   "id": "1sChdGfj4Dw",
+   "title": "센텔리안24 마데카 더마 마스크 톤브라이트닝 포뮬러, 3개, 10개입",
+   "kind": "coupang",
+   "published": "2026-12-24T12:05:00+09:00",
+   "date": "2026-12-24",
+   "slot": "11:00",
+   "link": "https://youtube.com/shorts/1sChdGfj4Dw",
+   "ep": "43",
+   "product": "센텔리안24 마데카 더마 마스크 톤브라이트닝 포뮬러, 3개, 10개입",
+   "approx": true,
+   "threads_url": "https://www.threads.com/@freestorage_kr/post/DhUM90dk8ZH",
+   "threads_reply_url": "https://www.threads.com/@freestorage_kr/post/DhUNCTFkzOH",
+   "instagram_url": "https://www.instagram.com/reel/DhUNU2pvRia/"
+  },
+  {
    "id": "BLSHAW3GQTI",
    "title": "운전대 없이 스스로 집까지…테슬라 사이버캡 4천만 원의 함정",
    "kind": "issue",
@@ -556,19 +571,19 @@
     "ig": "11:24"
    },
    "yt": {
-    "done": false,
-    "url": null,
-    "title": null,
-    "ep": null,
-    "id": null
+    "done": true,
+    "url": "https://youtube.com/shorts/1sChdGfj4Dw",
+    "title": "센텔리안24 마데카 더마 마스크 톤브라이트닝 포뮬러, 3개, 10개입",
+    "ep": "43",
+    "id": "1sChdGfj4Dw"
    },
    "th": {
-    "done": false,
-    "url": null
+    "done": true,
+    "url": "https://www.threads.com/@freestorage_kr/post/DhUM90dk8ZH"
    },
    "ig": {
-    "done": false,
-    "url": null
+    "done": true,
+    "url": "https://www.instagram.com/reel/DhUNU2pvRia/"
    }
   },
   {
@@ -677,11 +692,11 @@
    "date": "2026-12-24",
    "weekday": "목",
    "is_today": true,
-   "yt_done": 1,
-   "th_done": 1,
-   "ig_done": 1,
-   "complete_slots": 1,
-   "missing": 15,
+   "yt_done": 2,
+   "th_done": 2,
+   "ig_done": 2,
+   "complete_slots": 2,
+   "missing": 12,
    "slots": [
     {
      "slot": "07:30",
@@ -718,19 +733,19 @@
       "ig": "11:24"
      },
      "yt": {
-      "done": false,
-      "url": null,
-      "title": null,
-      "ep": null,
-      "id": null
+      "done": true,
+      "url": "https://youtube.com/shorts/1sChdGfj4Dw",
+      "title": "센텔리안24 마데카 더마 마스크 톤브라이트닝 포뮬러, 3개, 10개입",
+      "ep": "43",
+      "id": "1sChdGfj4Dw"
      },
      "th": {
-      "done": false,
-      "url": null
+      "done": true,
+      "url": "https://www.threads.com/@freestorage_kr/post/DhUM90dk8ZH"
      },
      "ig": {
-      "done": false,
-      "url": null
+      "done": true,
+      "url": "https://www.instagram.com/reel/DhUNU2pvRia/"
      }
     },
     {
@@ -2620,6 +2635,19 @@
  ],
  "deals": [
   {
+   "id": 43,
+   "name": "센텔리안24 마데카 더마 마스크 톤브라이트닝 포뮬러, 3개, 10개입",
+   "point": "정가 6만→19,930원, 30매 마스크팩 장당 664원",
+   "category": "뷰티·스킨케어",
+   "price": 19930,
+   "listPrice": 60000,
+   "discount": 67,
+   "url": "https://link.coupang.com/a/jJwBDjT1KS",
+   "updated": "2026-12-24",
+   "reason": "동국제약 센텔리안24의 미백·주름개선 2중 기능성 시트마스크로, 25ml 에센스가 든 10매입 3박스(총 30매) 구성입니다. 100% 순면 시트에 나이아신아마이드, 병풀 유래 TECA·마데카식애씨드, 레티놀, 알파-알부틴, 글루타티온, 세라마이드NP 등이 들어 있고,",
+   "image": "images/p43.jpg"
+  },
+  {
    "id": 42,
    "name": "센스맘 ZIP 3단 접이식 매트리스, 그레이, 슈퍼싱글(110×200cm), 10cm",
    "point": "연말 손님 침대, 3단 접이식 매트리스 99,000원",
@@ -3083,7 +3111,7 @@
    "listPrice": 17800,
    "discount": 38,
    "url": "https://link.coupang.com/a/jiRw4AFvHg",
-   "updated": "2026-12-23",
+   "updated": "2026-12-24",
    "reason": "김장철 할머니·엄마 조끼로 인기, 꽃무늬 누빔에 무료배송 10,900원(38% 할인) — 상품평 799개 평점 4.5",
    "image": "images/p7.jpg"
   },
@@ -3096,7 +3124,7 @@
    "listPrice": null,
    "discount": 31,
    "url": "https://link.coupang.com/a/jhWPexWT4m",
-   "updated": "2026-12-23",
+   "updated": "2026-12-24",
    "reason": "선 없이 책상에 두는 충전식 500ml 가습기, 듀얼 분사에 무드등까지 2만 원대",
    "image": "images/p6.jpg"
   },
@@ -3109,7 +3137,7 @@
    "listPrice": 28500,
    "discount": 41,
    "url": "https://link.coupang.com/a/jgeYrAvo3E",
-   "updated": "2026-12-23",
+   "updated": "2026-12-24",
    "reason": "모니터 위에 얹기만 하면 화면 반사 없이 책상만 밝히는 1만 원대 눈편한 조명",
    "image": "images/p5.jpg"
   },
@@ -3122,7 +3150,7 @@
    "listPrice": 22500,
    "discount": 28,
    "url": "https://link.coupang.com/a/jfAE5cr86m",
-   "updated": "2026-12-23",
+   "updated": "2026-12-24",
    "reason": "C타입 포트 부족할 때 HDMI·USB 한 번에 해결하는 5포트 허브",
    "image": "images/p4.jpg"
   },
@@ -3135,7 +3163,7 @@
    "listPrice": 32000,
    "discount": 15,
    "url": "https://link.coupang.com/a/jfADC6vWoK",
-   "updated": "2026-12-23",
+   "updated": "2026-12-24",
    "reason": "오래 마우스 잡아도 손목 편한 저소음 충전식 버티컬 마우스",
    "image": "images/p3.jpg"
   },
@@ -3148,7 +3176,7 @@
    "listPrice": null,
    "discount": null,
    "url": "https://link.coupang.com/a/jfACk4qBpY",
-   "updated": "2026-12-23",
+   "updated": "2026-12-24",
    "reason": "노트북·폰·워치 한 번에 65W 초고속 충전, 책상 위 선 정리 끝",
    "image": "images/p2.jpg"
   },
@@ -3161,7 +3189,7 @@
    "listPrice": null,
    "discount": null,
    "url": "https://link.coupang.com/a/jfAAUo3fiu",
-   "updated": "2026-12-23",
+   "updated": "2026-12-24",
    "reason": "목·어깨 뻐근할 때 시선 높이 딱 잡아 주는 1만 원대 국민 거치대",
    "image": "images/p1.jpg"
   }
@@ -3188,19 +3216,19 @@
   "source": "사용자 캡처(12-19, ~12/18 집계)"
  },
  "summary": {
-  "shorts_total": 40,
+  "shorts_total": 41,
   "shorts_issue": 21,
-  "shorts_coupang": 19,
-  "th_total": 57,
-  "ig_total": 50,
+  "shorts_coupang": 20,
+  "th_total": 58,
+  "ig_total": 51,
   "today": "2026-12-24",
-  "today_yt": 1,
-  "today_th": 1,
-  "today_ig": 1,
-  "deals_count": 42,
-  "deals_latest": 42,
-  "deals_updated": "2026-12-23",
-  "last_published": "2026-12-23T22:43:35+00:00",
+  "today_yt": 2,
+  "today_th": 2,
+  "today_ig": 2,
+  "deals_count": 43,
+  "deals_latest": 43,
+  "deals_updated": "2026-12-24",
+  "last_published": "2026-12-24T12:05:00+09:00",
   "channel": "프리스토리지",
   "channel_url": "https://www.youtube.com/@프리스토리지",
   "threads_url": "https://www.threads.com/@freestorage_kr",
@@ -3208,6 +3236,6 @@
   "deals_url": "https://apthink-cyber.github.io/deals/",
   "partners_id": "AF5328756",
   "target": 150000,
-  "generated_at": "2026-12-24T08:30:50+09:00"
+  "generated_at": "2026-12-24T12:14:10+09:00"
  }
 }
