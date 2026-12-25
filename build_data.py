@@ -63,6 +63,14 @@ SLOT_OVERRIDES = {
     "6D0tyo1Q0qs": "22:30",  # #37 쿠첸 더 핏 슬림 전기압력밥솥 10인용 (2026-12-23)
     "0tMSGXXopOU": "22:30",  # #39 홈플래닛 컨벡션 히터 (2026-12-22)
     "LQXzwXbbX8Q": "22:30",  # #47 멋진공간 로보락 S7/S7 Plus 호환 소모품 4종 세트 (2026-12-25)
+    "23XpGs2YKY0": "20:00",  # 12/25 20:00 빠진 이슈 보충 — 라면공장 정규직에 6500명 (2026-12-26 08:09 공개)
+}
+
+# 공개 시각 기준 자동 배정(_kst_date)이 실제 회차 날짜와 다른 영상(보충 발행)의 날짜를
+# 영상 ID 단위로 고정한다. 12/25 20:00 보충 회차는 12-26 08:09 KST에 공개돼 자동 배정이
+# 12-26 07:30(이미 12-26 07:30 양치법 편이 있음)과 겹치므로 원래 회차 날짜인 2026-12-25로 둔다.
+DATE_OVERRIDES = {
+    "23XpGs2YKY0": "2026-12-25",  # 12/25 20:00 빠진 이슈 보충 — 라면공장 정규직에 6500명 (2026-12-26 08:09 공개)
 }
 
 NOTES_ISSUE_REL = os.path.join("scheduled-actions", "📰-네이버-첫화면-이슈-쇼츠-매일-업로드", "notes.md")
@@ -496,7 +504,7 @@ def _build_shorts_and_social(ws, rss):
         if not title:
             continue
         kind = rec.get("kind") or ("coupang" if rec.get("product") else "issue")
-        kdate = _kst_date(published)
+        kdate = DATE_OVERRIDES.get(vid) or _kst_date(published)
         kclock = _kst_clock(published) or rec.get("clock")
         kslot = SLOT_OVERRIDES.get(vid) or _slot_for_clock(kind, kclock)
         ep = str(rec["ep"]) if rec.get("ep") else None

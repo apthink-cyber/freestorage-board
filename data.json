@@ -1,6 +1,18 @@
 {
  "shorts": [
   {
+   "id": "23XpGs2YKY0",
+   "title": "밤 9시 출근에 월 350만원…라면공장 정규직에 6500명이 몰린 진짜 이유",
+   "kind": "issue",
+   "published": "2026-12-25T23:09:45+00:00",
+   "date": "2026-12-25",
+   "slot": "20:00",
+   "link": "https://www.youtube.com/shorts/23XpGs2YKY0",
+   "threads_url": "https://www.threads.com/@freestorage_kr/post/DhY7iCyE0mI",
+   "threads_reply_url": "https://www.threads.com/@freestorage_kr/post/DhY7qaME-er",
+   "instagram_url": "https://www.instagram.com/reel/DhY8saig7bG/"
+  },
+  {
    "id": "p78krc9c3oA",
    "title": "매일 세 번 양치했는데…치대 교수가 '하루 한 번'이라 한 진짜 이유",
    "kind": "issue",
@@ -182,10 +194,11 @@
    "id": "HEs3Arc-tx4",
    "title": "한국은행도 세종으로…174개 공공기관 3만 5천 명 지방 이전, 최대 2510만 원",
    "kind": "issue",
-   "published": "2026-12-23T05:39:11+00:00",
+   "published": "2026-12-23T14:30:00+09:00",
    "date": "2026-12-23",
    "slot": "14:30",
-   "link": "https://www.youtube.com/shorts/HEs3Arc-tx4",
+   "link": "https://youtube.com/shorts/HEs3Arc-tx4",
+   "approx": true,
    "threads_url": "https://www.threads.com/@freestorage_kr/post/DhR6g05k1Uw",
    "instagram_url": "https://www.instagram.com/reel/DhR6r8IvGfy/"
   },
@@ -904,11 +917,11 @@
    "date": "2026-12-25",
    "weekday": "금",
    "is_today": false,
-   "yt_done": 5,
-   "th_done": 5,
-   "ig_done": 5,
-   "complete_slots": 5,
-   "missing": 3,
+   "yt_done": 6,
+   "th_done": 6,
+   "ig_done": 6,
+   "complete_slots": 6,
+   "missing": 0,
    "slots": [
     {
      "slot": "07:30",
@@ -1020,19 +1033,19 @@
       "ig": "20:12"
      },
      "yt": {
-      "done": false,
-      "url": null,
-      "title": null,
+      "done": true,
+      "url": "https://www.youtube.com/shorts/23XpGs2YKY0",
+      "title": "밤 9시 출근에 월 350만원…라면공장 정규직에 6500명이 몰린 진짜 이유",
       "ep": null,
-      "id": null
+      "id": "23XpGs2YKY0"
      },
      "th": {
-      "done": false,
-      "url": null
+      "done": true,
+      "url": "https://www.threads.com/@freestorage_kr/post/DhY7iCyE0mI"
      },
      "ig": {
-      "done": false,
-      "url": null
+      "done": true,
+      "url": "https://www.instagram.com/reel/DhY8saig7bG/"
      }
     },
     {
@@ -1295,7 +1308,7 @@
      },
      "yt": {
       "done": true,
-      "url": "https://www.youtube.com/shorts/HEs3Arc-tx4",
+      "url": "https://youtube.com/shorts/HEs3Arc-tx4",
       "title": "한국은행도 세종으로…174개 공공기관 3만 5천 명 지방 이전, 최대 2510만 원",
       "ep": null,
       "id": "HEs3Arc-tx4"
@@ -3642,11 +3655,11 @@
   "source": "사용자 캡처(12-19, ~12/18 집계)"
  },
  "summary": {
-  "shorts_total": 44,
-  "shorts_issue": 22,
+  "shorts_total": 45,
+  "shorts_issue": 23,
   "shorts_coupang": 22,
-  "th_total": 67,
-  "ig_total": 60,
+  "th_total": 68,
+  "ig_total": 61,
   "today": "2026-12-26",
   "today_yt": 1,
   "today_th": 1,
@@ -3654,7 +3667,7 @@
   "deals_count": 47,
   "deals_latest": 47,
   "deals_updated": "2026-12-25",
-  "last_published": "2026-12-25T22:43:26+00:00",
+  "last_published": "2026-12-25T23:09:45+00:00",
   "channel": "프리스토리지",
   "channel_url": "https://www.youtube.com/@프리스토리지",
   "threads_url": "https://www.threads.com/@freestorage_kr",
@@ -3662,6 +3675,6 @@
   "deals_url": "https://apthink-cyber.github.io/deals/",
   "partners_id": "AF5328756",
   "target": 150000,
-  "generated_at": "2026-12-26T07:50:54+09:00"
+  "generated_at": "2026-12-26T08:27:29+09:00"
  }
 }
