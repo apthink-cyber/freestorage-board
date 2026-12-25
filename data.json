@@ -1,6 +1,16 @@
 {
  "shorts": [
   {
+   "id": "srpOFlt2-DY",
+   "title": "147대 1 뚫고 합격했는데…출근 나흘 앞 '안 갑니다' 통보한 이유",
+   "kind": "issue",
+   "published": "2026-12-25T14:30:00+09:00",
+   "date": "2026-12-25",
+   "slot": "14:30",
+   "link": "https://youtube.com/shorts/srpOFlt2-DY",
+   "approx": true
+  },
+  {
    "id": "NeWTd660U1g",
    "title": "정가 76,600원 스텐 도마가 오늘 18,700원, 단점은 '칼 소리·칼날 마모'",
    "kind": "coupang",
@@ -589,11 +599,11 @@
     "ig": "14:42"
    },
    "yt": {
-    "done": false,
-    "url": null,
-    "title": null,
+    "done": true,
+    "url": "https://youtube.com/shorts/srpOFlt2-DY",
+    "title": "147대 1 뚫고 합격했는데…출근 나흘 앞 '안 갑니다' 통보한 이유",
     "ep": null,
-    "id": null
+    "id": "srpOFlt2-DY"
    },
    "th": {
     "done": false,
@@ -685,11 +695,11 @@
    "date": "2026-12-25",
    "weekday": "금",
    "is_today": true,
-   "yt_done": 2,
+   "yt_done": 3,
    "th_done": 2,
    "ig_done": 2,
    "complete_slots": 2,
-   "missing": 12,
+   "missing": 11,
    "slots": [
     {
      "slot": "07:30",
@@ -751,11 +761,11 @@
       "ig": "14:42"
      },
      "yt": {
-      "done": false,
-      "url": null,
-      "title": null,
+      "done": true,
+      "url": "https://youtube.com/shorts/srpOFlt2-DY",
+      "title": "147대 1 뚫고 합격했는데…출근 나흘 앞 '안 갑니다' 통보한 이유",
       "ep": null,
-      "id": null
+      "id": "srpOFlt2-DY"
      },
      "th": {
       "done": false,
@@ -3397,19 +3407,19 @@
   "source": "사용자 캡처(12-19, ~12/18 집계)"
  },
  "summary": {
-  "shorts_total": 40,
-  "shorts_issue": 20,
+  "shorts_total": 41,
+  "shorts_issue": 21,
   "shorts_coupang": 20,
   "th_total": 63,
   "ig_total": 56,
   "today": "2026-12-25",
-  "today_yt": 2,
+  "today_yt": 3,
   "today_th": 2,
   "today_ig": 2,
   "deals_count": 45,
   "deals_latest": 45,
   "deals_updated": "2026-12-25",
-  "last_published": "2026-12-24T23:35:23+00:00",
+  "last_published": "2026-12-25T14:30:00+09:00",
   "channel": "프리스토리지",
   "channel_url": "https://www.youtube.com/@프리스토리지",
   "threads_url": "https://www.threads.com/@freestorage_kr",
@@ -3417,6 +3427,6 @@
   "deals_url": "https://apthink-cyber.github.io/deals/",
   "partners_id": "AF5328756",
   "target": 150000,
-  "generated_at": "2026-12-25T08:44:24+09:00"
+  "generated_at": "2026-12-25T14:43:28+09:00"
  }
 }
