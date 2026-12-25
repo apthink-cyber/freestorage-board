@@ -62,6 +62,7 @@ MAX_SHORTS = 40
 SLOT_OVERRIDES = {
     "6D0tyo1Q0qs": "22:30",  # #37 쿠첸 더 핏 슬림 전기압력밥솥 10인용 (2026-12-23)
     "0tMSGXXopOU": "22:30",  # #39 홈플래닛 컨벡션 히터 (2026-12-22)
+    "LQXzwXbbX8Q": "22:30",  # #47 멋진공간 로보락 S7/S7 Plus 호환 소모품 4종 세트 (2026-12-25)
 }
 
 NOTES_ISSUE_REL = os.path.join("scheduled-actions", "📰-네이버-첫화면-이슈-쇼츠-매일-업로드", "notes.md")
