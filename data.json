@@ -8,7 +8,9 @@
    "date": "2026-12-25",
    "slot": "14:30",
    "link": "https://youtube.com/shorts/srpOFlt2-DY",
-   "approx": true
+   "approx": true,
+   "threads_url": "https://www.threads.com/@freestorage_kr/post/DhXDNiBk7ua",
+   "threads_reply_url": "https://www.threads.com/@freestorage_kr/post/DhXDUsCE1Z5"
   },
   {
    "id": "NeWTd660U1g",
@@ -606,8 +608,8 @@
     "id": "srpOFlt2-DY"
    },
    "th": {
-    "done": false,
-    "url": null
+    "done": true,
+    "url": "https://www.threads.com/@freestorage_kr/post/DhXDNiBk7ua"
    },
    "ig": {
     "done": false,
@@ -696,10 +698,10 @@
    "weekday": "금",
    "is_today": true,
    "yt_done": 3,
-   "th_done": 2,
+   "th_done": 3,
    "ig_done": 2,
    "complete_slots": 2,
-   "missing": 11,
+   "missing": 10,
    "slots": [
     {
      "slot": "07:30",
@@ -768,8 +770,8 @@
       "id": "srpOFlt2-DY"
      },
      "th": {
-      "done": false,
-      "url": null
+      "done": true,
+      "url": "https://www.threads.com/@freestorage_kr/post/DhXDNiBk7ua"
      },
      "ig": {
       "done": false,
@@ -2800,6 +2802,32 @@
  ],
  "deals": [
   {
+   "id": 47,
+   "name": "멋진공간 로보락 S7 / S7 Plus 호환 소모품 4종 세트 (헤파필터 2개)",
+   "point": "정품 76,150→호환 13,610원, 소모품 4종 세트",
+   "category": "생활·가전",
+   "price": 13610,
+   "listPrice": null,
+   "discount": null,
+   "url": "https://link.coupang.com/a/jLmgyNjV4n",
+   "updated": "2026-12-25",
+   "reason": "멋진공간 로보락 S7·S7 Plus 호환 소모품 4종 세트(헤파필터 2개 구성)입니다. 구성은 메인브러쉬 1개·물걸레 2매·사이드브러쉬 2개·헤파필터 2개입니다. 2026년 12월 25일 기준 쿠팡 13,610원(로켓배송)으로, 정품 3종 키트 76,150원(해외직구 ",
+   "image": "images/p47.jpg"
+  },
+  {
+   "id": 46,
+   "name": "로보락 S7 Plus / S7 MaxV Plus 호환 더스트백 10매",
+   "point": "정품 장당 8,043→호환 1,090원, 더스트백 10매",
+   "category": "생활·가전",
+   "price": 10900,
+   "listPrice": null,
+   "discount": null,
+   "url": "https://link.coupang.com/a/jLl7P8oVye",
+   "updated": "2026-12-25",
+   "reason": "로보락 S7 Plus·S7 MaxV Plus 자동비움 도크용 호환 더스트백 10매입니다. 2026년 12월 25일 기준 쿠팡 10,900원(장당 1,090원)으로, 정품 3매 24,130원(장당 약 8,043원)의 약 7분의 1 가격입니다. 구성은 호환 더스트백 10매",
+   "image": "images/p46.jpg"
+  },
+  {
    "id": 45,
    "name": "모도리 깔끔 304 스텐 도마, 1개",
    "point": "정가 76,600→18,700원, 모도리 304 스텐 도마",
@@ -3410,14 +3438,14 @@
   "shorts_total": 41,
   "shorts_issue": 21,
   "shorts_coupang": 20,
-  "th_total": 63,
+  "th_total": 64,
   "ig_total": 56,
   "today": "2026-12-25",
   "today_yt": 3,
-  "today_th": 2,
+  "today_th": 3,
   "today_ig": 2,
-  "deals_count": 45,
-  "deals_latest": 45,
+  "deals_count": 47,
+  "deals_latest": 47,
   "deals_updated": "2026-12-25",
   "last_published": "2026-12-25T14:30:00+09:00",
   "channel": "프리스토리지",
@@ -3427,6 +3455,6 @@
   "deals_url": "https://apthink-cyber.github.io/deals/",
   "partners_id": "AF5328756",
   "target": 150000,
-  "generated_at": "2026-12-25T14:43:28+09:00"
+  "generated_at": "2026-12-25T14:44:24+09:00"
  }
 }
