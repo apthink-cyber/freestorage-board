@@ -1,14 +1,28 @@
 {
  "shorts": [
   {
+   "id": "AO46I0ewXP4",
+   "title": "코멧 퓨어 러블리 아기물티슈 캡형 50gsm, 100개입, 10개",
+   "kind": "coupang",
+   "published": "2026-12-26T19:39:00+09:00",
+   "date": "2026-12-26",
+   "slot": "17:30",
+   "link": "https://youtube.com/shorts/AO46I0ewXP4",
+   "ep": "49",
+   "product": "코멧 퓨어 러블리 아기물티슈 캡형 50gsm, 100개입, 10개",
+   "approx": true,
+   "threads_url": "https://www.threads.com/@freestorage_kr/post/DhaKWbBk6k0",
+   "threads_reply_url": "https://www.threads.com/@freestorage_kr/post/DhaKaO0E9kv",
+   "instagram_url": "https://www.instagram.com/reel/DhaKqxdhGed/"
+  },
+  {
    "id": "FM-YYIpGDng",
    "title": "굴 안 먹었는데 걸린다?…노로바이러스 7주 만에 3.5배, 집단감염 69%는 사람 간 전파",
    "kind": "issue",
-   "published": "2026-12-26T14:30:00+09:00",
+   "published": "2026-12-26T05:40:12+00:00",
    "date": "2026-12-26",
    "slot": "14:30",
-   "link": "https://youtube.com/shorts/FM-YYIpGDng",
-   "approx": true,
+   "link": "https://www.youtube.com/shorts/FM-YYIpGDng",
    "threads_url": "https://www.threads.com/@freestorage_kr/post/DhZomItk_98",
    "threads_reply_url": "https://www.threads.com/@freestorage_kr/post/DhZouBqk4dZ",
    "instagram_url": "https://www.instagram.com/reel/DhZoq7Bhk04/"
@@ -196,10 +210,11 @@
    "id": "ETYvEmYLfuM",
    "title": "인터넷 로또 1등 당첨금, 이제 은행 안 가고 계좌로 받는 이유",
    "kind": "issue",
-   "published": "2026-12-23T11:09:50+00:00",
+   "published": "2026-12-23T20:00:00+09:00",
    "date": "2026-12-23",
    "slot": "20:00",
-   "link": "https://www.youtube.com/shorts/ETYvEmYLfuM",
+   "link": "https://youtube.com/shorts/ETYvEmYLfuM",
+   "approx": true,
    "threads_url": "https://www.threads.com/@freestorage_kr/post/DhSf7q1k3rS",
    "instagram_url": "https://www.instagram.com/reel/DhSgByotu7w/"
   },
@@ -608,7 +623,7 @@
    },
    "yt": {
     "done": true,
-    "url": "https://youtube.com/shorts/FM-YYIpGDng",
+    "url": "https://www.youtube.com/shorts/FM-YYIpGDng",
     "title": "굴 안 먹었는데 걸린다?…노로바이러스 7주 만에 3.5배, 집단감염 69%는 사람 간 전파",
     "ep": null,
     "id": "FM-YYIpGDng"
@@ -632,19 +647,19 @@
     "ig": "17:54"
    },
    "yt": {
-    "done": false,
-    "url": null,
-    "title": null,
-    "ep": null,
-    "id": null
+    "done": true,
+    "url": "https://youtube.com/shorts/AO46I0ewXP4",
+    "title": "코멧 퓨어 러블리 아기물티슈 캡형 50gsm, 100개입, 10개",
+    "ep": "49",
+    "id": "AO46I0ewXP4"
    },
    "th": {
-    "done": false,
-    "url": null
+    "done": true,
+    "url": "https://www.threads.com/@freestorage_kr/post/DhaKWbBk6k0"
    },
    "ig": {
-    "done": false,
-    "url": null
+    "done": true,
+    "url": "https://www.instagram.com/reel/DhaKqxdhGed/"
    }
   },
   {
@@ -703,11 +718,11 @@
    "date": "2026-12-26",
    "weekday": "토",
    "is_today": true,
-   "yt_done": 3,
-   "th_done": 3,
-   "ig_done": 3,
-   "complete_slots": 3,
-   "missing": 9,
+   "yt_done": 4,
+   "th_done": 4,
+   "ig_done": 4,
+   "complete_slots": 4,
+   "missing": 6,
    "slots": [
     {
      "slot": "07:30",
@@ -770,7 +785,7 @@
      },
      "yt": {
       "done": true,
-      "url": "https://youtube.com/shorts/FM-YYIpGDng",
+      "url": "https://www.youtube.com/shorts/FM-YYIpGDng",
       "title": "굴 안 먹었는데 걸린다?…노로바이러스 7주 만에 3.5배, 집단감염 69%는 사람 간 전파",
       "ep": null,
       "id": "FM-YYIpGDng"
@@ -794,19 +809,19 @@
       "ig": "17:54"
      },
      "yt": {
-      "done": false,
-      "url": null,
-      "title": null,
-      "ep": null,
-      "id": null
+      "done": true,
+      "url": "https://youtube.com/shorts/AO46I0ewXP4",
+      "title": "코멧 퓨어 러블리 아기물티슈 캡형 50gsm, 100개입, 10개",
+      "ep": "49",
+      "id": "AO46I0ewXP4"
      },
      "th": {
-      "done": false,
-      "url": null
+      "done": true,
+      "url": "https://www.threads.com/@freestorage_kr/post/DhaKWbBk6k0"
      },
      "ig": {
-      "done": false,
-      "url": null
+      "done": true,
+      "url": "https://www.instagram.com/reel/DhaKqxdhGed/"
      }
     },
     {
@@ -1306,7 +1321,7 @@
      },
      "yt": {
       "done": true,
-      "url": "https://www.youtube.com/shorts/ETYvEmYLfuM",
+      "url": "https://youtube.com/shorts/ETYvEmYLfuM",
       "title": "인터넷 로또 1등 당첨금, 이제 은행 안 가고 계좌로 받는 이유",
       "ep": null,
       "id": "ETYvEmYLfuM"
@@ -2970,6 +2985,19 @@
  ],
  "deals": [
   {
+   "id": 49,
+   "name": "코멧 퓨어 러블리 아기물티슈 캡형 50gsm, 100개입, 10개",
+   "point": "정가 18,000→10,180원, 아기물티슈 1,000매",
+   "category": "생활·가전",
+   "price": 10180,
+   "listPrice": 18000,
+   "discount": 43,
+   "url": "https://link.coupang.com/a/jNmqb0s9ZI",
+   "updated": "2026-12-26",
+   "reason": "코멧 퓨어 러블리 아기물티슈 캡형 50gsm 100개입 10개(총 1,000매)입니다. 2026년 12월 26일 기준 쿠팡 10,180원(정가 18,000원, 43% 할인, 1매당 약 10원, 로켓배송)입니다. 캡형에 평량 50gsm, 7단계 정제수, cGMP 인증, ",
+   "image": "images/p49.jpg"
+  },
+  {
    "id": 48,
    "name": "다우니 실내건조 초고농축 섬유유연제 프레시 클린 본품, 2L, 3개",
    "point": "정가 58,800→32,890원, 실내건조 6L 3통",
@@ -3616,19 +3644,19 @@
   "source": "사용자 캡처(12-19, ~12/18 집계)"
  },
  "summary": {
-  "shorts_total": 41,
+  "shorts_total": 42,
   "shorts_issue": 21,
-  "shorts_coupang": 20,
-  "th_total": 70,
-  "ig_total": 63,
+  "shorts_coupang": 21,
+  "th_total": 71,
+  "ig_total": 64,
   "today": "2026-12-26",
-  "today_yt": 3,
-  "today_th": 3,
-  "today_ig": 3,
-  "deals_count": 48,
-  "deals_latest": 48,
+  "today_yt": 4,
+  "today_th": 4,
+  "today_ig": 4,
+  "deals_count": 49,
+  "deals_latest": 49,
   "deals_updated": "2026-12-26",
-  "last_published": "2026-12-26T14:30:00+09:00",
+  "last_published": "2026-12-26T19:39:00+09:00",
   "channel": "프리스토리지",
   "channel_url": "https://www.youtube.com/@프리스토리지",
   "threads_url": "https://www.threads.com/@freestorage_kr",
@@ -3636,6 +3664,6 @@
   "deals_url": "https://apthink-cyber.github.io/deals/",
   "partners_id": "AF5328756",
   "target": 150000,
-  "generated_at": "2026-12-26T14:49:16+09:00"
+  "generated_at": "2026-12-26T19:46:28+09:00"
  }
 }
