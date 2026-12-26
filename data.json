@@ -1,16 +1,24 @@
 {
  "shorts": [
   {
+   "id": "vMEGhfR3Hs4",
+   "title": "배달비 3천 원 붙으면 10명 중 7명 '주문 반토막'…수수료 상한제 멈춘 진짜 이유",
+   "kind": "issue",
+   "published": "2026-12-26T22:44:03+00:00",
+   "date": "2026-12-27",
+   "slot": "07:30",
+   "link": "https://www.youtube.com/shorts/vMEGhfR3Hs4"
+  },
+  {
    "id": "eEl30eNhZfw",
-   "title": "코멧 홈 누빔 매트리스 패드, 화이트, 슈퍼싱글 (110×200cm)",
+   "title": "정가 20,900원 코멧 매트리스 패드, 오늘 8,410원… 단점은 '얇은 누빔 두께'",
    "kind": "coupang",
-   "published": "2026-12-26T22:43:00+09:00",
+   "published": "2026-12-26T13:43:46+00:00",
    "date": "2026-12-26",
    "slot": "22:30",
-   "link": "https://youtube.com/shorts/eEl30eNhZfw",
+   "link": "https://www.youtube.com/shorts/eEl30eNhZfw",
    "ep": "50",
    "product": "코멧 홈 누빔 매트리스 패드, 화이트, 슈퍼싱글 (110×200cm)",
-   "approx": true,
    "threads_url": "https://www.threads.com/@freestorage_kr/post/Dhafa3VE3IE",
    "threads_reply_url": "https://www.threads.com/@freestorage_kr/post/DhaffDVk1h0",
    "instagram_url": "https://www.instagram.com/reel/Dhaf0TnP-2P/"
@@ -183,14 +191,15 @@
   },
   {
    "id": "Hh4pSOjUYcc",
-   "title": "정가 25,800원 발열내의가 오늘 와우 12,740원, 후기 1위 불만은 '보풀'",
+   "title": "마른파이브 여성용 히트터치 기모 발열내의 세트",
    "kind": "coupang",
-   "published": "2026-12-24T08:59:15+00:00",
+   "published": "2026-12-24T17:58:00+09:00",
    "date": "2026-12-24",
    "slot": "17:30",
-   "link": "https://www.youtube.com/shorts/Hh4pSOjUYcc",
+   "link": "https://youtube.com/shorts/Hh4pSOjUYcc",
    "ep": "44",
    "product": "마른파이브 여성용 히트터치 기모 발열내의 세트",
+   "approx": true,
    "threads_url": "https://www.threads.com/@freestorage_kr/post/DhU1O7fEwfQ",
    "threads_reply_url": "https://www.threads.com/@freestorage_kr/post/DhU1Ts7E0Q1",
    "instagram_url": "https://www.instagram.com/reel/DhU1jnMO3Rp/"
@@ -199,10 +208,11 @@
    "id": "jXJJWOp9lfg",
    "title": "9년 만에 끝난 '세기의 이혼'…9천440억, 하루 이자만 1억 3천만 원",
    "kind": "issue",
-   "published": "2026-12-24T05:46:29+00:00",
+   "published": "2026-12-24T14:30:00+09:00",
    "date": "2026-12-24",
    "slot": "14:30",
-   "link": "https://www.youtube.com/shorts/jXJJWOp9lfg",
+   "link": "https://youtube.com/shorts/jXJJWOp9lfg",
+   "approx": true,
    "threads_url": "https://www.threads.com/@freestorage_kr/post/DhUgQeYkz-_",
    "threads_reply_url": "https://www.threads.com/@freestorage_kr/post/DhUgXUgE6-X",
    "instagram_url": "https://www.instagram.com/p/DhUgODOPRwK/"
@@ -547,18 +557,18 @@
    },
    "yt": {
     "done": true,
-    "url": "https://www.youtube.com/shorts/p78krc9c3oA",
-    "title": "매일 세 번 양치했는데…치대 교수가 '하루 한 번'이라 한 진짜 이유",
+    "url": "https://www.youtube.com/shorts/vMEGhfR3Hs4",
+    "title": "배달비 3천 원 붙으면 10명 중 7명 '주문 반토막'…수수료 상한제 멈춘 진짜 이유",
     "ep": null,
-    "id": "p78krc9c3oA"
+    "id": "vMEGhfR3Hs4"
    },
    "th": {
-    "done": true,
-    "url": "https://www.threads.com/@freestorage_kr/post/DhY4k8AE9ZX"
+    "done": false,
+    "url": null
    },
    "ig": {
-    "done": true,
-    "url": "https://www.instagram.com/reel/DhY4tJGur1_/"
+    "done": false,
+    "url": null
    }
   },
   {
@@ -571,19 +581,19 @@
     "ig": "11:24"
    },
    "yt": {
-    "done": true,
-    "url": "https://www.youtube.com/shorts/h7vjyZ5TVC8",
-    "title": "정가 58,800원 다우니 실내건조, 오늘 32,890원… 단점은 '향이 강한 편'",
-    "ep": "48",
-    "id": "h7vjyZ5TVC8"
+    "done": false,
+    "url": null,
+    "title": null,
+    "ep": null,
+    "id": null
    },
    "th": {
-    "done": true,
-    "url": "https://www.threads.com/@freestorage_kr/post/DhZRMOKEyD6"
+    "done": false,
+    "url": null
    },
    "ig": {
-    "done": true,
-    "url": "https://www.instagram.com/reel/DhZRj2KBmxh/"
+    "done": false,
+    "url": null
    }
   },
   {
@@ -596,19 +606,19 @@
     "ig": "14:42"
    },
    "yt": {
-    "done": true,
-    "url": "https://www.youtube.com/shorts/FM-YYIpGDng",
-    "title": "굴 안 먹었는데 걸린다?…노로바이러스 7주 만에 3.5배, 집단감염 69%는 사람 간 전파",
+    "done": false,
+    "url": null,
+    "title": null,
     "ep": null,
-    "id": "FM-YYIpGDng"
+    "id": null
    },
    "th": {
-    "done": true,
-    "url": "https://www.threads.com/@freestorage_kr/post/DhZomItk_98"
+    "done": false,
+    "url": null
    },
    "ig": {
-    "done": true,
-    "url": "https://www.instagram.com/reel/DhZoq7Bhk04/"
+    "done": false,
+    "url": null
    }
   },
   {
@@ -621,19 +631,19 @@
     "ig": "17:54"
    },
    "yt": {
-    "done": true,
-    "url": "https://www.youtube.com/shorts/AO46I0ewXP4",
-    "title": "정가 18,000원 코멧 아기물티슈, 오늘 10,180원… 단점은 '얇은 50평량'",
-    "ep": "49",
-    "id": "AO46I0ewXP4"
+    "done": false,
+    "url": null,
+    "title": null,
+    "ep": null,
+    "id": null
    },
    "th": {
-    "done": true,
-    "url": "https://www.threads.com/@freestorage_kr/post/DhaKWbBk6k0"
+    "done": false,
+    "url": null
    },
    "ig": {
-    "done": true,
-    "url": "https://www.instagram.com/reel/DhaKqxdhGed/"
+    "done": false,
+    "url": null
    }
   },
   {
@@ -646,19 +656,19 @@
     "ig": "20:12"
    },
    "yt": {
-    "done": true,
-    "url": "https://www.youtube.com/shorts/D3keAsPLFa4",
-    "title": "연차 이틀로 9일 쉬는 2027년…달라지는 월급·세금·휴일 총정리",
+    "done": false,
+    "url": null,
+    "title": null,
     "ep": null,
-    "id": "D3keAsPLFa4"
+    "id": null
    },
    "th": {
-    "done": true,
-    "url": "https://www.threads.com/@freestorage_kr/post/DhaOZiYE8lc"
+    "done": false,
+    "url": null
    },
    "ig": {
-    "done": true,
-    "url": "https://www.instagram.com/reel/DhaOlZcBwIl/"
+    "done": false,
+    "url": null
    }
   },
   {
@@ -671,27 +681,189 @@
     "ig": "22:54"
    },
    "yt": {
-    "done": true,
-    "url": "https://youtube.com/shorts/eEl30eNhZfw",
-    "title": "코멧 홈 누빔 매트리스 패드, 화이트, 슈퍼싱글 (110×200cm)",
-    "ep": "50",
-    "id": "eEl30eNhZfw"
+    "done": false,
+    "url": null,
+    "title": null,
+    "ep": null,
+    "id": null
    },
    "th": {
-    "done": true,
-    "url": "https://www.threads.com/@freestorage_kr/post/Dhafa3VE3IE"
+    "done": false,
+    "url": null
    },
    "ig": {
-    "done": true,
-    "url": "https://www.instagram.com/reel/Dhaf0TnP-2P/"
+    "done": false,
+    "url": null
    }
   }
  ],
  "daily_status": [
   {
+   "date": "2026-12-27",
+   "weekday": "일",
+   "is_today": true,
+   "yt_done": 1,
+   "th_done": 0,
+   "ig_done": 0,
+   "complete_slots": 0,
+   "missing": 17,
+   "slots": [
+    {
+     "slot": "07:30",
+     "kind": "issue",
+     "label": "아침 이슈",
+     "times": {
+      "yt": "07:30",
+      "th": "07:38",
+      "ig": "07:42"
+     },
+     "yt": {
+      "done": true,
+      "url": "https://www.youtube.com/shorts/vMEGhfR3Hs4",
+      "title": "배달비 3천 원 붙으면 10명 중 7명 '주문 반토막'…수수료 상한제 멈춘 진짜 이유",
+      "ep": null,
+      "id": "vMEGhfR3Hs4"
+     },
+     "th": {
+      "done": false,
+      "url": null
+     },
+     "ig": {
+      "done": false,
+      "url": null
+     }
+    },
+    {
+     "slot": "11:00",
+     "kind": "coupang",
+     "label": "오전 쿠팡",
+     "times": {
+      "yt": "11:00",
+      "th": "11:20",
+      "ig": "11:24"
+     },
+     "yt": {
+      "done": false,
+      "url": null,
+      "title": null,
+      "ep": null,
+      "id": null
+     },
+     "th": {
+      "done": false,
+      "url": null
+     },
+     "ig": {
+      "done": false,
+      "url": null
+     }
+    },
+    {
+     "slot": "14:30",
+     "kind": "issue",
+     "label": "오후 이슈",
+     "times": {
+      "yt": "14:30",
+      "th": "14:38",
+      "ig": "14:42"
+     },
+     "yt": {
+      "done": false,
+      "url": null,
+      "title": null,
+      "ep": null,
+      "id": null
+     },
+     "th": {
+      "done": false,
+      "url": null
+     },
+     "ig": {
+      "done": false,
+      "url": null
+     }
+    },
+    {
+     "slot": "17:30",
+     "kind": "coupang",
+     "label": "저녁 쿠팡",
+     "times": {
+      "yt": "17:30",
+      "th": "17:50",
+      "ig": "17:54"
+     },
+     "yt": {
+      "done": false,
+      "url": null,
+      "title": null,
+      "ep": null,
+      "id": null
+     },
+     "th": {
+      "done": false,
+      "url": null
+     },
+     "ig": {
+      "done": false,
+      "url": null
+     }
+    },
+    {
+     "slot": "20:00",
+     "kind": "issue",
+     "label": "밤 이슈",
+     "times": {
+      "yt": "20:00",
+      "th": "20:08",
+      "ig": "20:12"
+     },
+     "yt": {
+      "done": false,
+      "url": null,
+      "title": null,
+      "ep": null,
+      "id": null
+     },
+     "th": {
+      "done": false,
+      "url": null
+     },
+     "ig": {
+      "done": false,
+      "url": null
+     }
+    },
+    {
+     "slot": "22:30",
+     "kind": "coupang",
+     "label": "야간 쿠팡",
+     "times": {
+      "yt": "22:30",
+      "th": "22:50",
+      "ig": "22:54"
+     },
+     "yt": {
+      "done": false,
+      "url": null,
+      "title": null,
+      "ep": null,
+      "id": null
+     },
+     "th": {
+      "done": false,
+      "url": null
+     },
+     "ig": {
+      "done": false,
+      "url": null
+     }
+    }
+   ]
+  },
+  {
    "date": "2026-12-26",
    "weekday": "토",
-   "is_today": true,
+   "is_today": false,
    "yt_done": 6,
    "th_done": 6,
    "ig_done": 6,
@@ -834,8 +1006,8 @@
      },
      "yt": {
       "done": true,
-      "url": "https://youtube.com/shorts/eEl30eNhZfw",
-      "title": "코멧 홈 누빔 매트리스 패드, 화이트, 슈퍼싱글 (110×200cm)",
+      "url": "https://www.youtube.com/shorts/eEl30eNhZfw",
+      "title": "정가 20,900원 코멧 매트리스 패드, 오늘 8,410원… 단점은 '얇은 누빔 두께'",
       "ep": "50",
       "id": "eEl30eNhZfw"
      },
@@ -1083,7 +1255,7 @@
      },
      "yt": {
       "done": true,
-      "url": "https://www.youtube.com/shorts/jXJJWOp9lfg",
+      "url": "https://youtube.com/shorts/jXJJWOp9lfg",
       "title": "9년 만에 끝난 '세기의 이혼'…9천440억, 하루 이자만 1억 3천만 원",
       "ep": null,
       "id": "jXJJWOp9lfg"
@@ -1108,8 +1280,8 @@
      },
      "yt": {
       "done": true,
-      "url": "https://www.youtube.com/shorts/Hh4pSOjUYcc",
-      "title": "정가 25,800원 발열내의가 오늘 와우 12,740원, 후기 1위 불만은 '보풀'",
+      "url": "https://youtube.com/shorts/Hh4pSOjUYcc",
+      "title": "마른파이브 여성용 히트터치 기모 발열내의 세트",
       "ep": "44",
       "id": "Hh4pSOjUYcc"
      },
@@ -3631,19 +3803,19 @@
   "source": "사용자 캡처(12-19, ~12/18 집계)"
  },
  "summary": {
-  "shorts_total": 40,
-  "shorts_issue": 20,
+  "shorts_total": 41,
+  "shorts_issue": 21,
   "shorts_coupang": 20,
   "th_total": 73,
   "ig_total": 66,
-  "today": "2026-12-26",
-  "today_yt": 6,
-  "today_th": 6,
-  "today_ig": 6,
+  "today": "2026-12-27",
+  "today_yt": 1,
+  "today_th": 0,
+  "today_ig": 0,
   "deals_count": 50,
   "deals_latest": 50,
   "deals_updated": "2026-12-26",
-  "last_published": "2026-12-26T22:43:00+09:00",
+  "last_published": "2026-12-26T22:44:03+00:00",
   "channel": "프리스토리지",
   "channel_url": "https://www.youtube.com/@프리스토리지",
   "threads_url": "https://www.threads.com/@freestorage_kr",
@@ -3651,6 +3823,6 @@
   "deals_url": "https://apthink-cyber.github.io/deals/",
   "partners_id": "AF5328756",
   "target": 150000,
-  "generated_at": "2026-12-26T22:54:20+09:00"
+  "generated_at": "2026-12-27T07:48:45+09:00"
  }
 }
