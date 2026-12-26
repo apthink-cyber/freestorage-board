@@ -1,6 +1,16 @@
 {
  "shorts": [
   {
+   "id": "FM-YYIpGDng",
+   "title": "굴 안 먹었는데 걸린다?…노로바이러스 7주 만에 3.5배, 집단감염 69%는 사람 간 전파",
+   "kind": "issue",
+   "published": "2026-12-26T14:30:00+09:00",
+   "date": "2026-12-26",
+   "slot": "14:30",
+   "link": "https://youtube.com/shorts/FM-YYIpGDng",
+   "approx": true
+  },
+  {
    "id": "h7vjyZ5TVC8",
    "title": "정가 58,800원 다우니 실내건조, 오늘 32,890원… 단점은 '향이 강한 편'",
    "kind": "coupang",
@@ -594,11 +604,11 @@
     "ig": "14:42"
    },
    "yt": {
-    "done": false,
-    "url": null,
-    "title": null,
+    "done": true,
+    "url": "https://youtube.com/shorts/FM-YYIpGDng",
+    "title": "굴 안 먹었는데 걸린다?…노로바이러스 7주 만에 3.5배, 집단감염 69%는 사람 간 전파",
     "ep": null,
-    "id": null
+    "id": "FM-YYIpGDng"
    },
    "th": {
     "done": false,
@@ -690,11 +700,11 @@
    "date": "2026-12-26",
    "weekday": "토",
    "is_today": true,
-   "yt_done": 2,
+   "yt_done": 3,
    "th_done": 2,
    "ig_done": 2,
    "complete_slots": 2,
-   "missing": 12,
+   "missing": 11,
    "slots": [
     {
      "slot": "07:30",
@@ -756,11 +766,11 @@
       "ig": "14:42"
      },
      "yt": {
-      "done": false,
-      "url": null,
-      "title": null,
+      "done": true,
+      "url": "https://youtube.com/shorts/FM-YYIpGDng",
+      "title": "굴 안 먹었는데 걸린다?…노로바이러스 7주 만에 3.5배, 집단감염 69%는 사람 간 전파",
       "ep": null,
-      "id": null
+      "id": "FM-YYIpGDng"
      },
      "th": {
       "done": false,
@@ -3603,19 +3613,19 @@
   "source": "사용자 캡처(12-19, ~12/18 집계)"
  },
  "summary": {
-  "shorts_total": 40,
-  "shorts_issue": 20,
+  "shorts_total": 41,
+  "shorts_issue": 21,
   "shorts_coupang": 20,
   "th_total": 69,
   "ig_total": 62,
   "today": "2026-12-26",
-  "today_yt": 2,
+  "today_yt": 3,
   "today_th": 2,
   "today_ig": 2,
   "deals_count": 48,
   "deals_latest": 48,
   "deals_updated": "2026-12-26",
-  "last_published": "2026-12-26T02:18:18+00:00",
+  "last_published": "2026-12-26T14:30:00+09:00",
   "channel": "프리스토리지",
   "channel_url": "https://www.youtube.com/@프리스토리지",
   "threads_url": "https://www.threads.com/@freestorage_kr",
@@ -3623,6 +3633,6 @@
   "deals_url": "https://apthink-cyber.github.io/deals/",
   "partners_id": "AF5328756",
   "target": 150000,
-  "generated_at": "2026-12-26T11:27:59+09:00"
+  "generated_at": "2026-12-26T14:45:17+09:00"
  }
 }
