@@ -1,6 +1,21 @@
 {
  "shorts": [
   {
+   "id": "eEl30eNhZfw",
+   "title": "코멧 홈 누빔 매트리스 패드, 화이트, 슈퍼싱글 (110×200cm)",
+   "kind": "coupang",
+   "published": "2026-12-26T22:43:00+09:00",
+   "date": "2026-12-26",
+   "slot": "22:30",
+   "link": "https://youtube.com/shorts/eEl30eNhZfw",
+   "ep": "50",
+   "product": "코멧 홈 누빔 매트리스 패드, 화이트, 슈퍼싱글 (110×200cm)",
+   "approx": true,
+   "threads_url": "https://www.threads.com/@freestorage_kr/post/Dhafa3VE3IE",
+   "threads_reply_url": "https://www.threads.com/@freestorage_kr/post/DhaffDVk1h0",
+   "instagram_url": "https://www.instagram.com/reel/Dhaf0TnP-2P/"
+  },
+  {
    "id": "D3keAsPLFa4",
    "title": "연차 이틀로 9일 쉬는 2027년…달라지는 월급·세금·휴일 총정리",
    "kind": "issue",
@@ -518,60 +533,6 @@
    "approx": true,
    "threads_url": "https://www.threads.com/@freestorage_kr/post/DhG27qkE9Do",
    "instagram_url": "https://www.instagram.com/reel/DhG3abLpFEP/"
-  },
-  {
-   "id": "k5xcBrXWEBo",
-   "title": "자연퐁 스팀워시 식기세척기용 세제 베이킹소다 55입 × 2개 (총 110알)",
-   "kind": "coupang",
-   "published": "2026-12-18T17:43:00+09:00",
-   "date": "2026-12-18",
-   "slot": "17:30",
-   "link": "https://youtube.com/shorts/k5xcBrXWEBo",
-   "ep": "30",
-   "product": "자연퐁 스팀워시 식기세척기용 세제 베이킹소다 55입 × 2개 (총 110알)",
-   "approx": true,
-   "threads_url": "https://www.threads.com/@freestorage_kr/post/DhFXwLWE-0T",
-   "threads_reply_url": "https://www.threads.com/@freestorage_kr/post/DhFXyYmkxQN",
-   "instagram_url": "https://www.instagram.com/p/DhFYTmwsmFZ/"
-  },
-  {
-   "id": "xMIbaZXQzio",
-   "title": "서울 집값 3주째 내렸는데…토허제 6개월 더 연장한 이유",
-   "kind": "issue",
-   "published": "2026-12-18T14:30:00+09:00",
-   "date": "2026-12-18",
-   "slot": "14:30",
-   "link": "https://youtube.com/shorts/xMIbaZXQzio",
-   "approx": true,
-   "threads_url": "https://www.threads.com/@freestorage_kr/post/DhFBzGQE_N3",
-   "instagram_url": "https://www.instagram.com/reel/DhFCXokhJC2/"
-  },
-  {
-   "id": "OPN3Lck-gdc",
-   "title": "유한락스 멀티액션 세탁조 세정제 500ml × 3개 (일반·드럼 겸용)",
-   "kind": "coupang",
-   "published": "2026-12-18T11:15:00+09:00",
-   "date": "2026-12-18",
-   "slot": "11:00",
-   "link": "https://youtube.com/shorts/OPN3Lck-gdc",
-   "ep": "29",
-   "product": "유한락스 멀티액션 세탁조 세정제 500ml × 3개 (일반·드럼 겸용)",
-   "approx": true,
-   "threads_url": "https://www.threads.com/@freestorage_kr/post/DhErFqTE83K",
-   "threads_reply_url": "https://www.threads.com/@freestorage_kr/post/DhErIsek0Xy",
-   "instagram_url": "https://www.instagram.com/p/DhErsMNPk2N/"
-  },
-  {
-   "id": "jBq96u0OHHY",
-   "title": "100만 원이던 금 한 돈이 60만 원…값 떨어지는데 한은이 산 이유",
-   "kind": "issue",
-   "published": "2026-12-18T07:30:00+09:00",
-   "date": "2026-12-18",
-   "slot": "07:30",
-   "link": "https://youtube.com/shorts/jBq96u0OHHY",
-   "approx": true,
-   "threads_url": "https://www.threads.com/@freestorage_kr/post/DhER2a5k49Z",
-   "instagram_url": "https://www.instagram.com/reel/DhESfkrhvFs/"
   }
  ],
  "today_matrix": [
@@ -710,19 +671,19 @@
     "ig": "22:54"
    },
    "yt": {
-    "done": false,
-    "url": null,
-    "title": null,
-    "ep": null,
-    "id": null
+    "done": true,
+    "url": "https://youtube.com/shorts/eEl30eNhZfw",
+    "title": "코멧 홈 누빔 매트리스 패드, 화이트, 슈퍼싱글 (110×200cm)",
+    "ep": "50",
+    "id": "eEl30eNhZfw"
    },
    "th": {
-    "done": false,
-    "url": null
+    "done": true,
+    "url": "https://www.threads.com/@freestorage_kr/post/Dhafa3VE3IE"
    },
    "ig": {
-    "done": false,
-    "url": null
+    "done": true,
+    "url": "https://www.instagram.com/reel/Dhaf0TnP-2P/"
    }
   }
  ],
@@ -731,11 +692,11 @@
    "date": "2026-12-26",
    "weekday": "토",
    "is_today": true,
-   "yt_done": 5,
-   "th_done": 5,
-   "ig_done": 5,
-   "complete_slots": 5,
-   "missing": 3,
+   "yt_done": 6,
+   "th_done": 6,
+   "ig_done": 6,
+   "complete_slots": 6,
+   "missing": 0,
    "slots": [
     {
      "slot": "07:30",
@@ -872,19 +833,19 @@
       "ig": "22:54"
      },
      "yt": {
-      "done": false,
-      "url": null,
-      "title": null,
-      "ep": null,
-      "id": null
+      "done": true,
+      "url": "https://youtube.com/shorts/eEl30eNhZfw",
+      "title": "코멧 홈 누빔 매트리스 패드, 화이트, 슈퍼싱글 (110×200cm)",
+      "ep": "50",
+      "id": "eEl30eNhZfw"
      },
      "th": {
-      "done": false,
-      "url": null
+      "done": true,
+      "url": "https://www.threads.com/@freestorage_kr/post/Dhafa3VE3IE"
      },
      "ig": {
-      "done": false,
-      "url": null
+      "done": true,
+      "url": "https://www.instagram.com/reel/Dhaf0TnP-2P/"
      }
     }
    ]
@@ -2027,11 +1988,11 @@
    "date": "2026-12-18",
    "weekday": "금",
    "is_today": false,
-   "yt_done": 4,
+   "yt_done": 0,
    "th_done": 4,
    "ig_done": 4,
-   "complete_slots": 4,
-   "missing": 6,
+   "complete_slots": 0,
+   "missing": 10,
    "slots": [
     {
      "slot": "07:30",
@@ -2043,11 +2004,11 @@
       "ig": "07:42"
      },
      "yt": {
-      "done": true,
-      "url": "https://youtube.com/shorts/jBq96u0OHHY",
-      "title": "100만 원이던 금 한 돈이 60만 원…값 떨어지는데 한은이 산 이유",
+      "done": false,
+      "url": null,
+      "title": null,
       "ep": null,
-      "id": "jBq96u0OHHY"
+      "id": null
      },
      "th": {
       "done": true,
@@ -2068,11 +2029,11 @@
       "ig": "11:24"
      },
      "yt": {
-      "done": true,
-      "url": "https://youtube.com/shorts/OPN3Lck-gdc",
-      "title": "유한락스 멀티액션 세탁조 세정제 500ml × 3개 (일반·드럼 겸용)",
-      "ep": "29",
-      "id": "OPN3Lck-gdc"
+      "done": false,
+      "url": null,
+      "title": null,
+      "ep": null,
+      "id": null
      },
      "th": {
       "done": true,
@@ -2093,11 +2054,11 @@
       "ig": "14:42"
      },
      "yt": {
-      "done": true,
-      "url": "https://youtube.com/shorts/xMIbaZXQzio",
-      "title": "서울 집값 3주째 내렸는데…토허제 6개월 더 연장한 이유",
+      "done": false,
+      "url": null,
+      "title": null,
       "ep": null,
-      "id": "xMIbaZXQzio"
+      "id": null
      },
      "th": {
       "done": true,
@@ -2118,11 +2079,11 @@
       "ig": "17:54"
      },
      "yt": {
-      "done": true,
-      "url": "https://youtube.com/shorts/k5xcBrXWEBo",
-      "title": "자연퐁 스팀워시 식기세척기용 세제 베이킹소다 55입 × 2개 (총 110알)",
-      "ep": "30",
-      "id": "k5xcBrXWEBo"
+      "done": false,
+      "url": null,
+      "title": null,
+      "ep": null,
+      "id": null
      },
      "th": {
       "done": true,
@@ -2998,6 +2959,19 @@
  ],
  "deals": [
   {
+   "id": 50,
+   "name": "코멧 홈 누빔 매트리스 패드, 화이트, 슈퍼싱글 (110×200cm)",
+   "point": "정가 20,900→8,410원, 누빔 매트리스 패드 SS",
+   "category": "생활·인테리어",
+   "price": 8410,
+   "listPrice": 20900,
+   "discount": 60,
+   "url": "https://link.coupang.com/a/jNzzkfdRo4",
+   "updated": "2026-12-26",
+   "reason": "코멧 홈 누빔 매트리스 패드 화이트 슈퍼싱글(110×200cm)입니다. 2026년 12월 26일 기준 쿠팡 8,410원(정가 20,900원, 60% 할인, 로켓배송)입니다. 4면 고무밴드와 뒷면 논슬립으로 매트리스에 고정되고, 사계절 누빔·세탁기 사용 가능(울 코스)이",
+   "image": "images/p50.jpg"
+  },
+  {
    "id": 49,
    "name": "코멧 퓨어 러블리 아기물티슈 캡형 50gsm, 100개입, 10개",
    "point": "정가 18,000→10,180원, 아기물티슈 1,000매",
@@ -3657,19 +3631,19 @@
   "source": "사용자 캡처(12-19, ~12/18 집계)"
  },
  "summary": {
-  "shorts_total": 43,
-  "shorts_issue": 22,
-  "shorts_coupang": 21,
-  "th_total": 72,
-  "ig_total": 65,
+  "shorts_total": 40,
+  "shorts_issue": 20,
+  "shorts_coupang": 20,
+  "th_total": 73,
+  "ig_total": 66,
   "today": "2026-12-26",
-  "today_yt": 5,
-  "today_th": 5,
-  "today_ig": 5,
-  "deals_count": 49,
-  "deals_latest": 49,
+  "today_yt": 6,
+  "today_th": 6,
+  "today_ig": 6,
+  "deals_count": 50,
+  "deals_latest": 50,
   "deals_updated": "2026-12-26",
-  "last_published": "2026-12-26T11:11:04+00:00",
+  "last_published": "2026-12-26T22:43:00+09:00",
   "channel": "프리스토리지",
   "channel_url": "https://www.youtube.com/@프리스토리지",
   "threads_url": "https://www.threads.com/@freestorage_kr",
@@ -3677,6 +3651,6 @@
   "deals_url": "https://apthink-cyber.github.io/deals/",
   "partners_id": "AF5328756",
   "target": 150000,
-  "generated_at": "2026-12-26T20:26:38+09:00"
+  "generated_at": "2026-12-26T22:54:20+09:00"
  }
 }
