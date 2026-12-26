@@ -1,16 +1,24 @@
 {
  "shorts": [
   {
+   "id": "D3keAsPLFa4",
+   "title": "연차 이틀로 9일 쉬는 2027년…달라지는 월급·세금·휴일 총정리",
+   "kind": "issue",
+   "published": "2026-12-26T11:11:04+00:00",
+   "date": "2026-12-26",
+   "slot": "20:00",
+   "link": "https://www.youtube.com/shorts/D3keAsPLFa4"
+  },
+  {
    "id": "AO46I0ewXP4",
-   "title": "코멧 퓨어 러블리 아기물티슈 캡형 50gsm, 100개입, 10개",
+   "title": "정가 18,000원 코멧 아기물티슈, 오늘 10,180원… 단점은 '얇은 50평량'",
    "kind": "coupang",
-   "published": "2026-12-26T19:39:00+09:00",
+   "published": "2026-12-26T10:39:20+00:00",
    "date": "2026-12-26",
    "slot": "17:30",
-   "link": "https://youtube.com/shorts/AO46I0ewXP4",
+   "link": "https://www.youtube.com/shorts/AO46I0ewXP4",
    "ep": "49",
    "product": "코멧 퓨어 러블리 아기물티슈 캡형 50gsm, 100개입, 10개",
-   "approx": true,
    "threads_url": "https://www.threads.com/@freestorage_kr/post/DhaKWbBk6k0",
    "threads_reply_url": "https://www.threads.com/@freestorage_kr/post/DhaKaO0E9kv",
    "instagram_url": "https://www.instagram.com/reel/DhaKqxdhGed/"
@@ -183,14 +191,15 @@
   },
   {
    "id": "1sChdGfj4Dw",
-   "title": "정가 6만 원 마스크팩이 오늘 19,930원, 후기엔 '금방 마른다'는 말도",
+   "title": "센텔리안24 마데카 더마 마스크 톤브라이트닝 포뮬러, 3개, 10개입",
    "kind": "coupang",
-   "published": "2026-12-24T03:06:16+00:00",
+   "published": "2026-12-24T12:05:00+09:00",
    "date": "2026-12-24",
    "slot": "11:00",
-   "link": "https://www.youtube.com/shorts/1sChdGfj4Dw",
+   "link": "https://youtube.com/shorts/1sChdGfj4Dw",
    "ep": "43",
    "product": "센텔리안24 마데카 더마 마스크 톤브라이트닝 포뮬러, 3개, 10개입",
+   "approx": true,
    "threads_url": "https://www.threads.com/@freestorage_kr/post/DhUM90dk8ZH",
    "threads_reply_url": "https://www.threads.com/@freestorage_kr/post/DhUNCTFkzOH",
    "instagram_url": "https://www.instagram.com/reel/DhUNU2pvRia/"
@@ -199,10 +208,11 @@
    "id": "BLSHAW3GQTI",
    "title": "운전대 없이 스스로 집까지…테슬라 사이버캡 4천만 원의 함정",
    "kind": "issue",
-   "published": "2026-12-23T22:43:35+00:00",
+   "published": "2026-12-24T07:30:00+09:00",
    "date": "2026-12-24",
    "slot": "07:30",
-   "link": "https://www.youtube.com/shorts/BLSHAW3GQTI",
+   "link": "https://youtube.com/shorts/BLSHAW3GQTI",
+   "approx": true,
    "threads_url": "https://www.threads.com/@freestorage_kr/post/DhTvfpwk7eL",
    "instagram_url": "https://www.instagram.com/reel/DhTvodqMM1d/"
   },
@@ -648,8 +658,8 @@
    },
    "yt": {
     "done": true,
-    "url": "https://youtube.com/shorts/AO46I0ewXP4",
-    "title": "코멧 퓨어 러블리 아기물티슈 캡형 50gsm, 100개입, 10개",
+    "url": "https://www.youtube.com/shorts/AO46I0ewXP4",
+    "title": "정가 18,000원 코멧 아기물티슈, 오늘 10,180원… 단점은 '얇은 50평량'",
     "ep": "49",
     "id": "AO46I0ewXP4"
    },
@@ -672,11 +682,11 @@
     "ig": "20:12"
    },
    "yt": {
-    "done": false,
-    "url": null,
-    "title": null,
+    "done": true,
+    "url": "https://www.youtube.com/shorts/D3keAsPLFa4",
+    "title": "연차 이틀로 9일 쉬는 2027년…달라지는 월급·세금·휴일 총정리",
     "ep": null,
-    "id": null
+    "id": "D3keAsPLFa4"
    },
    "th": {
     "done": false,
@@ -718,11 +728,11 @@
    "date": "2026-12-26",
    "weekday": "토",
    "is_today": true,
-   "yt_done": 4,
+   "yt_done": 5,
    "th_done": 4,
    "ig_done": 4,
    "complete_slots": 4,
-   "missing": 6,
+   "missing": 5,
    "slots": [
     {
      "slot": "07:30",
@@ -810,8 +820,8 @@
      },
      "yt": {
       "done": true,
-      "url": "https://youtube.com/shorts/AO46I0ewXP4",
-      "title": "코멧 퓨어 러블리 아기물티슈 캡형 50gsm, 100개입, 10개",
+      "url": "https://www.youtube.com/shorts/AO46I0ewXP4",
+      "title": "정가 18,000원 코멧 아기물티슈, 오늘 10,180원… 단점은 '얇은 50평량'",
       "ep": "49",
       "id": "AO46I0ewXP4"
      },
@@ -834,11 +844,11 @@
       "ig": "20:12"
      },
      "yt": {
-      "done": false,
-      "url": null,
-      "title": null,
+      "done": true,
+      "url": "https://www.youtube.com/shorts/D3keAsPLFa4",
+      "title": "연차 이틀로 9일 쉬는 2027년…달라지는 월급·세금·휴일 총정리",
       "ep": null,
-      "id": null
+      "id": "D3keAsPLFa4"
      },
      "th": {
       "done": false,
@@ -1059,7 +1069,7 @@
      },
      "yt": {
       "done": true,
-      "url": "https://www.youtube.com/shorts/BLSHAW3GQTI",
+      "url": "https://youtube.com/shorts/BLSHAW3GQTI",
       "title": "운전대 없이 스스로 집까지…테슬라 사이버캡 4천만 원의 함정",
       "ep": null,
       "id": "BLSHAW3GQTI"
@@ -1084,8 +1094,8 @@
      },
      "yt": {
       "done": true,
-      "url": "https://www.youtube.com/shorts/1sChdGfj4Dw",
-      "title": "정가 6만 원 마스크팩이 오늘 19,930원, 후기엔 '금방 마른다'는 말도",
+      "url": "https://youtube.com/shorts/1sChdGfj4Dw",
+      "title": "센텔리안24 마데카 더마 마스크 톤브라이트닝 포뮬러, 3개, 10개입",
       "ep": "43",
       "id": "1sChdGfj4Dw"
      },
@@ -3644,19 +3654,19 @@
   "source": "사용자 캡처(12-19, ~12/18 집계)"
  },
  "summary": {
-  "shorts_total": 42,
-  "shorts_issue": 21,
+  "shorts_total": 43,
+  "shorts_issue": 22,
   "shorts_coupang": 21,
   "th_total": 71,
   "ig_total": 64,
   "today": "2026-12-26",
-  "today_yt": 4,
+  "today_yt": 5,
   "today_th": 4,
   "today_ig": 4,
   "deals_count": 49,
   "deals_latest": 49,
   "deals_updated": "2026-12-26",
-  "last_published": "2026-12-26T19:39:00+09:00",
+  "last_published": "2026-12-26T11:11:04+00:00",
   "channel": "프리스토리지",
   "channel_url": "https://www.youtube.com/@프리스토리지",
   "threads_url": "https://www.threads.com/@freestorage_kr",
@@ -3664,6 +3674,6 @@
   "deals_url": "https://apthink-cyber.github.io/deals/",
   "partners_id": "AF5328756",
   "target": 150000,
-  "generated_at": "2026-12-26T19:46:28+09:00"
+  "generated_at": "2026-12-26T20:16:32+09:00"
  }
 }
