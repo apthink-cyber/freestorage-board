@@ -7,7 +7,9 @@
    "published": "2026-12-26T22:44:03+00:00",
    "date": "2026-12-27",
    "slot": "07:30",
-   "link": "https://www.youtube.com/shorts/vMEGhfR3Hs4"
+   "link": "https://www.youtube.com/shorts/vMEGhfR3Hs4",
+   "threads_url": "https://www.threads.com/@freestorage_kr/post/DhbddBhE2rv",
+   "threads_reply_url": "https://www.threads.com/@freestorage_kr/post/DhbdjDGk5rC"
   },
   {
    "id": "eEl30eNhZfw",
@@ -563,8 +565,8 @@
     "id": "vMEGhfR3Hs4"
    },
    "th": {
-    "done": false,
-    "url": null
+    "done": true,
+    "url": "https://www.threads.com/@freestorage_kr/post/DhbddBhE2rv"
    },
    "ig": {
     "done": false,
@@ -703,10 +705,10 @@
    "weekday": "일",
    "is_today": true,
    "yt_done": 1,
-   "th_done": 0,
+   "th_done": 1,
    "ig_done": 0,
    "complete_slots": 0,
-   "missing": 17,
+   "missing": 16,
    "slots": [
     {
      "slot": "07:30",
@@ -725,8 +727,8 @@
       "id": "vMEGhfR3Hs4"
      },
      "th": {
-      "done": false,
-      "url": null
+      "done": true,
+      "url": "https://www.threads.com/@freestorage_kr/post/DhbddBhE2rv"
      },
      "ig": {
       "done": false,
@@ -3806,11 +3808,11 @@
   "shorts_total": 41,
   "shorts_issue": 21,
   "shorts_coupang": 20,
-  "th_total": 73,
+  "th_total": 74,
   "ig_total": 66,
   "today": "2026-12-27",
   "today_yt": 1,
-  "today_th": 0,
+  "today_th": 1,
   "today_ig": 0,
   "deals_count": 50,
   "deals_latest": 50,
@@ -3823,6 +3825,6 @@
   "deals_url": "https://apthink-cyber.github.io/deals/",
   "partners_id": "AF5328756",
   "target": 150000,
-  "generated_at": "2026-12-27T07:48:45+09:00"
+  "generated_at": "2026-12-27T07:49:52+09:00"
  }
 }
