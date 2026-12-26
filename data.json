@@ -8,7 +8,10 @@
    "date": "2026-12-26",
    "slot": "14:30",
    "link": "https://youtube.com/shorts/FM-YYIpGDng",
-   "approx": true
+   "approx": true,
+   "threads_url": "https://www.threads.com/@freestorage_kr/post/DhZomItk_98",
+   "threads_reply_url": "https://www.threads.com/@freestorage_kr/post/DhZouBqk4dZ",
+   "instagram_url": "https://www.instagram.com/reel/DhZoq7Bhk04/"
   },
   {
    "id": "h7vjyZ5TVC8",
@@ -611,12 +614,12 @@
     "id": "FM-YYIpGDng"
    },
    "th": {
-    "done": false,
-    "url": null
+    "done": true,
+    "url": "https://www.threads.com/@freestorage_kr/post/DhZomItk_98"
    },
    "ig": {
-    "done": false,
-    "url": null
+    "done": true,
+    "url": "https://www.instagram.com/reel/DhZoq7Bhk04/"
    }
   },
   {
@@ -701,10 +704,10 @@
    "weekday": "토",
    "is_today": true,
    "yt_done": 3,
-   "th_done": 2,
-   "ig_done": 2,
-   "complete_slots": 2,
-   "missing": 11,
+   "th_done": 3,
+   "ig_done": 3,
+   "complete_slots": 3,
+   "missing": 9,
    "slots": [
     {
      "slot": "07:30",
@@ -773,12 +776,12 @@
       "id": "FM-YYIpGDng"
      },
      "th": {
-      "done": false,
-      "url": null
+      "done": true,
+      "url": "https://www.threads.com/@freestorage_kr/post/DhZomItk_98"
      },
      "ig": {
-      "done": false,
-      "url": null
+      "done": true,
+      "url": "https://www.instagram.com/reel/DhZoq7Bhk04/"
      }
     },
     {
@@ -3616,12 +3619,12 @@
   "shorts_total": 41,
   "shorts_issue": 21,
   "shorts_coupang": 20,
-  "th_total": 69,
-  "ig_total": 62,
+  "th_total": 70,
+  "ig_total": 63,
   "today": "2026-12-26",
   "today_yt": 3,
-  "today_th": 2,
-  "today_ig": 2,
+  "today_th": 3,
+  "today_ig": 3,
   "deals_count": 48,
   "deals_latest": 48,
   "deals_updated": "2026-12-26",
@@ -3633,6 +3636,6 @@
   "deals_url": "https://apthink-cyber.github.io/deals/",
   "partners_id": "AF5328756",
   "target": 150000,
-  "generated_at": "2026-12-26T14:45:17+09:00"
+  "generated_at": "2026-12-26T14:49:00+09:00"
  }
 }
