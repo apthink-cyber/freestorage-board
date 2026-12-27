@@ -45,15 +45,38 @@ INSTAGRAM_URL = "https://www.instagram.com/freestorage_kr/"
 DEALS_URL = "https://apthink-cyber.github.io/deals/"
 PARTNERS_ID = "AF5328756"
 TARGET = 150000
-SCHEDULE = {"issue": ["07:30", "14:30", "20:00"], "coupang": ["11:00", "17:30", "22:30"]}
+# --------------------------------------------------------------------------- schedule
+#
+# 2026-12-27 개편으로 하루 6회차가 3+3(이슈 07:30·14:30·20:00 / 쿠팡 11:00·17:30·22:30)에서
+# 새 5+1 시간표로 바뀌었다.
+#   살림·절약·생활꿀팁 5편 : YT 07:30·11:00·14:30·17:30·22:00 (TH +8분 · IG +12분)
+#   쿠팡 꿀템 집중 1편    : YT 19:30 (TH 19:50 · IG 19:54)
+# 과거 날짜(개편 전 기록)는 구 3+3 슬롯 그대로 보여 주도록 날짜 기준으로 분기한다.
+SCHEDULE_CUTOVER_DATE = "2026-12-27"
+
+SCHEDULE = {"issue": ["07:30", "11:00", "14:30", "17:30", "22:00"], "coupang": ["19:30"]}
 SLOTS_META = [
-    {"slot": "07:30", "kind": "issue", "label": "아침 이슈", "yt": "07:30", "th": "07:38", "ig": "07:42"},
-    {"slot": "11:00", "kind": "coupang", "label": "오전 쿠팡", "yt": "11:00", "th": "11:20", "ig": "11:24"},
-    {"slot": "14:30", "kind": "issue", "label": "오후 이슈", "yt": "14:30", "th": "14:38", "ig": "14:42"},
-    {"slot": "17:30", "kind": "coupang", "label": "저녁 쿠팡", "yt": "17:30", "th": "17:50", "ig": "17:54"},
-    {"slot": "20:00", "kind": "issue", "label": "밤 이슈", "yt": "20:00", "th": "20:08", "ig": "20:12"},
-    {"slot": "22:30", "kind": "coupang", "label": "야간 쿠팡", "yt": "22:30", "th": "22:50", "ig": "22:54"},
+    {"slot": "07:30", "kind": "issue", "kindLabel": "살림", "label": "절약·생활비", "yt": "07:30", "th": "07:38", "ig": "07:42"},
+    {"slot": "11:00", "kind": "issue", "kindLabel": "살림", "label": "청소·수납·주방", "yt": "11:00", "th": "11:08", "ig": "11:12"},
+    {"slot": "14:30", "kind": "issue", "kindLabel": "살림", "label": "생활꿀팁·팩트체크", "yt": "14:30", "th": "14:38", "ig": "14:42"},
+    {"slot": "17:30", "kind": "issue", "kindLabel": "살림", "label": "가성비·다이소·쿠팡템", "yt": "17:30", "th": "17:38", "ig": "17:42"},
+    {"slot": "19:30", "kind": "coupang", "kindLabel": "쿠팡", "label": "저녁 쿠팡 꿀템 집중", "yt": "19:30", "th": "19:50", "ig": "19:54"},
+    {"slot": "22:00", "kind": "issue", "kindLabel": "살림", "label": "1인가구·자취·주방", "yt": "22:00", "th": "22:08", "ig": "22:12"},
 ]
+
+# 개편 전(2026-12-26까지) 3+3 시간표 — 과거 날짜 매트릭스 호환용
+SCHEDULE_LEGACY = {"issue": ["07:30", "14:30", "20:00"], "coupang": ["11:00", "17:30", "22:30"]}
+SLOTS_META_LEGACY = [
+    {"slot": "07:30", "kind": "issue", "kindLabel": "이슈", "label": "아침 이슈", "yt": "07:30", "th": "07:38", "ig": "07:42"},
+    {"slot": "11:00", "kind": "coupang", "kindLabel": "쿠팡", "label": "오전 쿠팡", "yt": "11:00", "th": "11:20", "ig": "11:24"},
+    {"slot": "14:30", "kind": "issue", "kindLabel": "이슈", "label": "오후 이슈", "yt": "14:30", "th": "14:38", "ig": "14:42"},
+    {"slot": "17:30", "kind": "coupang", "kindLabel": "쿠팡", "label": "저녁 쿠팡", "yt": "17:30", "th": "17:50", "ig": "17:54"},
+    {"slot": "20:00", "kind": "issue", "kindLabel": "이슈", "label": "밤 이슈", "yt": "20:00", "th": "20:08", "ig": "20:12"},
+    {"slot": "22:30", "kind": "coupang", "kindLabel": "쿠팡", "label": "야간 쿠팡", "yt": "22:30", "th": "22:50", "ig": "22:54"},
+]
+
+# 5+1 살림 5편의 예정 시각(분) — 소셜 발행 시각이 몇 분 밀려도 가까운 회차로 배정한다.
+_SALIM_ANCHORS = [(t, int(t.split(":")[0]) * 60 + int(t.split(":")[1])) for t in SCHEDULE["issue"]]
 MAX_SHORTS = 40
 
 # 예정 회차보다 일찍(또는 늦게) 발행돼 시각 기준 자동 배정(_slot_for_clock)이 다른 회차와
@@ -220,25 +243,45 @@ def _clean(text):
     return re.sub(r"\s+", " ", s)
 
 
-def _slot_for_clock(kind, clock):
+def _slots_meta_for_date(date):
+    """개편일(2026-12-27)부터는 5+1, 그 전 날짜는 구 3+3 슬롯 구성을 쓴다."""
+    return SLOTS_META if (date or "") >= SCHEDULE_CUTOVER_DATE else SLOTS_META_LEGACY
+
+
+def _slot_for_clock(kind, clock, date=None):
     if not clock:
         return None
     try:
         hh = int(clock.split(":")[0])
+        mm = int(clock.split(":")[1])
     except Exception:
         return None
-    if kind == "issue":
-        if hh < 11:
-            return "07:30"
-        if hh < 18:
-            return "14:30"
-        return "20:00"
+    if date is not None and date < SCHEDULE_CUTOVER_DATE:
+        # 구 3+3 시간표(2026-12-26까지)
+        if kind == "issue":
+            if hh < 11:
+                return "07:30"
+            if hh < 18:
+                return "14:30"
+            return "20:00"
+        if kind == "coupang":
+            if hh < 14:
+                return "11:00"
+            if hh < 20:
+                return "17:30"
+            return "22:30"
+        return None
+    # 새 5+1 시간표(2026-12-27부터): 살림 5편(07:30·11:00·14:30·17:30·22:00) + 쿠팡 1편(19:30)
     if kind == "coupang":
-        if hh < 14:
-            return "11:00"
-        if hh < 20:
-            return "17:30"
-        return "22:30"
+        return "19:30"
+    if kind == "issue":
+        cur = hh * 60 + mm
+        best_slot, best_gap = None, None
+        for slot, anchor in _SALIM_ANCHORS:
+            gap = abs(cur - anchor)
+            if best_gap is None or gap < best_gap:
+                best_slot, best_gap = slot, gap
+        return best_slot
     return None
 
 
@@ -366,7 +409,7 @@ def _parse_social_table(path, platform, kind):
         ep_m = EP_RE.search(date_cell) or EP_RE.search(cells[1])
         ep = ep_m.group(1) if ep_m else None
 
-        slot = _slot_for_clock(kind, clock)
+        slot = _slot_for_clock(kind, clock, date)
         is_backfill = "백필" in date_cell or "인기편" in date_cell
         rows.append({
             "platform": platform,
@@ -506,7 +549,7 @@ def _build_shorts_and_social(ws, rss):
         kind = rec.get("kind") or ("coupang" if rec.get("product") else "issue")
         kdate = DATE_OVERRIDES.get(vid) or _kst_date(published)
         kclock = _kst_clock(published) or rec.get("clock")
-        kslot = SLOT_OVERRIDES.get(vid) or _slot_for_clock(kind, kclock)
+        kslot = SLOT_OVERRIDES.get(vid) or _slot_for_clock(kind, kclock, kdate)
         ep = str(rec["ep"]) if rec.get("ep") else None
 
         th_match = th_by_vid.get(vid) or (ep and th_by_ep.get(ep)) or (kslot and th_by_slot.get((kdate, kslot)))
@@ -588,7 +631,7 @@ def _daily_matrix(shorts, th_rows, ig_rows, now=None):
     for d in dates:
         matrix = []
         yt_done = th_done = ig_done = complete_slots = 0
-        for meta in SLOTS_META:
+        for meta in _slots_meta_for_date(d):
             sl = meta["slot"]
             yt = yt_by.get((d, sl))
             th = th_by.get((d, sl))
@@ -616,6 +659,7 @@ def _daily_matrix(shorts, th_rows, ig_rows, now=None):
             matrix.append({
                 "slot": sl,
                 "kind": meta["kind"],
+                "kindLabel": meta.get("kindLabel") or ("쿠팡" if meta["kind"] == "coupang" else "이슈"),
                 "label": meta["label"],
                 "times": {"yt": meta["yt"], "th": meta["th"], "ig": meta["ig"]},
                 "yt": yt_obj,
@@ -708,6 +752,8 @@ def build_payload(ws, out_dir, rss):
         "daily_status": daily,
         "deals": deals,
         "schedule": SCHEDULE,
+        "schedule_legacy": SCHEDULE_LEGACY,
+        "schedule_cutover": SCHEDULE_CUTOVER_DATE,
         "partners": _partners_snapshot(out_dir),
         "summary": summary,
     }

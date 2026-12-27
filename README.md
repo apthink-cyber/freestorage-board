@@ -27,9 +27,9 @@ git add -A && git commit -m "data: refresh" && git push
 
 - `deals/products.json`, `deals/images/`
 - `scheduled-actions/…/notes.md` 6개
-  - 📰 네이버 이슈 쇼츠 · 🛍️ 쿠팡 꿀템 쇼츠
-  - 🧵 쓰레드 이슈 · 🧵 쓰레드 쿠팡
-  - 📸 인스타 이슈 · 📸 인스타 쿠팡
+  - 📰 살림·절약·생활꿀팁 쇼츠 · 🛍️ 쿠팡 꿀템 쇼츠
+  - 🧵 쓰레드 살림 · 🧵 쓰레드 쿠팡
+  - 📸 인스타 살림 · 📸 인스타 쿠팡
 - 프리스토리지 유튜브 채널 RSS (`UCxegvDK3-5_y73hurMirgOw`)
   - RSS가 일시 오류(503 등)면 `.rss_cache.json` 또는 `.mini-apps/*/rss_cache.json` 캐시로 대체합니다.
 - `partners_snapshot.json` (있으면 파트너스 클릭·구매·수익 스냅샷으로 사용, 없으면 기본값)
@@ -41,6 +41,20 @@ python3 build_data.py --workspace /workspace --out .
 python3 build_data.py --no-rss          # RSS 새로 받지 않고 캐시만 사용
 python3 build_data.py --rss-cache <path>
 ```
+
+## 시간표 (2026-12-27 개편: 5+1)
+
+| 회차 | 유튜브 | 쓰레드 | 인스타 | 카테고리 |
+| --- | --- | --- | --- | --- |
+| 살림 ① | 07:30 | 07:38 | 07:42 | 절약·생활비 |
+| 살림 ② | 11:00 | 11:08 | 11:12 | 청소·수납·주방 |
+| 살림 ③ | 14:30 | 14:38 | 14:42 | 생활꿀팁·팩트체크 |
+| 살림 ④ | 17:30 | 17:38 | 17:42 | 가성비·다이소·쿠팡템 |
+| 쿠팡 집중 | 19:30 | 19:50 | 19:54 | 쿠팡 꿀템 1편 |
+| 살림 ⑤ | 22:00 | 22:08 | 22:12 | 1인가구·자취·주방 |
+
+- `data.json` 의 `schedule` 은 현재(5+1) 시간표, `schedule_legacy` 는 개편 전 3+3(이슈 07:30·14:30·20:00 / 쿠팡 11:00·17:30·22:30)입니다.
+- **2026-12-27 이전 날짜**의 `daily_status` 는 구 3+3 슬롯 그대로, **2026-12-27부터**는 5+1 슬롯으로 매핑됩니다(`SCHEDULE_CUTOVER_DATE` 기준).
 
 ## 참고
 

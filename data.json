@@ -6,7 +6,7 @@
    "kind": "issue",
    "published": "2026-12-27T02:14:37+00:00",
    "date": "2026-12-27",
-   "slot": "14:30",
+   "slot": "11:00",
    "link": "https://www.youtube.com/shorts/ZykSD7ndRqk",
    "threads_url": "https://www.threads.com/@freestorage_kr/post/Dhb1lWcE9O5",
    "threads_reply_url": "https://www.threads.com/@freestorage_kr/post/Dhb1q8ok4dB",
@@ -565,7 +565,8 @@
   {
    "slot": "07:30",
    "kind": "issue",
-   "label": "아침 이슈",
+   "kindLabel": "살림",
+   "label": "절약·생활비",
    "times": {
     "yt": "07:30",
     "th": "07:38",
@@ -589,37 +590,13 @@
   },
   {
    "slot": "11:00",
-   "kind": "coupang",
-   "label": "오전 쿠팡",
+   "kind": "issue",
+   "kindLabel": "살림",
+   "label": "청소·수납·주방",
    "times": {
     "yt": "11:00",
-    "th": "11:20",
-    "ig": "11:24"
-   },
-   "yt": {
-    "done": false,
-    "url": null,
-    "title": null,
-    "ep": null,
-    "id": null
-   },
-   "th": {
-    "done": false,
-    "url": null
-   },
-   "ig": {
-    "done": false,
-    "url": null
-   }
-  },
-  {
-   "slot": "14:30",
-   "kind": "issue",
-   "label": "오후 이슈",
-   "times": {
-    "yt": "14:30",
-    "th": "14:38",
-    "ig": "14:42"
+    "th": "11:08",
+    "ig": "11:12"
    },
    "yt": {
     "done": true,
@@ -638,13 +615,40 @@
    }
   },
   {
+   "slot": "14:30",
+   "kind": "issue",
+   "kindLabel": "살림",
+   "label": "생활꿀팁·팩트체크",
+   "times": {
+    "yt": "14:30",
+    "th": "14:38",
+    "ig": "14:42"
+   },
+   "yt": {
+    "done": false,
+    "url": null,
+    "title": null,
+    "ep": null,
+    "id": null
+   },
+   "th": {
+    "done": false,
+    "url": null
+   },
+   "ig": {
+    "done": false,
+    "url": null
+   }
+  },
+  {
    "slot": "17:30",
-   "kind": "coupang",
-   "label": "저녁 쿠팡",
+   "kind": "issue",
+   "kindLabel": "살림",
+   "label": "가성비·다이소·쿠팡템",
    "times": {
     "yt": "17:30",
-    "th": "17:50",
-    "ig": "17:54"
+    "th": "17:38",
+    "ig": "17:42"
    },
    "yt": {
     "done": false,
@@ -663,38 +667,40 @@
    }
   },
   {
-   "slot": "20:00",
-   "kind": "issue",
-   "label": "밤 이슈",
-   "times": {
-    "yt": "20:00",
-    "th": "20:08",
-    "ig": "20:12"
-   },
-   "yt": {
-    "done": false,
-    "url": null,
-    "title": null,
-    "ep": null,
-    "id": null
-   },
-   "th": {
-    "done": false,
-    "url": null
-   },
-   "ig": {
-    "done": false,
-    "url": null
-   }
-  },
-  {
-   "slot": "22:30",
+   "slot": "19:30",
    "kind": "coupang",
-   "label": "야간 쿠팡",
+   "kindLabel": "쿠팡",
+   "label": "저녁 쿠팡 꿀템 집중",
    "times": {
-    "yt": "22:30",
-    "th": "22:50",
-    "ig": "22:54"
+    "yt": "19:30",
+    "th": "19:50",
+    "ig": "19:54"
+   },
+   "yt": {
+    "done": false,
+    "url": null,
+    "title": null,
+    "ep": null,
+    "id": null
+   },
+   "th": {
+    "done": false,
+    "url": null
+   },
+   "ig": {
+    "done": false,
+    "url": null
+   }
+  },
+  {
+   "slot": "22:00",
+   "kind": "issue",
+   "kindLabel": "살림",
+   "label": "1인가구·자취·주방",
+   "times": {
+    "yt": "22:00",
+    "th": "22:08",
+    "ig": "22:12"
    },
    "yt": {
     "done": false,
@@ -727,7 +733,8 @@
     {
      "slot": "07:30",
      "kind": "issue",
-     "label": "아침 이슈",
+     "kindLabel": "살림",
+     "label": "절약·생활비",
      "times": {
       "yt": "07:30",
       "th": "07:38",
@@ -751,37 +758,13 @@
     },
     {
      "slot": "11:00",
-     "kind": "coupang",
-     "label": "오전 쿠팡",
+     "kind": "issue",
+     "kindLabel": "살림",
+     "label": "청소·수납·주방",
      "times": {
       "yt": "11:00",
-      "th": "11:20",
-      "ig": "11:24"
-     },
-     "yt": {
-      "done": false,
-      "url": null,
-      "title": null,
-      "ep": null,
-      "id": null
-     },
-     "th": {
-      "done": false,
-      "url": null
-     },
-     "ig": {
-      "done": false,
-      "url": null
-     }
-    },
-    {
-     "slot": "14:30",
-     "kind": "issue",
-     "label": "오후 이슈",
-     "times": {
-      "yt": "14:30",
-      "th": "14:38",
-      "ig": "14:42"
+      "th": "11:08",
+      "ig": "11:12"
      },
      "yt": {
       "done": true,
@@ -800,13 +783,40 @@
      }
     },
     {
+     "slot": "14:30",
+     "kind": "issue",
+     "kindLabel": "살림",
+     "label": "생활꿀팁·팩트체크",
+     "times": {
+      "yt": "14:30",
+      "th": "14:38",
+      "ig": "14:42"
+     },
+     "yt": {
+      "done": false,
+      "url": null,
+      "title": null,
+      "ep": null,
+      "id": null
+     },
+     "th": {
+      "done": false,
+      "url": null
+     },
+     "ig": {
+      "done": false,
+      "url": null
+     }
+    },
+    {
      "slot": "17:30",
-     "kind": "coupang",
-     "label": "저녁 쿠팡",
+     "kind": "issue",
+     "kindLabel": "살림",
+     "label": "가성비·다이소·쿠팡템",
      "times": {
       "yt": "17:30",
-      "th": "17:50",
-      "ig": "17:54"
+      "th": "17:38",
+      "ig": "17:42"
      },
      "yt": {
       "done": false,
@@ -825,38 +835,40 @@
      }
     },
     {
-     "slot": "20:00",
-     "kind": "issue",
-     "label": "밤 이슈",
-     "times": {
-      "yt": "20:00",
-      "th": "20:08",
-      "ig": "20:12"
-     },
-     "yt": {
-      "done": false,
-      "url": null,
-      "title": null,
-      "ep": null,
-      "id": null
-     },
-     "th": {
-      "done": false,
-      "url": null
-     },
-     "ig": {
-      "done": false,
-      "url": null
-     }
-    },
-    {
-     "slot": "22:30",
+     "slot": "19:30",
      "kind": "coupang",
-     "label": "야간 쿠팡",
+     "kindLabel": "쿠팡",
+     "label": "저녁 쿠팡 꿀템 집중",
      "times": {
-      "yt": "22:30",
-      "th": "22:50",
-      "ig": "22:54"
+      "yt": "19:30",
+      "th": "19:50",
+      "ig": "19:54"
+     },
+     "yt": {
+      "done": false,
+      "url": null,
+      "title": null,
+      "ep": null,
+      "id": null
+     },
+     "th": {
+      "done": false,
+      "url": null
+     },
+     "ig": {
+      "done": false,
+      "url": null
+     }
+    },
+    {
+     "slot": "22:00",
+     "kind": "issue",
+     "kindLabel": "살림",
+     "label": "1인가구·자취·주방",
+     "times": {
+      "yt": "22:00",
+      "th": "22:08",
+      "ig": "22:12"
      },
      "yt": {
       "done": false,
@@ -889,6 +901,7 @@
     {
      "slot": "07:30",
      "kind": "issue",
+     "kindLabel": "이슈",
      "label": "아침 이슈",
      "times": {
       "yt": "07:30",
@@ -914,6 +927,7 @@
     {
      "slot": "11:00",
      "kind": "coupang",
+     "kindLabel": "쿠팡",
      "label": "오전 쿠팡",
      "times": {
       "yt": "11:00",
@@ -939,6 +953,7 @@
     {
      "slot": "14:30",
      "kind": "issue",
+     "kindLabel": "이슈",
      "label": "오후 이슈",
      "times": {
       "yt": "14:30",
@@ -964,6 +979,7 @@
     {
      "slot": "17:30",
      "kind": "coupang",
+     "kindLabel": "쿠팡",
      "label": "저녁 쿠팡",
      "times": {
       "yt": "17:30",
@@ -989,6 +1005,7 @@
     {
      "slot": "20:00",
      "kind": "issue",
+     "kindLabel": "이슈",
      "label": "밤 이슈",
      "times": {
       "yt": "20:00",
@@ -1014,6 +1031,7 @@
     {
      "slot": "22:30",
      "kind": "coupang",
+     "kindLabel": "쿠팡",
      "label": "야간 쿠팡",
      "times": {
       "yt": "22:30",
@@ -1051,6 +1069,7 @@
     {
      "slot": "07:30",
      "kind": "issue",
+     "kindLabel": "이슈",
      "label": "아침 이슈",
      "times": {
       "yt": "07:30",
@@ -1076,6 +1095,7 @@
     {
      "slot": "11:00",
      "kind": "coupang",
+     "kindLabel": "쿠팡",
      "label": "오전 쿠팡",
      "times": {
       "yt": "11:00",
@@ -1101,6 +1121,7 @@
     {
      "slot": "14:30",
      "kind": "issue",
+     "kindLabel": "이슈",
      "label": "오후 이슈",
      "times": {
       "yt": "14:30",
@@ -1126,6 +1147,7 @@
     {
      "slot": "17:30",
      "kind": "coupang",
+     "kindLabel": "쿠팡",
      "label": "저녁 쿠팡",
      "times": {
       "yt": "17:30",
@@ -1151,6 +1173,7 @@
     {
      "slot": "20:00",
      "kind": "issue",
+     "kindLabel": "이슈",
      "label": "밤 이슈",
      "times": {
       "yt": "20:00",
@@ -1176,6 +1199,7 @@
     {
      "slot": "22:30",
      "kind": "coupang",
+     "kindLabel": "쿠팡",
      "label": "야간 쿠팡",
      "times": {
       "yt": "22:30",
@@ -1213,6 +1237,7 @@
     {
      "slot": "07:30",
      "kind": "issue",
+     "kindLabel": "이슈",
      "label": "아침 이슈",
      "times": {
       "yt": "07:30",
@@ -1238,6 +1263,7 @@
     {
      "slot": "11:00",
      "kind": "coupang",
+     "kindLabel": "쿠팡",
      "label": "오전 쿠팡",
      "times": {
       "yt": "11:00",
@@ -1263,6 +1289,7 @@
     {
      "slot": "14:30",
      "kind": "issue",
+     "kindLabel": "이슈",
      "label": "오후 이슈",
      "times": {
       "yt": "14:30",
@@ -1288,6 +1315,7 @@
     {
      "slot": "17:30",
      "kind": "coupang",
+     "kindLabel": "쿠팡",
      "label": "저녁 쿠팡",
      "times": {
       "yt": "17:30",
@@ -1313,6 +1341,7 @@
     {
      "slot": "20:00",
      "kind": "issue",
+     "kindLabel": "이슈",
      "label": "밤 이슈",
      "times": {
       "yt": "20:00",
@@ -1338,6 +1367,7 @@
     {
      "slot": "22:30",
      "kind": "coupang",
+     "kindLabel": "쿠팡",
      "label": "야간 쿠팡",
      "times": {
       "yt": "22:30",
@@ -1375,6 +1405,7 @@
     {
      "slot": "07:30",
      "kind": "issue",
+     "kindLabel": "이슈",
      "label": "아침 이슈",
      "times": {
       "yt": "07:30",
@@ -1400,6 +1431,7 @@
     {
      "slot": "11:00",
      "kind": "coupang",
+     "kindLabel": "쿠팡",
      "label": "오전 쿠팡",
      "times": {
       "yt": "11:00",
@@ -1425,6 +1457,7 @@
     {
      "slot": "14:30",
      "kind": "issue",
+     "kindLabel": "이슈",
      "label": "오후 이슈",
      "times": {
       "yt": "14:30",
@@ -1450,6 +1483,7 @@
     {
      "slot": "17:30",
      "kind": "coupang",
+     "kindLabel": "쿠팡",
      "label": "저녁 쿠팡",
      "times": {
       "yt": "17:30",
@@ -1475,6 +1509,7 @@
     {
      "slot": "20:00",
      "kind": "issue",
+     "kindLabel": "이슈",
      "label": "밤 이슈",
      "times": {
       "yt": "20:00",
@@ -1500,6 +1535,7 @@
     {
      "slot": "22:30",
      "kind": "coupang",
+     "kindLabel": "쿠팡",
      "label": "야간 쿠팡",
      "times": {
       "yt": "22:30",
@@ -1537,6 +1573,7 @@
     {
      "slot": "07:30",
      "kind": "issue",
+     "kindLabel": "이슈",
      "label": "아침 이슈",
      "times": {
       "yt": "07:30",
@@ -1562,6 +1599,7 @@
     {
      "slot": "11:00",
      "kind": "coupang",
+     "kindLabel": "쿠팡",
      "label": "오전 쿠팡",
      "times": {
       "yt": "11:00",
@@ -1587,6 +1625,7 @@
     {
      "slot": "14:30",
      "kind": "issue",
+     "kindLabel": "이슈",
      "label": "오후 이슈",
      "times": {
       "yt": "14:30",
@@ -1612,6 +1651,7 @@
     {
      "slot": "17:30",
      "kind": "coupang",
+     "kindLabel": "쿠팡",
      "label": "저녁 쿠팡",
      "times": {
       "yt": "17:30",
@@ -1637,6 +1677,7 @@
     {
      "slot": "20:00",
      "kind": "issue",
+     "kindLabel": "이슈",
      "label": "밤 이슈",
      "times": {
       "yt": "20:00",
@@ -1662,6 +1703,7 @@
     {
      "slot": "22:30",
      "kind": "coupang",
+     "kindLabel": "쿠팡",
      "label": "야간 쿠팡",
      "times": {
       "yt": "22:30",
@@ -1699,6 +1741,7 @@
     {
      "slot": "07:30",
      "kind": "issue",
+     "kindLabel": "이슈",
      "label": "아침 이슈",
      "times": {
       "yt": "07:30",
@@ -1724,6 +1767,7 @@
     {
      "slot": "11:00",
      "kind": "coupang",
+     "kindLabel": "쿠팡",
      "label": "오전 쿠팡",
      "times": {
       "yt": "11:00",
@@ -1749,6 +1793,7 @@
     {
      "slot": "14:30",
      "kind": "issue",
+     "kindLabel": "이슈",
      "label": "오후 이슈",
      "times": {
       "yt": "14:30",
@@ -1774,6 +1819,7 @@
     {
      "slot": "17:30",
      "kind": "coupang",
+     "kindLabel": "쿠팡",
      "label": "저녁 쿠팡",
      "times": {
       "yt": "17:30",
@@ -1799,6 +1845,7 @@
     {
      "slot": "20:00",
      "kind": "issue",
+     "kindLabel": "이슈",
      "label": "밤 이슈",
      "times": {
       "yt": "20:00",
@@ -1824,6 +1871,7 @@
     {
      "slot": "22:30",
      "kind": "coupang",
+     "kindLabel": "쿠팡",
      "label": "야간 쿠팡",
      "times": {
       "yt": "22:30",
@@ -1861,6 +1909,7 @@
     {
      "slot": "07:30",
      "kind": "issue",
+     "kindLabel": "이슈",
      "label": "아침 이슈",
      "times": {
       "yt": "07:30",
@@ -1886,6 +1935,7 @@
     {
      "slot": "11:00",
      "kind": "coupang",
+     "kindLabel": "쿠팡",
      "label": "오전 쿠팡",
      "times": {
       "yt": "11:00",
@@ -1911,6 +1961,7 @@
     {
      "slot": "14:30",
      "kind": "issue",
+     "kindLabel": "이슈",
      "label": "오후 이슈",
      "times": {
       "yt": "14:30",
@@ -1936,6 +1987,7 @@
     {
      "slot": "17:30",
      "kind": "coupang",
+     "kindLabel": "쿠팡",
      "label": "저녁 쿠팡",
      "times": {
       "yt": "17:30",
@@ -1961,6 +2013,7 @@
     {
      "slot": "20:00",
      "kind": "issue",
+     "kindLabel": "이슈",
      "label": "밤 이슈",
      "times": {
       "yt": "20:00",
@@ -1986,6 +2039,7 @@
     {
      "slot": "22:30",
      "kind": "coupang",
+     "kindLabel": "쿠팡",
      "label": "야간 쿠팡",
      "times": {
       "yt": "22:30",
@@ -2023,6 +2077,7 @@
     {
      "slot": "07:30",
      "kind": "issue",
+     "kindLabel": "이슈",
      "label": "아침 이슈",
      "times": {
       "yt": "07:30",
@@ -2048,6 +2103,7 @@
     {
      "slot": "11:00",
      "kind": "coupang",
+     "kindLabel": "쿠팡",
      "label": "오전 쿠팡",
      "times": {
       "yt": "11:00",
@@ -2073,6 +2129,7 @@
     {
      "slot": "14:30",
      "kind": "issue",
+     "kindLabel": "이슈",
      "label": "오후 이슈",
      "times": {
       "yt": "14:30",
@@ -2098,6 +2155,7 @@
     {
      "slot": "17:30",
      "kind": "coupang",
+     "kindLabel": "쿠팡",
      "label": "저녁 쿠팡",
      "times": {
       "yt": "17:30",
@@ -2123,6 +2181,7 @@
     {
      "slot": "20:00",
      "kind": "issue",
+     "kindLabel": "이슈",
      "label": "밤 이슈",
      "times": {
       "yt": "20:00",
@@ -2148,6 +2207,7 @@
     {
      "slot": "22:30",
      "kind": "coupang",
+     "kindLabel": "쿠팡",
      "label": "야간 쿠팡",
      "times": {
       "yt": "22:30",
@@ -2185,6 +2245,7 @@
     {
      "slot": "07:30",
      "kind": "issue",
+     "kindLabel": "이슈",
      "label": "아침 이슈",
      "times": {
       "yt": "07:30",
@@ -2210,6 +2271,7 @@
     {
      "slot": "11:00",
      "kind": "coupang",
+     "kindLabel": "쿠팡",
      "label": "오전 쿠팡",
      "times": {
       "yt": "11:00",
@@ -2235,6 +2297,7 @@
     {
      "slot": "14:30",
      "kind": "issue",
+     "kindLabel": "이슈",
      "label": "오후 이슈",
      "times": {
       "yt": "14:30",
@@ -2260,6 +2323,7 @@
     {
      "slot": "17:30",
      "kind": "coupang",
+     "kindLabel": "쿠팡",
      "label": "저녁 쿠팡",
      "times": {
       "yt": "17:30",
@@ -2285,6 +2349,7 @@
     {
      "slot": "20:00",
      "kind": "issue",
+     "kindLabel": "이슈",
      "label": "밤 이슈",
      "times": {
       "yt": "20:00",
@@ -2310,6 +2375,7 @@
     {
      "slot": "22:30",
      "kind": "coupang",
+     "kindLabel": "쿠팡",
      "label": "야간 쿠팡",
      "times": {
       "yt": "22:30",
@@ -2347,6 +2413,7 @@
     {
      "slot": "07:30",
      "kind": "issue",
+     "kindLabel": "이슈",
      "label": "아침 이슈",
      "times": {
       "yt": "07:30",
@@ -2372,6 +2439,7 @@
     {
      "slot": "11:00",
      "kind": "coupang",
+     "kindLabel": "쿠팡",
      "label": "오전 쿠팡",
      "times": {
       "yt": "11:00",
@@ -2397,6 +2465,7 @@
     {
      "slot": "14:30",
      "kind": "issue",
+     "kindLabel": "이슈",
      "label": "오후 이슈",
      "times": {
       "yt": "14:30",
@@ -2422,6 +2491,7 @@
     {
      "slot": "17:30",
      "kind": "coupang",
+     "kindLabel": "쿠팡",
      "label": "저녁 쿠팡",
      "times": {
       "yt": "17:30",
@@ -2447,6 +2517,7 @@
     {
      "slot": "20:00",
      "kind": "issue",
+     "kindLabel": "이슈",
      "label": "밤 이슈",
      "times": {
       "yt": "20:00",
@@ -2472,6 +2543,7 @@
     {
      "slot": "22:30",
      "kind": "coupang",
+     "kindLabel": "쿠팡",
      "label": "야간 쿠팡",
      "times": {
       "yt": "22:30",
@@ -2509,6 +2581,7 @@
     {
      "slot": "07:30",
      "kind": "issue",
+     "kindLabel": "이슈",
      "label": "아침 이슈",
      "times": {
       "yt": "07:30",
@@ -2534,6 +2607,7 @@
     {
      "slot": "11:00",
      "kind": "coupang",
+     "kindLabel": "쿠팡",
      "label": "오전 쿠팡",
      "times": {
       "yt": "11:00",
@@ -2559,6 +2633,7 @@
     {
      "slot": "14:30",
      "kind": "issue",
+     "kindLabel": "이슈",
      "label": "오후 이슈",
      "times": {
       "yt": "14:30",
@@ -2584,6 +2659,7 @@
     {
      "slot": "17:30",
      "kind": "coupang",
+     "kindLabel": "쿠팡",
      "label": "저녁 쿠팡",
      "times": {
       "yt": "17:30",
@@ -2609,6 +2685,7 @@
     {
      "slot": "20:00",
      "kind": "issue",
+     "kindLabel": "이슈",
      "label": "밤 이슈",
      "times": {
       "yt": "20:00",
@@ -2634,6 +2711,7 @@
     {
      "slot": "22:30",
      "kind": "coupang",
+     "kindLabel": "쿠팡",
      "label": "야간 쿠팡",
      "times": {
       "yt": "22:30",
@@ -2671,6 +2749,7 @@
     {
      "slot": "07:30",
      "kind": "issue",
+     "kindLabel": "이슈",
      "label": "아침 이슈",
      "times": {
       "yt": "07:30",
@@ -2696,6 +2775,7 @@
     {
      "slot": "11:00",
      "kind": "coupang",
+     "kindLabel": "쿠팡",
      "label": "오전 쿠팡",
      "times": {
       "yt": "11:00",
@@ -2721,6 +2801,7 @@
     {
      "slot": "14:30",
      "kind": "issue",
+     "kindLabel": "이슈",
      "label": "오후 이슈",
      "times": {
       "yt": "14:30",
@@ -2746,6 +2827,7 @@
     {
      "slot": "17:30",
      "kind": "coupang",
+     "kindLabel": "쿠팡",
      "label": "저녁 쿠팡",
      "times": {
       "yt": "17:30",
@@ -2771,6 +2853,7 @@
     {
      "slot": "20:00",
      "kind": "issue",
+     "kindLabel": "이슈",
      "label": "밤 이슈",
      "times": {
       "yt": "20:00",
@@ -2796,6 +2879,7 @@
     {
      "slot": "22:30",
      "kind": "coupang",
+     "kindLabel": "쿠팡",
      "label": "야간 쿠팡",
      "times": {
       "yt": "22:30",
@@ -2833,6 +2917,7 @@
     {
      "slot": "07:30",
      "kind": "issue",
+     "kindLabel": "이슈",
      "label": "아침 이슈",
      "times": {
       "yt": "07:30",
@@ -2858,6 +2943,7 @@
     {
      "slot": "11:00",
      "kind": "coupang",
+     "kindLabel": "쿠팡",
      "label": "오전 쿠팡",
      "times": {
       "yt": "11:00",
@@ -2883,6 +2969,7 @@
     {
      "slot": "14:30",
      "kind": "issue",
+     "kindLabel": "이슈",
      "label": "오후 이슈",
      "times": {
       "yt": "14:30",
@@ -2908,6 +2995,7 @@
     {
      "slot": "17:30",
      "kind": "coupang",
+     "kindLabel": "쿠팡",
      "label": "저녁 쿠팡",
      "times": {
       "yt": "17:30",
@@ -2933,6 +3021,7 @@
     {
      "slot": "20:00",
      "kind": "issue",
+     "kindLabel": "이슈",
      "label": "밤 이슈",
      "times": {
       "yt": "20:00",
@@ -2958,6 +3047,7 @@
     {
      "slot": "22:30",
      "kind": "coupang",
+     "kindLabel": "쿠팡",
      "label": "야간 쿠팡",
      "times": {
       "yt": "22:30",
@@ -2995,6 +3085,7 @@
     {
      "slot": "07:30",
      "kind": "issue",
+     "kindLabel": "이슈",
      "label": "아침 이슈",
      "times": {
       "yt": "07:30",
@@ -3020,6 +3111,7 @@
     {
      "slot": "11:00",
      "kind": "coupang",
+     "kindLabel": "쿠팡",
      "label": "오전 쿠팡",
      "times": {
       "yt": "11:00",
@@ -3045,6 +3137,7 @@
     {
      "slot": "14:30",
      "kind": "issue",
+     "kindLabel": "이슈",
      "label": "오후 이슈",
      "times": {
       "yt": "14:30",
@@ -3070,6 +3163,7 @@
     {
      "slot": "17:30",
      "kind": "coupang",
+     "kindLabel": "쿠팡",
      "label": "저녁 쿠팡",
      "times": {
       "yt": "17:30",
@@ -3095,6 +3189,7 @@
     {
      "slot": "20:00",
      "kind": "issue",
+     "kindLabel": "이슈",
      "label": "밤 이슈",
      "times": {
       "yt": "20:00",
@@ -3120,6 +3215,7 @@
     {
      "slot": "22:30",
      "kind": "coupang",
+     "kindLabel": "쿠팡",
      "label": "야간 쿠팡",
      "times": {
       "yt": "22:30",
@@ -3800,6 +3896,18 @@
  "schedule": {
   "issue": [
    "07:30",
+   "11:00",
+   "14:30",
+   "17:30",
+   "22:00"
+  ],
+  "coupang": [
+   "19:30"
+  ]
+ },
+ "schedule_legacy": {
+  "issue": [
+   "07:30",
    "14:30",
    "20:00"
   ],
@@ -3809,6 +3917,7 @@
    "22:30"
   ]
  },
+ "schedule_cutover": "2026-12-27",
  "partners": {
   "as_of": "2026-12-19",
   "clicks": 38,
@@ -3839,7 +3948,7 @@
   "deals_url": "https://apthink-cyber.github.io/deals/",
   "partners_id": "AF5328756",
   "target": 150000,
-  "generated_at": "2026-12-27T11:24:09+09:00"
+  "generated_at": "2026-12-27T11:48:17+09:00"
  },
  "benchmark": {
   "title": "살림·절약·생활꿀팁 TOP 100 벤치마킹",

@@ -1680,7 +1680,7 @@
       </div>
       <div class="chips" id="feedChips" role="group" aria-label="쇼츠 필터">
         <button class="chip" data-f="all" aria-pressed="true">전체</button>
-        <button class="chip" data-f="issue" aria-pressed="false">네이버 이슈</button>
+        <button class="chip" data-f="issue" aria-pressed="false">살림·절약</button>
         <button class="chip" data-f="coupang" aria-pressed="false">쿠팡 꿀템</button>
         <button class="chip" data-f="pin" aria-pressed="false">핀한 영상</button>
       </div>
@@ -1765,13 +1765,13 @@
             <span class="q-ico">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5h16v13H4z"></path><path d="M7.5 9.5h6M7.5 13h9"></path></svg>
             </span>
-            <span>새 네이버 이슈 3채널 발행<small>07:30 · 14:30 · 20:00 회차</small></span>
+            <span>새 살림·절약·생활꿀팁 3채널 발행<small>07:30 · 11:00 · 14:30 · 17:30 · 22:00 회차 (하루 5편)</small></span>
           </div>
           <div class="q-row coupang">
             <span class="q-ico">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h16l-1.2 11.2a1.8 1.8 0 0 1-1.8 1.6H7a1.8 1.8 0 0 1-1.8-1.6Z"></path><path d="M8.6 8V6.4A3.4 3.4 0 0 1 12 3a3.4 3.4 0 0 1 3.4 3.4V8"></path></svg>
             </span>
-            <span>새 쿠팡 꿀템 3채널 발행<small>11:00 · 17:30 · 22:30 회차</small></span>
+            <span>새 쿠팡 꿀템 3채널 발행<small>19:30 회차 (하루 1편 집중 · 5+1)</small></span>
           </div>
           <div class="q-row coupang">
             <span class="q-ico">
@@ -1940,10 +1940,17 @@
     return "images/p" + encodeURIComponent(d.id) + ".jpg";
   }
 
+  var SCHEDULE_CUTOVER = "2026-12-27";
+
+  function kindLabelOf(kind, date) {
+    if (kind === "coupang") return "쿠팡";
+    return (!date || String(date) >= SCHEDULE_CUTOVER) ? "살림" : "이슈";
+  }
+
   function slotList() {
-    var sched = (DATA && DATA.schedule) || { issue: ["07:30", "14:30", "20:00"], coupang: ["11:00", "17:30", "22:30"] };
+    var sched = (DATA && DATA.schedule) || { issue: ["07:30", "11:00", "14:30", "17:30", "22:00"], coupang: ["19:30"] };
     var out = [];
-    (sched.issue || []).forEach(function (t) { out.push({ t: t, kind: "issue", label: "네이버 이슈" }); });
+    (sched.issue || []).forEach(function (t) { out.push({ t: t, kind: "issue", label: "살림·절약" }); });
     (sched.coupang || []).forEach(function (t) { out.push({ t: t, kind: "coupang", label: "쿠팡 꿀템" }); });
     out.sort(function (a, b) { return a.t < b.t ? -1 : a.t > b.t ? 1 : 0; });
     return out;
@@ -2155,7 +2162,7 @@
         return '<span class="mx-p ' + cls + '" title="' + esc(lbl) + ' 미발행">' + lbl + " –</span>";
       }
       el.innerHTML =
-        '<div class="mx-top"><b>' + esc(m.slot) + "</b><span>" + esc(m.kind === "coupang" ? "쿠팡" : "이슈") + "</span></div>" +
+        '<div class="mx-top"><b>' + esc(m.slot) + "</b><span>" + esc(m.kindLabel || (m.kind === "coupang" ? "쿠팡" : "이슈")) + "</span></div>" +
         '<div class="mx-pills">' + pill("yt", "YT", m.yt) + pill("th", "TH", m.th) + pill("ig", "IG", m.ig) + "</div>";
       box.appendChild(el);
     });
@@ -2188,7 +2195,7 @@
     var nx = nextSlot();
     if (nx) {
       $("#mNext").textContent = nx.slot.t;
-      $("#mNextSub").textContent = (nx.tomorrow ? "내일 " : "") + (nx.slot.kind === "coupang" ? "쿠팡" : "이슈") + " · " + cdText(nx.mins);
+      $("#mNextSub").textContent = (nx.tomorrow ? "내일 " : "") + kindLabelOf(nx.slot.kind) + " · " + cdText(nx.mins);
     }
 
     renderGoal();
@@ -2231,7 +2238,8 @@
     if (s.kind === "coupang") {
       return '<span class="badge coupang"><i class="dot"></i>쿠팡' + (s.ep ? " #" + esc(s.ep) : " 꿀템") + "</span>";
     }
-    return '<span class="badge issue"><i class="dot"></i>네이버 이슈</span>';
+    var salim = !s.date || String(s.date) >= SCHEDULE_CUTOVER;
+    return '<span class="badge issue"><i class="dot"></i>' + (salim ? "살림·절약" : "네이버 이슈") + "</span>";
   }
 
   function feedRow(s) {
@@ -2419,7 +2427,7 @@
     slots.forEach(function (s) {
       var cell = document.createElement("div");
       cell.className = "slot " + s.kind + (nx && nx.slot.t === s.t && nx.slot.kind === s.kind ? " now" : "");
-      cell.innerHTML = "<b>" + esc(s.t) + "</b><span>" + esc(s.kind === "issue" ? "이슈" : "쿠팡") + "</span>";
+      cell.innerHTML = "<b>" + esc(s.t) + "</b><span>" + esc(kindLabelOf(s.kind)) + "</span>";
       grid.appendChild(cell);
     });
 
