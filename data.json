@@ -8,7 +8,10 @@
    "date": "2026-12-27",
    "slot": "14:30",
    "link": "https://youtube.com/shorts/u_spoWTBs-Q",
-   "approx": true
+   "approx": true,
+   "threads_url": "https://www.threads.com/@freestorage_kr/post/DhcNlxFk66W",
+   "threads_reply_url": "https://www.threads.com/@freestorage_kr/post/DhcNuipExOT",
+   "instagram_url": "https://www.instagram.com/reel/DhcNpLoOKx2/"
   },
   {
    "id": "ZykSD7ndRqk",
@@ -642,12 +645,12 @@
     "id": "u_spoWTBs-Q"
    },
    "th": {
-    "done": false,
-    "url": null
+    "done": true,
+    "url": "https://www.threads.com/@freestorage_kr/post/DhcNlxFk66W"
    },
    "ig": {
-    "done": false,
-    "url": null
+    "done": true,
+    "url": "https://www.instagram.com/reel/DhcNpLoOKx2/"
    }
   },
   {
@@ -735,10 +738,10 @@
    "weekday": "일",
    "is_today": true,
    "yt_done": 3,
-   "th_done": 2,
-   "ig_done": 2,
-   "complete_slots": 2,
-   "missing": 11,
+   "th_done": 3,
+   "ig_done": 3,
+   "complete_slots": 3,
+   "missing": 9,
    "slots": [
     {
      "slot": "07:30",
@@ -810,12 +813,12 @@
       "id": "u_spoWTBs-Q"
      },
      "th": {
-      "done": false,
-      "url": null
+      "done": true,
+      "url": "https://www.threads.com/@freestorage_kr/post/DhcNlxFk66W"
      },
      "ig": {
-      "done": false,
-      "url": null
+      "done": true,
+      "url": "https://www.instagram.com/reel/DhcNpLoOKx2/"
      }
     },
     {
@@ -3941,12 +3944,12 @@
   "shorts_total": 43,
   "shorts_issue": 23,
   "shorts_coupang": 20,
-  "th_total": 75,
-  "ig_total": 68,
+  "th_total": 76,
+  "ig_total": 69,
   "today": "2026-12-27",
   "today_yt": 3,
-  "today_th": 2,
-  "today_ig": 2,
+  "today_th": 3,
+  "today_ig": 3,
   "deals_count": 50,
   "deals_latest": 50,
   "deals_updated": "2026-12-26",
@@ -3958,7 +3961,7 @@
   "deals_url": "https://apthink-cyber.github.io/deals/",
   "partners_id": "AF5328756",
   "target": 150000,
-  "generated_at": "2026-12-27T14:49:09+09:00"
+  "generated_at": "2026-12-27T14:51:17+09:00"
  },
  "benchmark": {
   "title": "살림·절약·생활꿀팁 TOP 100 벤치마킹",
