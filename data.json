@@ -1,6 +1,21 @@
 {
  "shorts": [
   {
+   "id": "kg_3W6yaLuU",
+   "title": "코멧 키친 티타늄코팅 후라이팬, 28 cm, 1개",
+   "kind": "coupang",
+   "published": "2026-12-27T20:30:00+09:00",
+   "date": "2026-12-27",
+   "slot": "19:30",
+   "link": "https://youtube.com/shorts/kg_3W6yaLuU",
+   "ep": "51",
+   "product": "코멧 키친 티타늄코팅 후라이팬, 28 cm, 1개",
+   "approx": true,
+   "threads_url": "https://www.threads.com/@freestorage_kr/post/Dhc1F19E77r",
+   "threads_reply_url": "https://www.threads.com/@freestorage_kr/post/Dhc1LKQk1aM",
+   "instagram_url": "https://www.instagram.com/reel/Dhc1kWhhId3/"
+  },
+  {
    "id": "uyTMoOFfmt8",
    "title": "다이소에 뺏긴 장바구니…마트의 반격은 1,000원",
    "kind": "issue",
@@ -690,19 +705,19 @@
     "ig": "19:54"
    },
    "yt": {
-    "done": false,
-    "url": null,
-    "title": null,
-    "ep": null,
-    "id": null
+    "done": true,
+    "url": "https://youtube.com/shorts/kg_3W6yaLuU",
+    "title": "코멧 키친 티타늄코팅 후라이팬, 28 cm, 1개",
+    "ep": "51",
+    "id": "kg_3W6yaLuU"
    },
    "th": {
     "done": true,
     "url": "https://www.threads.com/@freestorage_kr/post/Dhc1F19E77r"
    },
    "ig": {
-    "done": false,
-    "url": null
+    "done": true,
+    "url": "https://www.instagram.com/reel/Dhc1kWhhId3/"
    }
   },
   {
@@ -737,11 +752,11 @@
    "date": "2026-12-27",
    "weekday": "일",
    "is_today": true,
-   "yt_done": 4,
+   "yt_done": 5,
    "th_done": 5,
-   "ig_done": 4,
-   "complete_slots": 4,
-   "missing": 5,
+   "ig_done": 5,
+   "complete_slots": 5,
+   "missing": 3,
    "slots": [
     {
      "slot": "07:30",
@@ -858,19 +873,19 @@
       "ig": "19:54"
      },
      "yt": {
-      "done": false,
-      "url": null,
-      "title": null,
-      "ep": null,
-      "id": null
+      "done": true,
+      "url": "https://youtube.com/shorts/kg_3W6yaLuU",
+      "title": "코멧 키친 티타늄코팅 후라이팬, 28 cm, 1개",
+      "ep": "51",
+      "id": "kg_3W6yaLuU"
      },
      "th": {
       "done": true,
       "url": "https://www.threads.com/@freestorage_kr/post/Dhc1F19E77r"
      },
      "ig": {
-      "done": false,
-      "url": null
+      "done": true,
+      "url": "https://www.instagram.com/reel/Dhc1kWhhId3/"
      }
     },
     {
@@ -3954,19 +3969,19 @@
   "source": "사용자 캡처(12-19, ~12/18 집계)"
  },
  "summary": {
-  "shorts_total": 43,
+  "shorts_total": 44,
   "shorts_issue": 23,
-  "shorts_coupang": 20,
+  "shorts_coupang": 21,
   "th_total": 78,
-  "ig_total": 70,
+  "ig_total": 71,
   "today": "2026-12-27",
-  "today_yt": 4,
+  "today_yt": 5,
   "today_th": 5,
-  "today_ig": 4,
+  "today_ig": 5,
   "deals_count": 51,
   "deals_latest": 51,
   "deals_updated": "2026-12-27",
-  "last_published": "2026-12-27T08:42:06+00:00",
+  "last_published": "2026-12-27T20:30:00+09:00",
   "channel": "프리스토리지",
   "channel_url": "https://www.youtube.com/@프리스토리지",
   "threads_url": "https://www.threads.com/@freestorage_kr",
@@ -3974,7 +3989,7 @@
   "deals_url": "https://apthink-cyber.github.io/deals/",
   "partners_id": "AF5328756",
   "target": 150000,
-  "generated_at": "2026-12-27T20:35:30+09:00"
+  "generated_at": "2026-12-27T20:40:15+09:00"
  },
  "benchmark": {
   "title": "살림·절약·생활꿀팁 TOP 100 벤치마킹",
