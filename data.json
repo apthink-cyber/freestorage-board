@@ -1,14 +1,22 @@
 {
  "shorts": [
   {
+   "id": "uyTMoOFfmt8",
+   "title": "다이소에 뺏긴 장바구니…마트의 반격은 1,000원",
+   "kind": "issue",
+   "published": "2026-12-27T08:42:06+00:00",
+   "date": "2026-12-27",
+   "slot": "17:30",
+   "link": "https://www.youtube.com/shorts/uyTMoOFfmt8"
+  },
+  {
    "id": "u_spoWTBs-Q",
    "title": "전기장판 접어서 보관했다면…꺼내기 전 3가지만 확인하세요",
    "kind": "issue",
-   "published": "2026-12-27T14:30:00+09:00",
+   "published": "2026-12-27T05:45:48+00:00",
    "date": "2026-12-27",
    "slot": "14:30",
-   "link": "https://youtube.com/shorts/u_spoWTBs-Q",
-   "approx": true,
+   "link": "https://www.youtube.com/shorts/u_spoWTBs-Q",
    "threads_url": "https://www.threads.com/@freestorage_kr/post/DhcNlxFk66W",
    "threads_reply_url": "https://www.threads.com/@freestorage_kr/post/DhcNuipExOT",
    "instagram_url": "https://www.instagram.com/reel/DhcNpLoOKx2/"
@@ -181,29 +189,18 @@
   },
   {
    "id": "NeWTd660U1g",
-   "title": "정가 76,600원 스텐 도마가 오늘 18,700원, 단점은 '칼 소리·칼날 마모'",
+   "title": "모도리 깔끔 304 스텐 도마, 1개",
    "kind": "coupang",
-   "published": "2026-12-24T23:35:23+00:00",
+   "published": "2026-12-25T08:35:00+09:00",
    "date": "2026-12-25",
    "slot": "11:00",
-   "link": "https://www.youtube.com/shorts/NeWTd660U1g",
+   "link": "https://youtube.com/shorts/NeWTd660U1g",
    "ep": "45",
    "product": "모도리 깔끔 304 스텐 도마, 1개",
+   "approx": true,
    "threads_url": "https://www.threads.com/@freestorage_kr/post/DhWZrmTk4Jh",
    "threads_reply_url": "https://www.threads.com/@freestorage_kr/post/DhWZw8-E1_O",
    "instagram_url": "https://www.instagram.com/reel/DhWaFrvARj0/"
-  },
-  {
-   "id": "_2mecvOBb24",
-   "title": "반도체 시장 무너진다더니…트럼프가 '칩 수출통제법' 서명한 이유",
-   "kind": "issue",
-   "published": "2026-12-24T22:37:50+00:00",
-   "date": "2026-12-25",
-   "slot": "07:30",
-   "link": "https://www.youtube.com/shorts/_2mecvOBb24",
-   "threads_url": "https://www.threads.com/@freestorage_kr/post/DhWT1GqE-CH",
-   "threads_reply_url": "https://www.threads.com/@freestorage_kr/post/DhWT7t4Ew7-",
-   "instagram_url": "https://www.instagram.com/reel/DhWTvXgAFud/"
   },
   {
    "id": "nvkCNS-u9KU",
@@ -639,7 +636,7 @@
    },
    "yt": {
     "done": true,
-    "url": "https://youtube.com/shorts/u_spoWTBs-Q",
+    "url": "https://www.youtube.com/shorts/u_spoWTBs-Q",
     "title": "전기장판 접어서 보관했다면…꺼내기 전 3가지만 확인하세요",
     "ep": null,
     "id": "u_spoWTBs-Q"
@@ -664,11 +661,11 @@
     "ig": "17:42"
    },
    "yt": {
-    "done": false,
-    "url": null,
-    "title": null,
+    "done": true,
+    "url": "https://www.youtube.com/shorts/uyTMoOFfmt8",
+    "title": "다이소에 뺏긴 장바구니…마트의 반격은 1,000원",
     "ep": null,
-    "id": null
+    "id": "uyTMoOFfmt8"
    },
    "th": {
     "done": false,
@@ -737,11 +734,11 @@
    "date": "2026-12-27",
    "weekday": "일",
    "is_today": true,
-   "yt_done": 3,
+   "yt_done": 4,
    "th_done": 3,
    "ig_done": 3,
    "complete_slots": 3,
-   "missing": 9,
+   "missing": 8,
    "slots": [
     {
      "slot": "07:30",
@@ -807,7 +804,7 @@
      },
      "yt": {
       "done": true,
-      "url": "https://youtube.com/shorts/u_spoWTBs-Q",
+      "url": "https://www.youtube.com/shorts/u_spoWTBs-Q",
       "title": "전기장판 접어서 보관했다면…꺼내기 전 3가지만 확인하세요",
       "ep": null,
       "id": "u_spoWTBs-Q"
@@ -832,11 +829,11 @@
       "ig": "17:42"
      },
      "yt": {
-      "done": false,
-      "url": null,
-      "title": null,
+      "done": true,
+      "url": "https://www.youtube.com/shorts/uyTMoOFfmt8",
+      "title": "다이소에 뺏긴 장바구니…마트의 반격은 1,000원",
       "ep": null,
-      "id": null
+      "id": "uyTMoOFfmt8"
      },
      "th": {
       "done": false,
@@ -1073,11 +1070,11 @@
    "date": "2026-12-25",
    "weekday": "금",
    "is_today": false,
-   "yt_done": 6,
+   "yt_done": 5,
    "th_done": 6,
    "ig_done": 6,
-   "complete_slots": 6,
-   "missing": 0,
+   "complete_slots": 5,
+   "missing": 1,
    "slots": [
     {
      "slot": "07:30",
@@ -1090,11 +1087,11 @@
       "ig": "07:42"
      },
      "yt": {
-      "done": true,
-      "url": "https://www.youtube.com/shorts/_2mecvOBb24",
-      "title": "반도체 시장 무너진다더니…트럼프가 '칩 수출통제법' 서명한 이유",
+      "done": false,
+      "url": null,
+      "title": null,
       "ep": null,
-      "id": "_2mecvOBb24"
+      "id": null
      },
      "th": {
       "done": true,
@@ -1117,8 +1114,8 @@
      },
      "yt": {
       "done": true,
-      "url": "https://www.youtube.com/shorts/NeWTd660U1g",
-      "title": "정가 76,600원 스텐 도마가 오늘 18,700원, 단점은 '칼 소리·칼날 마모'",
+      "url": "https://youtube.com/shorts/NeWTd660U1g",
+      "title": "모도리 깔끔 304 스텐 도마, 1개",
       "ep": "45",
       "id": "NeWTd660U1g"
      },
@@ -3947,13 +3944,13 @@
   "th_total": 76,
   "ig_total": 69,
   "today": "2026-12-27",
-  "today_yt": 3,
+  "today_yt": 4,
   "today_th": 3,
   "today_ig": 3,
   "deals_count": 50,
   "deals_latest": 50,
   "deals_updated": "2026-12-26",
-  "last_published": "2026-12-27T14:30:00+09:00",
+  "last_published": "2026-12-27T08:42:06+00:00",
   "channel": "프리스토리지",
   "channel_url": "https://www.youtube.com/@프리스토리지",
   "threads_url": "https://www.threads.com/@freestorage_kr",
@@ -3961,7 +3958,7 @@
   "deals_url": "https://apthink-cyber.github.io/deals/",
   "partners_id": "AF5328756",
   "target": 150000,
-  "generated_at": "2026-12-27T14:51:17+09:00"
+  "generated_at": "2026-12-27T17:46:15+09:00"
  },
  "benchmark": {
   "title": "살림·절약·생활꿀팁 TOP 100 벤치마킹",
