@@ -787,6 +787,20 @@ def _load_benchmark(out_dir):
     return None
 
 
+def _load_benchmark_channel(out_dir, filename):
+    """채널별 벤치마킹 JSON(Instagram·Threads)을 읽는다. 없으면 None."""
+    src = os.path.join(out_dir, filename)
+    if os.path.exists(src):
+        try:
+            with open(src, encoding="utf-8") as f:
+                b = json.load(f)
+            if isinstance(b, dict) and isinstance(b.get("channels"), list):
+                return b
+        except Exception as e:
+            print("benchmark %s: 파일을 읽지 못했습니다 (%s)" % (filename, e))
+    return None
+
+
 def copy_images(ws, out_dir):
     src = os.path.join(ws, "deals", "images")
     dst = os.path.join(out_dir, "images")
@@ -819,6 +833,18 @@ def main(argv=None):
     bench = _load_benchmark(out_dir)
     if bench is not None:
         payload["benchmark"] = bench
+    bench_ig = _load_benchmark_channel(out_dir, "benchmark_instagram.json")
+    bench_th = _load_benchmark_channel(out_dir, "benchmark_threads.json")
+    channels_bm = {}
+    if bench is not None:
+        channels_bm["youtube"] = bench
+    if bench_ig is not None:
+        channels_bm["instagram"] = bench_ig
+    if bench_th is not None:
+        channels_bm["threads"] = bench_th
+    if channels_bm:
+        # 하위 호환: data.benchmark = YouTube TOP 100 유지, data.benchmark_channels = {youtube, instagram, threads}
+        payload["benchmark_channels"] = channels_bm
     n_img = copy_images(ws, out_dir)
 
     data_path = os.path.join(out_dir, "data.json")
@@ -844,6 +870,13 @@ def main(argv=None):
             len(bench.get("channels", [])), len(bench.get("categories", [])), bench.get("verified_at")))
     else:
         print("benchmark : (없음)")
+    for key in ("instagram", "threads"):
+        bm = channels_bm.get(key)
+        if bm is not None:
+            print("benchmark %s: %d channels · %d categories · verified %s" % (
+                key, len(bm.get("channels", [])), len(bm.get("categories", [])), bm.get("verified_at")))
+        else:
+            print("benchmark %s: (없음)" % key)
     print("data.json : %s (%d bytes)" % (data_path, os.path.getsize(data_path)))
     return 0
 

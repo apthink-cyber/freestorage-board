@@ -1350,6 +1350,10 @@
     gap: 10px;
     min-width: 0;
   }
+  .bench-chseg { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; margin-bottom: 10px; }
+  .bench-chbtn { border: 1px solid var(--line); background: var(--panel); color: var(--ink-2); border-radius: 999px; padding: 8px 6px; font: inherit; font-size: 12px; font-weight: 700; letter-spacing: -0.01em; cursor: pointer; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .bench-chbtn b { font-family: var(--f-num); font-weight: 700; margin-left: 2px; }
+  .bench-chbtn[aria-pressed="true"] { background: var(--ink); color: var(--panel); border-color: var(--ink); }
   .bench-kpis {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -1793,6 +1797,11 @@
     </section>
 
     <section class="panel" id="panel-bench" role="tabpanel" aria-labelledby="tab-bench" hidden>
+      <div class="bench-chseg" id="benchChannelTabs" role="tablist" aria-label="벤치마킹 채널 선택">
+        <button type="button" class="bench-chbtn" data-ch="youtube" data-label="YouTube" role="tab" aria-pressed="true">YouTube <b>100</b></button>
+        <button type="button" class="bench-chbtn" data-ch="instagram" data-label="Instagram" role="tab" aria-pressed="false">Instagram <b>100</b></button>
+        <button type="button" class="bench-chbtn" data-ch="threads" data-label="Threads" role="tab" aria-pressed="false">Threads <b>62</b></button>
+      </div>
       <div class="bench-hero">
         <div class="bench-kpis" id="benchKpis"></div>
         <p class="bench-desc" id="benchDesc"></p>
@@ -1804,7 +1813,7 @@
       </div>
 
       <div class="bench-list-head">
-        <h2>살림·절약 채널 TOP 100</h2>
+        <h2 id="benchListTitle">살림·절약 채널 TOP 100</h2>
         <span id="benchCount"></span>
       </div>
       <div class="bench-tools">
@@ -1817,12 +1826,12 @@
       <p class="bench-method" id="benchMethod"></p>
 
       <div class="card">
-        <div class="card-h"><h2>공통 성공 공식</h2><span>TOP 100 최근 영상 제목 분석</span></div>
+        <div class="card-h"><h2>공통 성공 공식</h2><span id="benchFormulaSub">TOP 100 최근 영상 제목 분석</span></div>
         <div class="formula-grid" id="benchFormulas"></div>
       </div>
 
       <div class="card">
-        <div class="card-h"><h2>우리 채널 반영 전 / 후</h2><span>프리스토리지 6개 자동 루틴</span></div>
+        <div class="card-h"><h2>우리 채널 반영 전 / 후</h2><span id="benchCompareSub">프리스토리지 6개 자동 루틴</span></div>
         <div class="compare-list" id="benchCompare"></div>
       </div>
     </section>
@@ -1887,7 +1896,7 @@
   function pad(n) { return (n < 10 ? "0" : "") + n; }
 
   var DATA = null;
-  var state = { tab: "feed", feed: "all", deal: "all", mxDate: null, benchCat: "all", benchQ: "" };
+  var state = { tab: "feed", feed: "all", deal: "all", mxDate: null, benchCh: "youtube", benchCat: "all", benchQ: "" };
   var openMemos = {};
 
   /* -------------------------------------------------------------- storage */
@@ -2481,8 +2490,19 @@
 
   var BENCH_COLOR = { A: "var(--green)", B: "var(--blue)", C: "var(--amber)", D: "var(--red)", E: "var(--violet)" };
 
-  function benchData() {
+  function benchChannels() {
+    var m = DATA && DATA.benchmark_channels;
+    if (m && typeof m === "object" && !Array.isArray(m)) return m;
     var b = DATA && DATA.benchmark;
+    return (b && Array.isArray(b.channels)) ? { youtube: b } : {};
+  }
+
+  function benchData() {
+    var m = benchChannels();
+    var k = state.benchCh;
+    if (!m[k]) k = m.youtube ? "youtube" : (m.instagram ? "instagram" : (m.threads ? "threads" : k));
+    state.benchCh = k;
+    var b = m[k];
     return (b && Array.isArray(b.channels) && b.channels.length) ? b : null;
   }
 
@@ -2500,6 +2520,13 @@
   }
 
   function renderBench() {
+    var m = benchChannels();
+    Array.prototype.forEach.call(document.querySelectorAll("#benchChannelTabs .bench-chbtn"), function (btn) {
+      var k = btn.dataset.ch; var d = m[k];
+      var n = (d && Array.isArray(d.channels)) ? d.channels.length : 0;
+      btn.setAttribute("aria-pressed", k === state.benchCh ? "true" : "false");
+      btn.innerHTML = esc(btn.dataset.label || k) + " <b>" + n + "</b>";
+    });
     var b = benchData();
     var kpis = $("#benchKpis");
     if (!kpis) return;
@@ -2508,20 +2535,40 @@
       $("#benchList").innerHTML = '<div class="empty">벤치마킹 데이터를 불러오지 못했습니다. 잠시 후 새로고침해 주세요.</div>';
       return;
     }
+    var isYT = state.benchCh === "youtube";
     var chs = b.channels;
     var t = b.totals || {};
     var cats = (b.categories || []).map(function (c) {
       var n = chs.filter(function (x) { return x.category === c.key; }).length;
       return { key: c.key, name: c.name, count: n };
     });
+    if (state.benchCat !== "all" && !cats.some(function (c) { return c.key === state.benchCat; })) state.benchCat = "all";
     var total = chs.length;
-    var totalSubs = t.total_subscribers || chs.reduce(function (s, x) { return s + (Number(x.subscribers) || 0); }, 0);
+    var flw = function (x) { return Number(x.followers) || 0; };
+    var totalSubs = isYT ? (t.total_subscribers || chs.reduce(function (s, x) { return s + (Number(x.subscribers) || 0); }, 0))
+      : (t.total_followers || chs.reduce(function (s, x) { return s + flw(x); }, 0));
 
-    kpis.innerHTML =
-      kpiBox("수집·검증 채널", String(total), "곳", "목표 100곳 · 채널 페이지 실측") +
-      kpiBox("20만 구독자+", String(t.subs_ge_200k != null ? t.subs_ge_200k : chs.filter(function (x) { return x.subscribers >= 200000; }).length), "곳", "10만 구독자+ " + (t.subs_ge_100k != null ? t.subs_ge_100k : chs.filter(function (x) { return x.subscribers >= 100000; }).length) + "곳") +
-      kpiBox("총 구독자 합", nf.format(Math.round(totalSubs / 10000)), "만", "단순 합계 기준") +
-      kpiBox("검증일", esc(b.verified_at || ""), "", "YouTube 채널 페이지");
+    if (isYT) {
+      kpis.innerHTML =
+        kpiBox("수집·검증 채널", String(total), "곳", "목표 100곳 · 채널 페이지 실측") +
+        kpiBox("20만 구독자+", String(t.subs_ge_200k != null ? t.subs_ge_200k : chs.filter(function (x) { return x.subscribers >= 200000; }).length), "곳", "10만 구독자+ " + (t.subs_ge_100k != null ? t.subs_ge_100k : chs.filter(function (x) { return x.subscribers >= 100000; }).length) + "곳") +
+        kpiBox("총 구독자 합", nf.format(Math.round(totalSubs / 10000)), "만", "단순 합계 기준") +
+        kpiBox("검증일", esc(b.verified_at || ""), "", "YouTube 채널 페이지");
+    } else {
+      var g100k = chs.filter(function (x) { return flw(x) >= 100000; }).length;
+      var g50k = chs.filter(function (x) { return flw(x) >= 50000; }).length;
+      var g10k = chs.filter(function (x) { return flw(x) >= 10000; }).length;
+      var isTH = state.benchCh === "threads";
+      kpis.innerHTML =
+        kpiBox("수집·검증 계정", String(total), "곳", (isTH ? "목표 100곳 중 활동 확인 " + total + "곳" : "목표 100곳 · 공개 프로필 확인")) +
+        kpiBox(isTH ? "1만 팔로워+" : "10만 팔로워+", String(isTH ? g10k : g100k), "곳", isTH ? ("5만+ " + g50k + "곳 · 10만+ " + g100k + "곳") : ("50만+ " + g50k + "곳 · 1만+ " + g10k + "곳")) +
+        kpiBox("총 팔로워 합", nf.format(Math.round(totalSubs / 10000)), "만", "단순 합계 기준") +
+        kpiBox("검증일", esc(b.verified_at || ""), "", isTH ? "Threads 프로필·최신 게시물" : "인스타그램 프로필");
+    }
+
+    if ($("#benchListTitle")) $("#benchListTitle").textContent = isYT ? "살림·절약 채널 TOP 100" : (state.benchCh === "instagram" ? "인스타그램 살림·절약 계정 TOP " + total : "Threads 살림·절약 계정 TOP " + total);
+    if ($("#benchFormulaSub")) $("#benchFormulaSub").textContent = isYT ? "TOP 100 최근 영상 제목 분석" : (state.benchCh === "instagram" ? "릴스·카드뉴스 캡션 67곳 분석" : "최신 게시물 첫 줄·댓글 분석");
+    if ($("#benchCompareSub")) $("#benchCompareSub").textContent = isYT ? "프리스토리지 6개 자동 루틴" : (state.benchCh === "instagram" ? "인스타 2개 자동 루틴" : "쓰레드 2개 자동 루틴");
 
     $("#benchDesc").textContent = b.description || "";
 
@@ -2561,25 +2608,37 @@
     renderBenchList();
   }
 
+  function benchListHay(c) {
+    return [c.name, c.handle || "", c.format || c.format_style || "", c.category_name || "", c.latest_title || "", c.hook_pattern || "", c.posts_or_note || "", c.subs_text || "", c.followers_display || "", c.source || c.verified_source || ""].join(" ").toLowerCase();
+  }
+
   function renderBenchList() {
     var b = benchData();
     if (!b) return;
+    var isYT = state.benchCh === "youtube";
     var q = state.benchQ || "";
     var list = b.channels.filter(function (c) {
       if (state.benchCat !== "all" && c.category !== state.benchCat) return false;
       if (!q) return true;
-      var hay = [c.name, c.handle || "", c.format || "", c.category_name || "", c.latest_title || "", c.subs_text || ""].join(" ").toLowerCase();
-      return hay.indexOf(q) >= 0;
+      return benchListHay(c).indexOf(q) >= 0;
     });
     var countEl = $("#benchCount");
     if (countEl) countEl.textContent = list.length + "곳 / 전체 " + b.channels.length + "곳";
     var wrap = $("#benchList");
     if (!list.length) {
-      wrap.innerHTML = '<div class="empty">조건에 맞는 채널이 없습니다. 검색어나 카테고리를 바꿔 보세요.</div>';
+      wrap.innerHTML = '<div class="empty">조건에 맞는 계정이 없습니다. 검색어나 카테고리를 바꿔 보세요.</div>';
       return;
     }
     wrap.innerHTML = list.map(function (c) {
       var cat = esc(c.category || "");
+      var metric = isYT ? esc(c.subs_text || (c.subscribers ? "구독자 " + nf.format(c.subscribers) + "명" : "미확인"))
+        : "팔로워 " + esc(c.followers_display || nf.format(c.followers || 0));
+      var extra = isYT ? (c.videos ? '<span>영상 ' + esc(fmtVid(c.videos)) + '개</span>' : '')
+        : (c.posts_or_note ? '<span class="src">' + esc(c.posts_or_note) + '</span>' : '');
+      var fmt = c.format || c.format_style || "";
+      var latest = isYT ? (c.latest_title ? '<div class="bench-latest">최근 영상: ' + esc(c.latest_title) + '</div>' : '')
+        : (c.hook_pattern ? '<div class="bench-latest">대표 후킹: ' + esc(c.hook_pattern) + '</div>' : '');
+      var src = c.source || c.verified_source || "";
       return '<article class="bench-item' + (c.rank <= 10 ? ' top' : '') + '">' +
         '<div class="bench-rank">' + esc(c.rank) + '</div>' +
         '<div class="bench-main">' +
@@ -2587,11 +2646,10 @@
             '<a class="bench-name" href="' + esc(c.url) + '" target="_blank" rel="noopener">' + esc(c.name) + ' <span class="ext">↗</span></a>' +
             '<span class="bench-cat cat-' + cat + '">' + esc(c.category_name) + '</span>' +
           '</div>' +
-          '<div class="bench-meta"><b>' + esc(c.subs_text || (c.subscribers ? "구독자 " + nf.format(c.subscribers) + "명" : "미확인")) + '</b>' +
-            (c.videos ? '<span>영상 ' + esc(fmtVid(c.videos)) + '개</span>' : '') +
-            '<span class="src">' + esc(c.source || "") + '</span></div>' +
-          '<div class="bench-fmt">' + esc(c.format || "") + '</div>' +
-          (c.latest_title ? '<div class="bench-latest">최근 영상: ' + esc(c.latest_title) + '</div>' : '') +
+          '<div class="bench-meta"><b>' + metric + '</b>' + extra +
+            '<span class="src">' + esc(src) + '</span></div>' +
+          '<div class="bench-fmt">' + esc(fmt) + '</div>' +
+          latest +
         '</div>' +
       '</article>';
     }).join("");
@@ -2662,6 +2720,17 @@
       renderDeals();
     });
 
+    if ($("#benchChannelTabs")) {
+      $("#benchChannelTabs").addEventListener("click", function (e) {
+        var b = e.target.closest(".bench-chbtn");
+        if (!b) return;
+        state.benchCh = b.dataset.ch;
+        state.benchCat = "all";
+        state.benchQ = "";
+        if ($("#benchSearch")) $("#benchSearch").value = "";
+        renderBench();
+      });
+    }
     if ($("#benchFilters")) {
       $("#benchFilters").addEventListener("click", function (e) {
         var b = e.target.closest(".chip");
