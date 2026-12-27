@@ -7,7 +7,9 @@
    "published": "2026-12-27T13:18:30+00:00",
    "date": "2026-12-27",
    "slot": "22:00",
-   "link": "https://www.youtube.com/shorts/mEaiDl1E4ME"
+   "link": "https://www.youtube.com/shorts/mEaiDl1E4ME",
+   "threads_url": "https://www.threads.com/@freestorage_kr/post/Dhd6zNSExcv",
+   "threads_reply_url": "https://www.threads.com/@freestorage_kr/post/Dhd66ykE4jc"
   },
   {
    "id": "kg_3W6yaLuU",
@@ -931,10 +933,10 @@
    "weekday": "일",
    "is_today": false,
    "yt_done": 6,
-   "th_done": 5,
+   "th_done": 6,
    "ig_done": 5,
    "complete_slots": 5,
-   "missing": 2,
+   "missing": 1,
    "slots": [
     {
      "slot": "07:30",
@@ -1084,8 +1086,8 @@
       "id": "mEaiDl1E4ME"
      },
      "th": {
-      "done": false,
-      "url": null
+      "done": true,
+      "url": "https://www.threads.com/@freestorage_kr/post/Dhd6zNSExcv"
      },
      "ig": {
       "done": false,
@@ -4150,7 +4152,7 @@
   "shorts_total": 45,
   "shorts_issue": 24,
   "shorts_coupang": 21,
-  "th_total": 78,
+  "th_total": 79,
   "ig_total": 71,
   "today": "2026-12-28",
   "today_yt": 0,
@@ -4167,7 +4169,7 @@
   "deals_url": "https://apthink-cyber.github.io/deals/",
   "partners_id": "AF5328756",
   "target": 150000,
-  "generated_at": "2026-12-28T06:32:14+09:00"
+  "generated_at": "2026-12-28T06:44:37+09:00"
  },
  "benchmark": {
   "title": "살림·절약·생활꿀팁 TOP 100 벤치마킹",
