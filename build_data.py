@@ -29,6 +29,7 @@ import re
 import shutil
 import sys
 import time
+import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone, timedelta
@@ -759,6 +760,48 @@ def build_payload(ws, out_dir, rss):
     }
 
 
+def _normalize_benchmark_urls(b, platform):
+    """벤치마킹 채널의 url을 점검·보정한다(빌드 때마다 실행).
+
+    - 절대 https 주소는 그대로 두고, //·상대경로는 https:// 를 붙인다.
+    - Threads는 threads.net → threads.com 으로 통일한다.
+    - url이 없거나 비었으면 handle로 플랫폼 기본 주소를 채운다.
+    - 보정한 건수가 있으면 빌드 로그에 남긴다(원본 JSON 파일은 건드리지 않는다).
+    """
+    if not isinstance(b, dict) or not isinstance(b.get("channels"), list):
+        return b
+    prefix = {
+        "youtube": "https://www.youtube.com/@",
+        "instagram": "https://www.instagram.com/",
+        "threads": "https://www.threads.com/@",
+    }.get(platform, "https://")
+    fixed = 0
+    for c in b["channels"]:
+        if not isinstance(c, dict):
+            continue
+        raw = c.get("url") if isinstance(c.get("url"), str) else ""
+        u = raw.strip()
+        if u.startswith("//"):
+            u = "https:" + u
+        if u and not re.match(r"^https?://", u, re.I):
+            u = "https://" + u.lstrip("/")
+        if platform == "threads":
+            u = re.sub(r"^https?://(www\.)?threads\.net/", "https://www.threads.com/", u, flags=re.I)
+        if not re.match(r"^https?://", u, re.I):
+            h = str(c.get("handle") or "").strip().lstrip("@")
+            if h:
+                enc = urllib.parse.quote(h, safe="._-")
+                u = prefix + enc + ("/" if platform == "instagram" else "")
+            else:
+                u = ""
+        if u != raw:
+            c["url"] = u or None
+            fixed += 1
+    if fixed:
+        print("benchmark %s: url %d건 보정" % (platform, fixed))
+    return b
+
+
 def _load_benchmark(out_dir):
     """벤치마킹 TOP 100 데이터를 보존해 data.json에 싣는다.
 
@@ -772,7 +815,7 @@ def _load_benchmark(out_dir):
             with open(src, encoding="utf-8") as f:
                 b = json.load(f)
             if isinstance(b, dict) and isinstance(b.get("channels"), list):
-                return b
+                return _normalize_benchmark_urls(b, "youtube")
         except Exception as e:
             print("benchmark: 파일을 읽지 못해 기존 data.json 값으로 대체합니다 (%s)" % e)
     data_path = os.path.join(out_dir, "data.json")
@@ -789,13 +832,14 @@ def _load_benchmark(out_dir):
 
 def _load_benchmark_channel(out_dir, filename):
     """채널별 벤치마킹 JSON(Instagram·Threads)을 읽는다. 없으면 None."""
+    platform = "instagram" if "instagram" in filename else ("threads" if "threads" in filename else "")
     src = os.path.join(out_dir, filename)
     if os.path.exists(src):
         try:
             with open(src, encoding="utf-8") as f:
                 b = json.load(f)
             if isinstance(b, dict) and isinstance(b.get("channels"), list):
-                return b
+                return _normalize_benchmark_urls(b, platform) if platform else b
         except Exception as e:
             print("benchmark %s: 파일을 읽지 못했습니다 (%s)" % (filename, e))
     return None

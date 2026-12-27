@@ -1449,9 +1449,9 @@
   .bench-list { display: flex; flex-direction: column; gap: 7px; min-width: 0; }
   .bench-item {
     display: grid;
-    grid-template-columns: 32px minmax(0, 1fr);
-    gap: 9px;
-    padding: 10px 11px;
+    grid-template-columns: 30px minmax(0, 1fr) auto;
+    gap: 8px;
+    padding: 10px 10px 10px 11px;
     border: 1px solid var(--line);
     border-radius: var(--radius);
     background: var(--panel);
@@ -1479,9 +1479,38 @@
     color: var(--ink);
     line-height: 1.3;
     overflow-wrap: anywhere;
+    text-decoration: none;
+    border-radius: 4px;
   }
-  .bench-name:hover { text-decoration: underline; }
-  .bench-name .ext { font-size: 10px; color: var(--ink-3); }
+  .bench-name:hover { text-decoration: underline; text-underline-offset: 2px; }
+  .bench-name:focus-visible, .bench-go:focus-visible { outline: 2px solid var(--green); outline-offset: 2px; }
+  .bench-handle { font-family: var(--f-mono); font-size: 10px; color: var(--ink-3); overflow-wrap: anywhere; }
+  .bench-go {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    align-self: center;
+    min-height: 36px;
+    padding: 0 11px 0 12px;
+    border: 1px solid var(--line-2);
+    border-radius: 999px;
+    background: var(--panel-2);
+    color: var(--ink-2);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    line-height: 1;
+    white-space: nowrap;
+    text-decoration: none;
+    flex: 0 0 auto;
+    -webkit-tap-highlight-color: transparent;
+    transition: background .15s ease, border-color .15s ease, color .15s ease;
+  }
+  .bench-go svg { width: 13px; height: 13px; flex: 0 0 auto; }
+  .bench-go:hover, .bench-go:active { background: var(--green-soft); border-color: var(--green); color: var(--green); }
+  .bench-hint { font-size: 11px; color: var(--ink-3); line-height: 1.5; padding: 0 2px; margin-top: -2px; }
+  .bench-hint b { color: var(--ink-2); font-weight: 700; }
   .bench-cat {
     display: inline-flex;
     align-items: center;
@@ -1558,6 +1587,12 @@
   .compare-col.after .k { color: var(--green); }
   .compare-ev { margin-top: 6px; font-size: 10.5px; color: var(--ink-3); line-height: 1.5; }
 
+  @media (max-width: 420px) {
+    .bench-item { grid-template-columns: 26px minmax(0, 1fr) auto; gap: 7px; padding: 10px 9px 10px 9px; }
+    .bench-rank { font-size: 20px; }
+    .bench-go { width: 36px; padding: 0; }
+    .bench-go-t { display: none; }
+  }
   @media (min-width: 560px) {
     .bench-kpis { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   }
@@ -1822,6 +1857,7 @@
         </div>
         <div class="chips" id="benchFilters" role="group" aria-label="카테고리 필터"></div>
       </div>
+      <p class="bench-hint" id="benchHint">채널명을 누르거나 카드 오른쪽 <b>바로가기 ↗</b> 버튼을 누르면 각 채널의 실제 페이지가 새 창에서 열립니다.</p>
       <div class="bench-list" id="benchList"></div>
       <p class="bench-method" id="benchMethod"></p>
 
@@ -2612,6 +2648,21 @@
     return [c.name, c.handle || "", c.format || c.format_style || "", c.category_name || "", c.latest_title || "", c.hook_pattern || "", c.posts_or_note || "", c.subs_text || "", c.followers_display || "", c.source || c.verified_source || ""].join(" ").toLowerCase();
   }
 
+  /* 채널 행의 실제 이동 URL을 보장한다: 절대 https URL이면 그대로, 상대·스킴 없는 주소는 보정,
+     누락 시 핸들로 플랫폼 기본 주소를 만든다. Threads는 threads.com으로 통일. */
+  function benchUrl(c) {
+    var u = (c && typeof c.url === "string") ? c.url.trim() : "";
+    if (/^\/\//.test(u)) u = "https:" + u;
+    if (!/^https?:\/\//i.test(u) && /^(www\.)?(youtube\.com|instagram\.com|threads\.(com|net))\//i.test(u)) u = "https://" + u;
+    if (/^https?:\/\/threads\.net\//i.test(u)) u = u.replace(/^https?:\/\/threads\.net\//i, "https://www.threads.com/");
+    if (/^https?:\/\//i.test(u)) return u;
+    var h = (c && c.handle ? String(c.handle) : "").trim().replace(/^@/, "");
+    if (!h) return "";
+    if (state.benchCh === "instagram") return "https://www.instagram.com/" + encodeURIComponent(h) + "/";
+    if (state.benchCh === "threads") return "https://www.threads.com/@" + encodeURIComponent(h);
+    return "https://www.youtube.com/@" + encodeURIComponent(h);
+  }
+
   function renderBenchList() {
     var b = benchData();
     if (!b) return;
@@ -2629,6 +2680,8 @@
       wrap.innerHTML = '<div class="empty">조건에 맞는 계정이 없습니다. 검색어나 카테고리를 바꿔 보세요.</div>';
       return;
     }
+    var plabel = state.benchCh === "youtube" ? "YouTube" : (state.benchCh === "instagram" ? "Instagram" : "Threads");
+    var goIcon = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"></path></svg>';
     wrap.innerHTML = list.map(function (c) {
       var cat = esc(c.category || "");
       var metric = isYT ? esc(c.subs_text || (c.subscribers ? "구독자 " + nf.format(c.subscribers) + "명" : "미확인"))
@@ -2639,18 +2692,28 @@
       var latest = isYT ? (c.latest_title ? '<div class="bench-latest">최근 영상: ' + esc(c.latest_title) + '</div>' : '')
         : (c.hook_pattern ? '<div class="bench-latest">대표 후킹: ' + esc(c.hook_pattern) + '</div>' : '');
       var src = c.source || c.verified_source || "";
+      var url = benchUrl(c);
+      var handle = c.handle ? (String(c.handle).charAt(0) === "@" ? String(c.handle) : "@" + String(c.handle)) : "";
+      var nameHtml = url
+        ? '<a class="bench-name" href="' + esc(url) + '" target="_blank" rel="noopener noreferrer" aria-label="' + esc(c.name + ' ' + plabel + ' 새 창에서 열기') + '">' + esc(c.name) + '</a>'
+        : '<span class="bench-name">' + esc(c.name) + '</span>';
+      var goHtml = url
+        ? '<a class="bench-go" href="' + esc(url) + '" target="_blank" rel="noopener noreferrer" aria-label="' + esc(c.name + ' 바로가기 (새 창)') + '" title="' + esc(c.name + ' 바로가기') + '"><span class="bench-go-t">바로가기</span>' + goIcon + '</a>'
+        : '';
       return '<article class="bench-item' + (c.rank <= 10 ? ' top' : '') + '">' +
         '<div class="bench-rank">' + esc(c.rank) + '</div>' +
         '<div class="bench-main">' +
           '<div class="bench-title-row">' +
-            '<a class="bench-name" href="' + esc(c.url) + '" target="_blank" rel="noopener">' + esc(c.name) + ' <span class="ext">↗</span></a>' +
+            nameHtml +
             '<span class="bench-cat cat-' + cat + '">' + esc(c.category_name) + '</span>' +
           '</div>' +
           '<div class="bench-meta"><b>' + metric + '</b>' + extra +
+            (handle ? '<span class="bench-handle">' + esc(handle) + '</span>' : '') +
             '<span class="src">' + esc(src) + '</span></div>' +
           '<div class="bench-fmt">' + esc(fmt) + '</div>' +
           latest +
         '</div>' +
+        goHtml +
       '</article>';
     }).join("");
   }
