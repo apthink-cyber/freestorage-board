@@ -697,8 +697,8 @@
     "id": null
    },
    "th": {
-    "done": false,
-    "url": null
+    "done": true,
+    "url": "https://www.threads.com/@freestorage_kr/post/Dhc1F19E77r"
    },
    "ig": {
     "done": false,
@@ -738,10 +738,10 @@
    "weekday": "일",
    "is_today": true,
    "yt_done": 4,
-   "th_done": 4,
+   "th_done": 5,
    "ig_done": 4,
    "complete_slots": 4,
-   "missing": 6,
+   "missing": 5,
    "slots": [
     {
      "slot": "07:30",
@@ -865,8 +865,8 @@
       "id": null
      },
      "th": {
-      "done": false,
-      "url": null
+      "done": true,
+      "url": "https://www.threads.com/@freestorage_kr/post/Dhc1F19E77r"
      },
      "ig": {
       "done": false,
@@ -3256,6 +3256,19 @@
  ],
  "deals": [
   {
+   "id": 51,
+   "name": "코멧 키친 티타늄코팅 후라이팬, 28 cm, 1개",
+   "point": "정가 25,000→12,790원, 코멧 티타늄 후라이팬 28cm",
+   "category": "주방·생활",
+   "price": 12790,
+   "listPrice": 25000,
+   "discount": 49,
+   "url": "https://link.coupang.com/a/jO5mh5gbXE",
+   "updated": "2026-12-27",
+   "reason": "코멧 키친 티타늄코팅 후라이팬 28cm(1개)입니다. 2026년 12월 27일 오늘의 골드박스 하루 특가로 12,790원(정가 25,000원, 49% 할인, 와우회원가 12,290원, 로켓배송)입니다. 골드박스에 6번 등장(1/25 15,190원 → 2/9·2/26 1",
+   "image": "images/p51.jpg"
+  },
+  {
    "id": 50,
    "name": "코멧 홈 누빔 매트리스 패드, 화이트, 슈퍼싱글 (110×200cm)",
    "point": "정가 20,900→8,410원, 누빔 매트리스 패드 SS",
@@ -3823,7 +3836,7 @@
    "listPrice": 17800,
    "discount": 38,
    "url": "https://link.coupang.com/a/jiRw4AFvHg",
-   "updated": "2026-12-26",
+   "updated": "2026-12-27",
    "reason": "김장철 할머니·엄마 조끼로 인기, 꽃무늬 누빔에 무료배송 10,900원(38% 할인) — 상품평 799개 평점 4.5",
    "image": "images/p7.jpg"
   },
@@ -3836,7 +3849,7 @@
    "listPrice": null,
    "discount": 31,
    "url": "https://link.coupang.com/a/jhWPexWT4m",
-   "updated": "2026-12-26",
+   "updated": "2026-12-27",
    "reason": "선 없이 책상에 두는 충전식 500ml 가습기, 듀얼 분사에 무드등까지 2만 원대",
    "image": "images/p6.jpg"
   },
@@ -3849,7 +3862,7 @@
    "listPrice": 28500,
    "discount": 41,
    "url": "https://link.coupang.com/a/jgeYrAvo3E",
-   "updated": "2026-12-26",
+   "updated": "2026-12-27",
    "reason": "모니터 위에 얹기만 하면 화면 반사 없이 책상만 밝히는 1만 원대 눈편한 조명",
    "image": "images/p5.jpg"
   },
@@ -3862,7 +3875,7 @@
    "listPrice": 22500,
    "discount": 28,
    "url": "https://link.coupang.com/a/jfAE5cr86m",
-   "updated": "2026-12-26",
+   "updated": "2026-12-27",
    "reason": "C타입 포트 부족할 때 HDMI·USB 한 번에 해결하는 5포트 허브",
    "image": "images/p4.jpg"
   },
@@ -3875,7 +3888,7 @@
    "listPrice": 32000,
    "discount": 15,
    "url": "https://link.coupang.com/a/jfADC6vWoK",
-   "updated": "2026-12-26",
+   "updated": "2026-12-27",
    "reason": "오래 마우스 잡아도 손목 편한 저소음 충전식 버티컬 마우스",
    "image": "images/p3.jpg"
   },
@@ -3888,7 +3901,7 @@
    "listPrice": null,
    "discount": null,
    "url": "https://link.coupang.com/a/jfACk4qBpY",
-   "updated": "2026-12-26",
+   "updated": "2026-12-27",
    "reason": "노트북·폰·워치 한 번에 65W 초고속 충전, 책상 위 선 정리 끝",
    "image": "images/p2.jpg"
   },
@@ -3901,7 +3914,7 @@
    "listPrice": null,
    "discount": null,
    "url": "https://link.coupang.com/a/jfAAUo3fiu",
-   "updated": "2026-12-26",
+   "updated": "2026-12-27",
    "reason": "목·어깨 뻐근할 때 시선 높이 딱 잡아 주는 1만 원대 국민 거치대",
    "image": "images/p1.jpg"
   }
@@ -3944,15 +3957,15 @@
   "shorts_total": 43,
   "shorts_issue": 23,
   "shorts_coupang": 20,
-  "th_total": 77,
+  "th_total": 78,
   "ig_total": 70,
   "today": "2026-12-27",
   "today_yt": 4,
-  "today_th": 4,
+  "today_th": 5,
   "today_ig": 4,
-  "deals_count": 50,
-  "deals_latest": 50,
-  "deals_updated": "2026-12-26",
+  "deals_count": 51,
+  "deals_latest": 51,
+  "deals_updated": "2026-12-27",
   "last_published": "2026-12-27T08:42:06+00:00",
   "channel": "프리스토리지",
   "channel_url": "https://www.youtube.com/@프리스토리지",
@@ -3961,7 +3974,7 @@
   "deals_url": "https://apthink-cyber.github.io/deals/",
   "partners_id": "AF5328756",
   "target": 150000,
-  "generated_at": "2026-12-27T18:48:46+09:00"
+  "generated_at": "2026-12-27T20:35:30+09:00"
  },
  "benchmark": {
   "title": "살림·절약·생활꿀팁 TOP 100 벤치마킹",
