@@ -34,6 +34,8 @@
     --blue-soft: rgba(43, 95, 217, 0.11);
     --green: #0a7d55;
     --green-soft: rgba(10, 125, 85, 0.12);
+    --violet: #6f45c9;
+    --violet-soft: rgba(111, 69, 201, 0.12);
 
     --radius: 15px;
     --shadow: 0 1px 2px rgba(22, 22, 19, 0.05), 0 8px 24px -18px rgba(22, 22, 19, 0.5);
@@ -68,6 +70,8 @@
     --blue-soft: rgba(122, 162, 255, 0.15);
     --green: #45c79a;
     --green-soft: rgba(69, 199, 154, 0.15);
+    --violet: #b9a0ff;
+    --violet-soft: rgba(185, 160, 255, 0.16);
 
     --shadow: 0 1px 2px rgba(0, 0, 0, 0.4), 0 8px 24px -18px rgba(0, 0, 0, 0.9);
   }
@@ -377,7 +381,7 @@
 
   .tabs {
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 4px;
     padding: 4px;
     border-radius: 14px;
@@ -1320,6 +1324,247 @@
     .cue-list { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 10px; align-items: start; }
     .cue-list > .label, .cue-list > .empty { grid-column: 1 / -1; }
   }
+
+  /* --------------------------------------------------------- benchmark TOP100 */
+
+  .tab-2l { display: inline-block; line-height: 1.12; white-space: normal; text-align: center; }
+  @media (max-width: 420px) {
+    .tab { font-size: 10px; }
+    .tab svg { width: 15px; height: 15px; }
+  }
+
+  .cat-A { background: var(--green-soft); color: var(--green); }
+  .cat-B { background: var(--blue-soft); color: var(--blue); }
+  .cat-C { background: var(--amber-soft); color: var(--amber); }
+  .cat-D { background: var(--red-soft); color: var(--red); }
+  .cat-E { background: var(--violet-soft); color: var(--violet); }
+
+  .bench-hero {
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    background: var(--panel);
+    box-shadow: var(--shadow);
+    padding: 13px 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    min-width: 0;
+  }
+  .bench-kpis {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+  .bench-kpi {
+    background: var(--panel-2);
+    border: 1px solid var(--line);
+    border-radius: 11px;
+    padding: 9px 10px;
+    min-width: 0;
+  }
+  .bench-kpi .k {
+    font-family: var(--f-mono);
+    font-size: 9.5px;
+    letter-spacing: 0.12em;
+    color: var(--ink-3);
+    text-transform: uppercase;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .bench-kpi .v {
+    font-family: var(--f-num);
+    font-size: 26px;
+    font-weight: 700;
+    line-height: 1.1;
+    letter-spacing: 0.01em;
+    color: var(--ink);
+    font-variant-numeric: tabular-nums;
+    margin-top: 2px;
+  }
+  .bench-kpi .v small { font-size: 12px; font-weight: 600; color: var(--ink-2); margin-left: 2px; }
+  .bench-kpi .s { font-size: 10.5px; color: var(--ink-3); line-height: 1.35; margin-top: 2px; }
+
+  .bench-desc { font-size: 12px; color: var(--ink-2); line-height: 1.55; }
+  .bench-dist { display: flex; flex-direction: column; gap: 7px; }
+  .bench-bar {
+    display: flex;
+    height: 9px;
+    border-radius: 99px;
+    overflow: hidden;
+    background: var(--panel-2);
+    border: 1px solid var(--line);
+  }
+  .bench-bar i { display: block; height: 100%; min-width: 2px; }
+  .bench-legend { display: flex; flex-wrap: wrap; gap: 6px; }
+  .bench-leg {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 11px;
+    color: var(--ink-2);
+    padding: 4px 8px;
+    border: 1px solid var(--line);
+    border-radius: 99px;
+    background: var(--panel);
+    white-space: nowrap;
+  }
+  .bench-leg i { width: 8px; height: 8px; border-radius: 2px; display: inline-block; flex: 0 0 auto; }
+  .bench-leg b { font-family: var(--f-num); font-size: 13px; color: var(--ink); }
+
+  .bench-insights { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 5px; }
+  .bench-insights li { position: relative; padding-left: 14px; font-size: 12px; line-height: 1.55; color: var(--ink-2); }
+  .bench-insights li::before {
+    content: "";
+    position: absolute;
+    left: 2px;
+    top: 7px;
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background: var(--green);
+  }
+
+  .bench-list-head { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; padding: 4px 2px 0; }
+  .bench-list-head h2 { font-size: 14px; letter-spacing: -0.01em; }
+  .bench-list-head span { font-family: var(--f-mono); font-size: 10px; color: var(--ink-3); }
+  .bench-tools { display: flex; flex-direction: column; gap: 7px; min-width: 0; }
+  .bench-search input {
+    width: 100%;
+    padding: 10px 12px;
+    border-radius: 11px;
+    border: 1px solid var(--line);
+    background: var(--panel);
+    color: var(--ink);
+    font: inherit;
+    font-size: 13px;
+  }
+  .bench-search input::placeholder { color: var(--ink-3); }
+  .bench-search input:focus { outline: none; border-color: var(--ink-2); }
+
+  .bench-list { display: flex; flex-direction: column; gap: 7px; min-width: 0; }
+  .bench-item {
+    display: grid;
+    grid-template-columns: 32px minmax(0, 1fr);
+    gap: 9px;
+    padding: 10px 11px;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    background: var(--panel);
+    box-shadow: var(--shadow);
+    min-width: 0;
+  }
+  .bench-item.top { border-color: var(--line-2); }
+  .bench-rank {
+    font-family: var(--f-num);
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--ink-3);
+    line-height: 1;
+    padding-top: 2px;
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+  }
+  .bench-item.top .bench-rank { color: var(--green); }
+  .bench-main { min-width: 0; display: flex; flex-direction: column; gap: 4px; }
+  .bench-title-row { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; min-width: 0; }
+  .bench-name {
+    font-size: 13.5px;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    color: var(--ink);
+    line-height: 1.3;
+    overflow-wrap: anywhere;
+  }
+  .bench-name:hover { text-decoration: underline; }
+  .bench-name .ext { font-size: 10px; color: var(--ink-3); }
+  .bench-cat {
+    display: inline-flex;
+    align-items: center;
+    font-size: 10px;
+    font-weight: 700;
+    padding: 2px 6px;
+    border-radius: 5px;
+    white-space: nowrap;
+  }
+  .bench-meta {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+    font-size: 11px;
+    color: var(--ink-2);
+    font-variant-numeric: tabular-nums;
+  }
+  .bench-meta b { font-family: var(--f-num); font-size: 14px; font-weight: 700; color: var(--ink); }
+  .bench-meta .src { color: var(--ink-3); font-size: 10px; }
+  .bench-fmt { font-size: 12px; color: var(--ink-2); line-height: 1.45; }
+  .bench-latest {
+    font-size: 10.5px;
+    color: var(--ink-3);
+    line-height: 1.4;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  .bench-method { font-size: 10.5px; color: var(--ink-3); line-height: 1.55; padding: 2px 2px 0; }
+
+  .formula-grid { display: flex; flex-direction: column; gap: 8px; }
+  .formula {
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    background: var(--panel-2);
+    padding: 10px 11px;
+    min-width: 0;
+  }
+  .formula h3 { font-size: 13px; letter-spacing: -0.01em; margin-bottom: 4px; }
+  .formula p { font-size: 12px; color: var(--ink-2); line-height: 1.55; }
+  .formula .ex { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 6px; }
+  .formula .ex span {
+    font-size: 10.5px;
+    color: var(--ink-3);
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    padding: 3px 6px;
+    line-height: 1.35;
+  }
+
+  .compare-list { display: flex; flex-direction: column; gap: 8px; }
+  .compare-item {
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    background: var(--panel-2);
+    padding: 10px 11px;
+    min-width: 0;
+  }
+  .compare-item h3 { font-size: 12.5px; margin-bottom: 6px; letter-spacing: -0.01em; }
+  .compare-cols { display: grid; grid-template-columns: 1fr; gap: 6px; }
+  .compare-col { border-radius: 9px; padding: 8px 9px; font-size: 11.5px; line-height: 1.55; min-width: 0; overflow-wrap: anywhere; }
+  .compare-col.before { background: var(--panel); border: 1px dashed var(--line-2); color: var(--ink-2); }
+  .compare-col.after { background: var(--green-soft); color: var(--ink); }
+  .compare-col .k {
+    display: block;
+    font-family: var(--f-mono);
+    font-size: 9.5px;
+    letter-spacing: 0.12em;
+    margin-bottom: 3px;
+    color: var(--ink-3);
+  }
+  .compare-col.after .k { color: var(--green); }
+  .compare-ev { margin-top: 6px; font-size: 10.5px; color: var(--ink-3); line-height: 1.5; }
+
+  @media (min-width: 560px) {
+    .bench-kpis { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  }
+  @media (min-width: 700px) {
+    .compare-cols { grid-template-columns: 1fr 1fr; gap: 8px; }
+  }
+  @media (min-width: 860px) {
+    .bench-list { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 8px; align-items: start; }
+    .bench-list > .empty { grid-column: 1 / -1; }
+    .formula-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
 </style>
 </head>
 <body>
@@ -1409,6 +1654,12 @@
         <path d="M12 7.5V12l3 2"></path>
       </svg>
       루틴 · 수익
+    </button>
+    <button class="tab" role="tab" id="tab-bench" data-tab="bench" aria-selected="false" aria-controls="panel-bench">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M4 20V10M10 20V4M16 20v-7M22 20H2"></path>
+      </svg>
+      <span class="tab-2l">벤치마킹<br>TOP 100</span>
     </button>
   </nav>
 
@@ -1540,6 +1791,41 @@
         <a class="chip" href="https://partners.coupang.com/" target="_blank" rel="noopener">파트너스 ↗</a>
       </div>
     </section>
+
+    <section class="panel" id="panel-bench" role="tabpanel" aria-labelledby="tab-bench" hidden>
+      <div class="bench-hero">
+        <div class="bench-kpis" id="benchKpis"></div>
+        <p class="bench-desc" id="benchDesc"></p>
+        <div class="bench-dist">
+          <div class="bench-bar" id="benchBar" role="img" aria-label="카테고리별 채널 분포"></div>
+          <div class="bench-legend" id="benchLegend"></div>
+        </div>
+        <ul class="bench-insights" id="benchInsights"></ul>
+      </div>
+
+      <div class="bench-list-head">
+        <h2>살림·절약 채널 TOP 100</h2>
+        <span id="benchCount"></span>
+      </div>
+      <div class="bench-tools">
+        <div class="bench-search">
+          <input id="benchSearch" type="search" placeholder="채널명·키워드 검색 (예: 자취, 다이소, 가계부)" autocomplete="off" aria-label="채널 검색">
+        </div>
+        <div class="chips" id="benchFilters" role="group" aria-label="카테고리 필터"></div>
+      </div>
+      <div class="bench-list" id="benchList"></div>
+      <p class="bench-method" id="benchMethod"></p>
+
+      <div class="card">
+        <div class="card-h"><h2>공통 성공 공식</h2><span>TOP 100 최근 영상 제목 분석</span></div>
+        <div class="formula-grid" id="benchFormulas"></div>
+      </div>
+
+      <div class="card">
+        <div class="card-h"><h2>우리 채널 반영 전 / 후</h2><span>프리스토리지 6개 자동 루틴</span></div>
+        <div class="compare-list" id="benchCompare"></div>
+      </div>
+    </section>
   </main>
 
   <div class="foot">
@@ -1601,7 +1887,7 @@
   function pad(n) { return (n < 10 ? "0" : "") + n; }
 
   var DATA = null;
-  var state = { tab: "feed", feed: "all", deal: "all", mxDate: null };
+  var state = { tab: "feed", feed: "all", deal: "all", mxDate: null, benchCat: "all", benchQ: "" };
   var openMemos = {};
 
   /* -------------------------------------------------------------- storage */
@@ -2183,10 +2469,130 @@
     input.addEventListener("blur", function () { renderRoutine(); });
   }
 
+  /* ----------------------------------------------------------- benchmark */
+
+  var BENCH_COLOR = { A: "var(--green)", B: "var(--blue)", C: "var(--amber)", D: "var(--red)", E: "var(--violet)" };
+
+  function benchData() {
+    var b = DATA && DATA.benchmark;
+    return (b && Array.isArray(b.channels) && b.channels.length) ? b : null;
+  }
+
+  function fmtVid(n) {
+    n = Number(n || 0);
+    if (n >= 10000) return (Math.round(n / 1000) / 10).toFixed(1).replace(/\.0$/, "") + "만";
+    if (n >= 1000) return (n / 1000).toFixed(1).replace(/\.0$/, "") + "천";
+    return String(n);
+  }
+
+  function kpiBox(k, v, unit, sub) {
+    return '<div class="bench-kpi"><div class="k">' + esc(k) + '</div>' +
+      '<div class="v">' + esc(v) + (unit ? '<small>' + esc(unit) + '</small>' : '') + '</div>' +
+      (sub ? '<div class="s">' + esc(sub) + '</div>' : '') + '</div>';
+  }
+
+  function renderBench() {
+    var b = benchData();
+    var kpis = $("#benchKpis");
+    if (!kpis) return;
+    if (!b) {
+      kpis.innerHTML = '';
+      $("#benchList").innerHTML = '<div class="empty">벤치마킹 데이터를 불러오지 못했습니다. 잠시 후 새로고침해 주세요.</div>';
+      return;
+    }
+    var chs = b.channels;
+    var t = b.totals || {};
+    var cats = (b.categories || []).map(function (c) {
+      var n = chs.filter(function (x) { return x.category === c.key; }).length;
+      return { key: c.key, name: c.name, count: n };
+    });
+    var total = chs.length;
+    var totalSubs = t.total_subscribers || chs.reduce(function (s, x) { return s + (Number(x.subscribers) || 0); }, 0);
+
+    kpis.innerHTML =
+      kpiBox("수집·검증 채널", String(total), "곳", "목표 100곳 · 채널 페이지 실측") +
+      kpiBox("20만 구독자+", String(t.subs_ge_200k != null ? t.subs_ge_200k : chs.filter(function (x) { return x.subscribers >= 200000; }).length), "곳", "10만 구독자+ " + (t.subs_ge_100k != null ? t.subs_ge_100k : chs.filter(function (x) { return x.subscribers >= 100000; }).length) + "곳") +
+      kpiBox("총 구독자 합", nf.format(Math.round(totalSubs / 10000)), "만", "단순 합계 기준") +
+      kpiBox("검증일", esc(b.verified_at || ""), "", "YouTube 채널 페이지");
+
+    $("#benchDesc").textContent = b.description || "";
+
+    var bar = $("#benchBar");
+    bar.innerHTML = cats.map(function (c) {
+      var pct = total ? (c.count / total * 100) : 0;
+      return '<i style="width:' + pct.toFixed(2) + '%;background:' + (BENCH_COLOR[c.key] || "var(--ink-3)") + '" title="' + esc(c.name) + ' ' + c.count + '곳"></i>';
+    }).join("");
+    $("#benchLegend").innerHTML = cats.map(function (c) {
+      return '<span class="bench-leg"><i style="background:' + (BENCH_COLOR[c.key] || "var(--ink-3)") + '"></i>' + esc(c.name) + ' <b>' + c.count + '</b></span>';
+    }).join("");
+    $("#benchInsights").innerHTML = (b.insights || []).map(function (x) { return '<li>' + esc(x) + '</li>'; }).join("");
+
+    $("#benchFilters").innerHTML = '<button class="chip" data-c="all" aria-pressed="' + (state.benchCat === "all" ? "true" : "false") + '">전체 ' + total + '</button>' +
+      cats.map(function (c) {
+        return '<button class="chip" data-c="' + esc(c.key) + '" aria-pressed="' + (state.benchCat === c.key ? "true" : "false") + '">' + esc(c.name) + ' ' + c.count + '</button>';
+      }).join("");
+
+    $("#benchFormulas").innerHTML = (b.success_formulas || []).map(function (f) {
+      var ex = (f.examples || []).map(function (x) { return '<span>' + esc(x) + '</span>'; }).join("");
+      return '<div class="formula"><h3>' + esc(f.title) + '</h3><p>' + esc(f.desc) + '</p>' + (ex ? '<div class="ex">' + ex + '</div>' : '') + '</div>';
+    }).join("");
+
+    $("#benchCompare").innerHTML = (b.comparison || []).map(function (c) {
+      return '<div class="compare-item"><h3>' + esc(c.item) + '</h3>' +
+        '<div class="compare-cols">' +
+          '<div class="compare-col before"><span class="k">BEFORE · 이전 방식</span>' + esc(c.before) + '</div>' +
+          '<div class="compare-col after"><span class="k">AFTER · 벤치마킹 반영</span>' + esc(c.after) + '</div>' +
+        '</div>' +
+        (c.evidence ? '<div class="compare-ev">근거: ' + esc(c.evidence) + '</div>' : '') +
+      '</div>';
+    }).join("");
+
+    var ms = $("#benchSearch");
+    if (ms && ms.value.trim().toLowerCase() !== state.benchQ) state.benchQ = ms.value.trim().toLowerCase();
+    $("#benchMethod").textContent = b.method || "";
+    renderBenchList();
+  }
+
+  function renderBenchList() {
+    var b = benchData();
+    if (!b) return;
+    var q = state.benchQ || "";
+    var list = b.channels.filter(function (c) {
+      if (state.benchCat !== "all" && c.category !== state.benchCat) return false;
+      if (!q) return true;
+      var hay = [c.name, c.handle || "", c.format || "", c.category_name || "", c.latest_title || "", c.subs_text || ""].join(" ").toLowerCase();
+      return hay.indexOf(q) >= 0;
+    });
+    var countEl = $("#benchCount");
+    if (countEl) countEl.textContent = list.length + "곳 / 전체 " + b.channels.length + "곳";
+    var wrap = $("#benchList");
+    if (!list.length) {
+      wrap.innerHTML = '<div class="empty">조건에 맞는 채널이 없습니다. 검색어나 카테고리를 바꿔 보세요.</div>';
+      return;
+    }
+    wrap.innerHTML = list.map(function (c) {
+      var cat = esc(c.category || "");
+      return '<article class="bench-item' + (c.rank <= 10 ? ' top' : '') + '">' +
+        '<div class="bench-rank">' + esc(c.rank) + '</div>' +
+        '<div class="bench-main">' +
+          '<div class="bench-title-row">' +
+            '<a class="bench-name" href="' + esc(c.url) + '" target="_blank" rel="noopener">' + esc(c.name) + ' <span class="ext">↗</span></a>' +
+            '<span class="bench-cat cat-' + cat + '">' + esc(c.category_name) + '</span>' +
+          '</div>' +
+          '<div class="bench-meta"><b>' + esc(c.subs_text || (c.subscribers ? "구독자 " + nf.format(c.subscribers) + "명" : "미확인")) + '</b>' +
+            (c.videos ? '<span>영상 ' + esc(fmtVid(c.videos)) + '개</span>' : '') +
+            '<span class="src">' + esc(c.source || "") + '</span></div>' +
+          '<div class="bench-fmt">' + esc(c.format || "") + '</div>' +
+          (c.latest_title ? '<div class="bench-latest">최근 영상: ' + esc(c.latest_title) + '</div>' : '') +
+        '</div>' +
+      '</article>';
+    }).join("");
+  }
+
   /* ---------------------------------------------------------------- tabs */
 
   function setTab(name) {
-    if (["feed", "deals", "routine"].indexOf(name) < 0) name = "feed";
+    if (["feed", "deals", "routine", "bench"].indexOf(name) < 0) name = "feed";
     state.tab = name;
     ssSet(KEY.tab, name);
     Array.prototype.forEach.call(document.querySelectorAll(".tab"), function (b) {
@@ -2195,7 +2601,9 @@
     $("#panel-feed").hidden = name !== "feed";
     $("#panel-deals").hidden = name !== "deals";
     $("#panel-routine").hidden = name !== "routine";
+    if ($("#panel-bench")) $("#panel-bench").hidden = name !== "bench";
     if (name === "routine") renderRoutine();
+    if (name === "bench") renderBench();
   }
 
   function renderAll() {
@@ -2204,6 +2612,7 @@
     renderFeed();
     renderDeals();
     renderRoutine();
+    renderBench();
     var s = (DATA && DATA.summary) || {};
     $("#footMeta").textContent = (s.channel || "프리스토리지") + " · 쿠팡 파트너스 " + (s.partners_id || "AF5328756") + " · 목표 " + nf.format(s.target || 150000) + "원";
     if (s.last_published) {
@@ -2244,6 +2653,24 @@
       state.deal = b.dataset.c;
       renderDeals();
     });
+
+    if ($("#benchFilters")) {
+      $("#benchFilters").addEventListener("click", function (e) {
+        var b = e.target.closest(".chip");
+        if (!b) return;
+        state.benchCat = b.dataset.c || "all";
+        Array.prototype.forEach.call(this.children, function (c) {
+          c.setAttribute("aria-pressed", c.dataset.c === state.benchCat ? "true" : "false");
+        });
+        renderBenchList();
+      });
+    }
+    if ($("#benchSearch")) {
+      $("#benchSearch").addEventListener("input", function () {
+        state.benchQ = this.value.trim().toLowerCase();
+        renderBenchList();
+      });
+    }
 
     if ($("#mxPrev")) $("#mxPrev").addEventListener("click", function () { shiftMx(1); });
     if ($("#mxNext")) $("#mxNext").addEventListener("click", function () { shiftMx(-1); });

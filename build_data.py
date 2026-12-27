@@ -713,6 +713,34 @@ def build_payload(ws, out_dir, rss):
     }
 
 
+def _load_benchmark(out_dir):
+    """벤치마킹 TOP 100 데이터를 보존해 data.json에 싣는다.
+
+    원본은 같은 폴더의 benchmark_top100.json(수동 큐레이션 파일).
+    이 파일이 없으면 기존 data.json에 들어 있던 benchmark를 그대로 유지한다.
+    (매일 쇼츠 루틴이 build_data.py를 다시 돌려도 TOP 100 데이터가 날아가지 않게 함)
+    """
+    src = os.path.join(out_dir, "benchmark_top100.json")
+    if os.path.exists(src):
+        try:
+            with open(src, encoding="utf-8") as f:
+                b = json.load(f)
+            if isinstance(b, dict) and isinstance(b.get("channels"), list):
+                return b
+        except Exception as e:
+            print("benchmark: 파일을 읽지 못해 기존 data.json 값으로 대체합니다 (%s)" % e)
+    data_path = os.path.join(out_dir, "data.json")
+    if os.path.exists(data_path):
+        try:
+            with open(data_path, encoding="utf-8") as f:
+                old = json.load(f)
+            if isinstance(old, dict) and isinstance(old.get("benchmark"), dict):
+                return old["benchmark"]
+        except Exception:
+            pass
+    return None
+
+
 def copy_images(ws, out_dir):
     src = os.path.join(ws, "deals", "images")
     dst = os.path.join(out_dir, "images")
@@ -742,6 +770,9 @@ def main(argv=None):
 
     rss = _rss_entries(ws, out_dir, cache_arg=args.rss_cache, live=not args.no_rss)
     payload = build_payload(ws, out_dir, rss)
+    bench = _load_benchmark(out_dir)
+    if bench is not None:
+        payload["benchmark"] = bench
     n_img = copy_images(ws, out_dir)
 
     data_path = os.path.join(out_dir, "data.json")
@@ -762,6 +793,11 @@ def main(argv=None):
         print("daily     : %s (%s) · YT %d/6 · TH %d/6 · IG %d/6%s" % (
             e["date"], e["weekday"], e["yt_done"], e["th_done"], e["ig_done"], " · today" if e["is_today"] else ""))
     print("deals     : %d (latest #%s, updated %s) · images %d" % (s["deals_count"], s["deals_latest"], s["deals_updated"], n_img))
+    if bench is not None:
+        print("benchmark : %d channels · %d categories · verified %s" % (
+            len(bench.get("channels", [])), len(bench.get("categories", [])), bench.get("verified_at")))
+    else:
+        print("benchmark : (없음)")
     print("data.json : %s (%d bytes)" % (data_path, os.path.getsize(data_path)))
     return 0
 

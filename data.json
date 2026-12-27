@@ -3826,6 +3826,2009 @@
   "deals_url": "https://apthink-cyber.github.io/deals/",
   "partners_id": "AF5328756",
   "target": 150000,
-  "generated_at": "2026-12-27T07:51:39+09:00"
+  "generated_at": "2026-12-27T10:43:18+09:00"
+ },
+ "benchmark": {
+  "title": "살림·절약·생활꿀팁 TOP 100 벤치마킹",
+  "description": "실제 한국 살림·절약·생활꿀팁·가성비·자취 채널 100곳을 YouTube 채널 검색과 채널 페이지에서 확인해 구독자 순으로 정리하고, 공통 성공 공식과 우리 채널(프리스토리지) 반영 전·후를 비교합니다.",
+  "method": "YouTube 채널 검색(살림·청소·수납·정리정돈·절약·짠테크·생활비 절약·생활꿀팁·다이소·쿠팡 꿀템·가성비·자취·1인가구·주방·가계부 등 40여 개 검색어)으로 후보 703곳을 모은 뒤, 카테고리 적합성과 채널 페이지 실측(구독자·영상 수)을 확인한 100곳만 수록했습니다. 구독자·영상 수는 각 채널 페이지의 표시값(2026-12-27 확인)이며 반올림된 표시값 기준입니다. 살림·절약과 무관한 종합뉴스·연예·건강·패션·중고차·부업 유도 채널은 제외했습니다.",
+  "verified_at": "2026-12-27",
+  "totals": {
+   "channels": 100,
+   "verified": 100,
+   "target": 100,
+   "subs_ge_200k": 23,
+   "subs_ge_100k": 38,
+   "total_subscribers": 20974126
+  },
+  "categories": [
+   {
+    "key": "A",
+    "name": "살림·청소·수납",
+    "count": 20
+   },
+   {
+    "key": "B",
+    "name": "절약·생활비·짠테크",
+    "count": 20
+   },
+   {
+    "key": "C",
+    "name": "생활꿀팁·노하우",
+    "count": 20
+   },
+   {
+    "key": "D",
+    "name": "가성비·다이소·쿠팡템",
+    "count": 20
+   },
+   {
+    "key": "E",
+    "name": "1인가구·자취·주방",
+    "count": 20
+   }
+  ],
+  "insights": [
+   "상위 100곳 중 20만 구독자 이상 23곳 — 대형은 「담백한 살림 루틴 브이로그」와 「초간단 자취요리」 두 축이 이끕니다.",
+   "최근 영상 제목은 숫자(금액·시간·기간), 금기 경고('~하지 마세요'), 타깃('자취생·1인가구·4인가족') 중 하나로 시작하는 경우가 압도적이고, '이것/여기'로 궁금증을 남깁니다.",
+   "다이소·코스트코·이마트·알리 등 '구매처 + 가격/기간 한정'을 붙인 제품 영상과 TOP3·BEST3 묶음 포맷이 반복적으로 나옵니다.",
+   "리뷰형 채널은 장점만 말하지 않고 '솔직 단점 1개·호불호·소신발언'을 먼저 꺼내는 팩트체크 톤으로 신뢰를 만듭니다.",
+   "가계부·절약 브이로그는 '한 달 100만 원', '일주일 식비 5.7만 원', '6년 2억'처럼 본인 실제 숫자를 공개하는 시리즈형이 강합니다."
+  ],
+  "success_formulas": [
+   {
+    "title": "① 숫자 충격 공식",
+    "desc": "첫머리에 구체적 금액·시간·기간·%를 박고 결과를 붙입니다. [\"월 3만 원 아끼는…\", \"5분이면 청소 끝납니다\", \"연말정산 148만 원 더 받는 법\"]",
+    "examples": [
+     "\"5분이면 청소 끝납니다\" — 청소고수",
+     "연말정산 148만 원 더 받는 법 — 김짠부",
+     "일주일 식비 57,420원 — 절약하는 일상달보리"
+    ]
+   },
+   {
+    "title": "② 금기·손해 회피 공식",
+    "desc": "\"~하지 마세요 / ~하면 손해 / '이것' 하나면\"으로 경고를 먼저 던지고 대안을 제시합니다. [\"세탁기에 식초 제발 붓지 마세요\", \"새해엔 살림템 사지 마세요!\"]",
+    "examples": [
+     "세탁기에 식초 제발 붓지 마세요! '이 버튼' 하나면 — ZIP살림꿀팁",
+     "싸다고 쟁여둔 집, 1년 뒤 벌어진 일 — 정희숙의 똑똑한 정리",
+     "냉장고에서 귀뚜라미 소리가 난다면? — 생활속꿀팁"
+    ]
+   },
+   {
+    "title": "③ 타깃·상황 명시 공식",
+    "desc": "누구·어떤 집 이야기인지 첫머리에 박습니다. [\"자취생\", \"1인가구\", \"4인가족\", \"5평 원룸\", \"40대 워킹맘\"]",
+    "examples": [
+     "자취생이 작살나게 치즈 닭갈비 만드는 방법 — 자취요리 cooking alone",
+     "5평 이하. 원룸. 꼭 보셔야합니다 — 원룸만들기",
+     "3인가족 외벌이 절약 육아 일상 — 절약왕 엄마"
+    ]
+   },
+   {
+    "title": "④ 구매처·기간 한정 공식",
+    "desc": "다이소·코스트코·이마트·알리를 붙이고 가격·세일 기간을 함께 적습니다. [\"다이소 신상 살림템 3가지!! 만 원으로\", \"이마트 가면 이 라면 꼭 담으세요! 딱 4일간 33% 할인\"]",
+    "examples": [
+     "다이소에서 난리난 꿀조합 3가지 — 살림로그",
+     "코스트코 가면 꼭 눈여겨봐야 할 추천템 Top3 — 살림해커",
+     "알리에서 이런 것도 파네? 실용·테크 꿀템 10가지 — 알뜰직구"
+    ]
+   },
+   {
+    "title": "⑤ 리스트·비교 + 솔직 단점",
+    "desc": "TOP3·BEST3·호불호·소신발언으로 묶고, 단점을 먼저 말해 신뢰를 만듭니다. [\"겨울꿀템 BEST3\", \"호불호 씨게 갈리는 물건들\", \"말 많은 가습기 싹 따져봤다\"]",
+    "examples": [
+     "별거 아닌데 만족도 대박인 겨울꿀템 BEST3 — 살림토끼",
+     "비싼게 더 좋을까? 말 많은 가습기 싹 따져봤다 — 꿀맛살림",
+     "요즘 나온 흡착 스팀다리미. 소신발언 하겠습니다 — 원룸만들기"
+    ]
+   },
+   {
+    "title": "⑥ 실제 숫자 공개·도전 시리즈",
+    "desc": "본인 가계부·절약 실적을 숫자로 공개하고 회차를 이어 갑니다. [\"한 달 생활비 100만 원 도전\", \"6년 만에 2억 모은\", \"냉장고 파먹기 일주일 식비 0원\"]",
+    "examples": [
+     "한 달 생활비 100만 원 도전 — 극J워킹맘",
+     "6년 만에 2억 모은 절약의 달인 — 절약의 달인 곽지현",
+     "일주일 식비 0원 냉장고 파먹기 — 똑띠 TTOKTTI"
+    ]
+   },
+   {
+    "title": "⑦ 저장 유도 + 링크 동선 반복",
+    "desc": "영상 속 제품은 설명·고정 댓글·프로필 링크·다음 화로 3중 배치하고, 마지막은 저장/댓글 질문으로 닫습니다. [\"영상 속 제품 링크↓\", \"프로필 링크에서 [번호] 검색\", \"공구 예고\"]",
+    "examples": [
+     "영상 속 제품은 프로필 링크에서 [116] 검색 — 누리의살림템",
+     "제품 구매는 화면에 나오는 제품보기 또는 프로필 링크 — 살림써봄",
+     "[공구예고] 9개월 매일 쓰고 느낀 후기 — 솔트마망"
+    ]
+   }
+  ],
+  "comparison": [
+   {
+    "item": "주제 편성",
+    "before": "단일 분야(살림·절약·생활꿀팁)에서 그때 끌리는 소재를 고르고, 시간대별 카테고리 구분 없이 5편 + 19:30 쿠팡 1편.",
+    "after": "하루 5편을 5개 카테고리 1편씩 고정 로테이션 — 07:30 절약·생활비 / 11:00 청소·수납·주방 / 14:30 생활꿀팁·팩트체크 / 17:30 가성비·다이소·쿠팡템 / 22:00 1인가구·자취·주방 + 요일별 세부 코너. 19:30 쿠팡은 그날 17:30·22:00과 같은 카테고리 상품.",
+    "evidence": "상위 채널은 타깃·상황(자취생·1인가구·4인가족·5평 원룸)을 제목에 명시하고 같은 포맷을 요일 단위로 반복."
+   },
+   {
+    "item": "첫 2초 후킹 공식",
+    "before": "2줄 후킹 제목(흰색 키워드 + 형광 연두 \"~한 이유\"). 쿠팡만 \"가격 충격 숫자 + 솔직 단점 1개\".",
+    "after": "3공식 중 택1 — ① 숫자 충격(금액·시간·기간·%) ② 금기·손해 회피(~하지 마세요·'이것' 하나면) ③ 타깃 명시(자취생·1인가구·4인가족). 2줄째에 숫자·'이것/여기' 미끼를 남기고, 쿠팡은 가격 비교 숫자 + 리뷰 확인 단점 + 타깃/상황.",
+    "evidence": "\"5분이면 청소 끝납니다\"(청소고수), \"세탁기에 식초 제발 붓지 마세요\"(ZIP살림꿀팁), \"새해엔 살림템 사지 마세요!\"(헤이두), \"자취생이 작살나게 치즈 닭갈비\"(자취요리 cooking alone)."
+   },
+   {
+    "item": "대본 전개·길이",
+    "before": "18~23초, 6~7컷. 짧은 문장으로 사실·수치를 전달하고 마지막에 짧은 질문.",
+    "after": "같은 18~23초 안에서 4단 고정 전개 — ① 0~2초 후킹 ② 3~8초 흔한 불편·실수 ③ 9~17초 해결 3단계 또는 전/후 비교(교차 확인 수치) ④ 18~23초 결과 숫자 + 저장/댓글 질문. 쿠팡은 ① 가격+단점 → ② 불편 → ③ 장점 2+리뷰 근거 → ④ 가격·기한+저장 질문.",
+    "evidence": "쇼츠 상위 채널은 \"문제 → 직접 해본 해결 → 결과 수치\" 흐름과 \"색다른 반전·솔직 후기\"로 끝까지 시청을 유도."
+   },
+   {
+    "item": "자막·비주얼",
+    "before": "3분할 검은 배경, 상단 2줄 제목, 중앙 실사 6~7장, 하단 4~8음절 자막, BGM -20dB.",
+    "after": "규격 유지 + 첫 컷은 결과·전/후 비교가 보이는 실사, 중간에 비교 컷 1장·클로즈업 1장 필수. 인스타 커버(첫 프레임)도 전/후가 보이게.",
+    "evidence": "상위 채널 썸네일·첫 컷은 완성된 결과(깨끗해진 욕실, 차려진 한 상, 정리된 수납) 또는 제품 클로즈업이 먼저 온다."
+   },
+   {
+    "item": "참여·저장 유도",
+    "before": "마지막 문장에 짧은 참여 유도 질문 1개. 쓰레드·인스타 캡션 마무리 질문 1줄.",
+    "after": "\"저장해두고 필요할 때 꺼내보세요\" 저장 유도 또는 \"여러분 집은 어떻게 하시나요?\" 댓글 질문을 마지막 문장·캡션에 고정. 쓰레드는 저장 유도 + 주제 해시태그 3~5개, 인스타는 저장 유도 + 질문 + 해시태그 5~8개.",
+    "evidence": "\"나중에 찾기 쉽게 저장\"을 유도하는 정보성 포맷이 저장·공유에 유리(벤치마킹 ⑦)."
+   },
+   {
+    "item": "쿠팡·deals 전환 연결",
+    "before": "19:30 쿠팡 1편 + deals 페이지. 쓰레드 첫 답글에 deals/쿠팡 링크, 인스타 첫 줄 \"👉 프로필 링크 맨 위에서 바로 최저가 확인!\".",
+    "after": "유지 + ① 낮 이슈 notes.md에 \"오늘 쿠팡 후보 카테고리\"를 남겨 19:30 쿠팡이 같은 카테고리 상품 선택 ② 이슈 설명란·릴스 캡션에 \"더 많은 살림·절약템은 프로필 링크(deals)에서\" ③ 쓰레드 쿠팡 첫 답글은 쿠팡 링크 맨 위 → 같은 카테고리 이슈 쇼츠 링크 순서.",
+    "evidence": "상위 제휴형 채널은 \"영상 속 제품 링크↓\"·\"프로필 링크에서 [번호] 검색\"·\"공구 예고\"로 영상→구매 동선을 제목·설명·댓글에 반복 배치."
+   },
+   {
+    "item": "시리즈화·타깃",
+    "before": "회차 \"#N\"과 시간표만 있고 고정 코너·시리즈명은 없음.",
+    "after": "요일·시간 고정 코너를 시리즈화 — 예: 월 11:00 \"월요일 청소 점검 #1탄\", 금 17:30 \"다이소 신상 3\", 일 07:30 \"한 주 절약 결산\". 같은 코너 번호로 기대감을 만들고 타깃(자취생·1인가구·4인가구)을 코너명에 명시.",
+    "evidence": "벤치마킹 채널의 \"4탄\", \"#80\", \"155번째\", \"제 219장\" 같은 회차 시리즈가 단골 구독·알림 유도."
+   }
+  ],
+  "applied_actions": [
+   "scheduled-actions/📰-네이버-첫화면-이슈-쇼츠-매일-업로드/action.md — 1-1 TOP100 벤치마킹 규칙(카테고리 로테이션·후킹 3공식·4단 대본·비주얼·시리즈화·쿠팡 후보 카테고리) 추가",
+   "scheduled-actions/🛍️-매일-저녁-쿠팡-꿀템-쇼츠-업로드/action.md — 그날 이슈 카테고리 연계 상품 선정, 가격+단점+타깃 첫 2초, 4단 대본, 비교 컷, 저장 유도",
+   "scheduled-actions/🧵-쓰레드-네이버-이슈-매일-발행/action.md — 후킹 3공식, 저장 유도, 해시태그, 전/후 결과 이미지",
+   "scheduled-actions/📸-인스타-네이버-이슈-매일-발행/action.md — 후킹 3공식 캡션, 저장 유도, deals 프로필 안내, 커버 확인, 해시태그",
+   "scheduled-actions/🧵-쓰레드-쿠팡-꿀템-매일-발행/action.md — 타깃/금기+가격 충격 후킹, 같은 카테고리 이슈 쇼츠 연동 첫 답글",
+   "scheduled-actions/📸-인스타-쿠팡-꿀템-매일-발행/action.md — 타깃/금기 후킹, 저장 유도 문구 통일, 카테고리 해시태그"
+  ],
+  "channels": [
+   {
+    "rank": 1,
+    "name": "꿀주부 Honeyjubu",
+    "url": "https://www.youtube.com/@Honeyjubu",
+    "handle": "@Honeyjubu",
+    "subscribers": 2820000,
+    "subs_text": "구독자 282만명",
+    "videos": 295,
+    "category": "A",
+    "category_name": "살림·청소·수납",
+    "format": "새벽 기상·냉장고 정리·도시락까지 담백한 살림 루틴 브이로그",
+    "latest_title": "온 가족 건강 루틴 ✨ 요즘 우리 가족 가방 속 필수템, 테일러 푸룬",
+    "verified_at": "2026-12-27",
+    "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+    "source_queries": [
+     "살림 브이로그",
+     "냉장고 정리"
+    ]
+   },
+   {
+    "rank": 2,
+    "name": "하미마미 Hamimommy",
+    "url": "https://www.youtube.com/@hamimommy",
+    "handle": "@hamimommy",
+    "subscribers": 2810000,
+    "subs_text": "구독자 281만명",
+    "videos": 285,
+    "category": "A",
+    "category_name": "살림·청소·수납",
+    "format": "정돈된 집·계절 집밥·집꾸미기 일상 브이로그",
+    "latest_title": "어른이 되어도 겨울이 설레는 이유 🎄ㅣ딸기 타르트, 크리스마스 장식, 명동 나들이ㅣ일상 VLOG",
+    "verified_at": "2026-12-27",
+    "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+    "source_queries": [
+     "살림 브이로그"
+    ]
+   },
+   {
+    "rank": 3,
+    "name": "자취요리신 simple cooking",
+    "url": "https://www.youtube.com/@%EC%9E%90%EC%B7%A8%EC%9A%94%EB%A6%AC%EC%8B%A0simplecooking",
+    "handle": "@자취요리신simplecooking",
+    "subscribers": 2300000,
+    "subs_text": "구독자 230만명",
+    "videos": 2100,
+    "category": "E",
+    "category_name": "1인가구·자취·주방",
+    "format": "요리 초보도 따라 하는 초간단 자취 요리 레시피",
+    "latest_title": "별거 안 들어갔는데 진짜 맛있습니다.",
+    "verified_at": "2026-12-27",
+    "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+    "source_queries": [
+     "자취",
+     "자취 요리",
+     "요리 꿀팁",
+     "자취생 요리"
+    ]
+   },
+   {
+    "rank": 4,
+    "name": "김짠부",
+    "url": "https://www.youtube.com/@zzanboo",
+    "handle": "@zzanboo",
+    "subscribers": 1150000,
+    "subs_text": "구독자 115만명",
+    "videos": 660,
+    "category": "B",
+    "category_name": "절약·생활비·짠테크",
+    "format": "벌고 쓰고 모으는 돈·절약·절세 정보를 쉽게 정리",
+    "latest_title": "지금 바로 할 수 있는 연말정산 148만 원 더 받는 법",
+    "verified_at": "2026-12-27",
+    "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+    "source_queries": [
+     "짠테크"
+    ]
+   },
+   {
+    "rank": 5,
+    "name": "자취남",
+    "url": "https://www.youtube.com/@jachinam",
+    "handle": "@jachinam",
+    "subscribers": 1020000,
+    "subs_text": "구독자 102만명",
+    "videos": 2000,
+    "category": "E",
+    "category_name": "1인가구·자취·주방",
+    "format": "1인가구·신혼집을 찾아가 삶과 공간을 담는 집 탐방",
+    "latest_title": "언니 집 갔다가 발견한 꿀템",
+    "verified_at": "2026-12-27",
+    "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+    "source_queries": [
+     "자취",
+     "자취 꿀팁"
+    ]
+   },
+   {
+    "rank": 6,
+    "name": "원룸만들기",
+    "url": "https://www.youtube.com/@oneroommake",
+    "handle": "@oneroommake",
+    "subscribers": 731000,
+    "subs_text": "구독자 73.1만명",
+    "videos": 1200,
+    "category": "E",
+    "category_name": "1인가구·자취·주방",
+    "format": "5평 원룸·자취방 꾸미기, 가구·호불호 아이템 리뷰",
+    "latest_title": "이게 그렇게 호불호 갈린다던데…",
+    "verified_at": "2026-12-27",
+    "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+    "source_queries": [
+     "원룸"
+    ]
+   },
+   {
+    "rank": 7,
+    "name": "매직청소TV",
+    "url": "https://www.youtube.com/@MagicCleanTV",
+    "handle": "@MagicCleanTV",
+    "subscribers": 672000,
+    "subs_text": "구독자 67.2만명",
+    "videos": 154,
+    "category": "A",
+    "category_name": "살림·청소·수납",
+    "format": "청소 전문가의 집수리·홈케어 실전 팁(창업 교육 포함)",
+    "latest_title": "실패하지 않는 집수리 창업 교육, 디테일 커리큘럼 집수리 교육",
+    "verified_at": "2026-12-27",
+    "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+    "source_queries": [
+     "청소",
+     "청소 꿀팁"
+    ]
+   },
+   {
+    "rank": 8,
+    "name": "절약왕 정약용",
+    "url": "https://www.youtube.com/@jyyjyy",
+    "handle": "@jyyjyy",
+    "subscribers": 483000,
+    "subs_text": "구독자 48.3만명",
+    "videos": 550,
+    "category": "B",
+    "category_name": "절약·생활비·짠테크",
+    "format": "생활 속 절약·부업 노하우를 수다 형식으로 전하는 절약 채널",
+    "latest_title": "(99.99%가 모르는) 27년 NEW 자동 부업! 1번만 ‘이렇게’ 해보세요! 매달 돈이 계속 들어옵니다! (집에서 자동 부수입 만드는 새로운 방법) ft.학력 경력 무관",
+    "verified_at": "2026-12-27",
+    "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+    "source_queries": [
+     "절약"
+    ]
+   },
+   {
+    "rank": 9,
+    "name": "진짜꿀팁 Realtips",
+    "url": "https://www.youtube.com/@realtips1000",
+    "handle": "@realtips1000",
+    "subscribers": 456000,
+    "subs_text": "구독자 45.6만명",
+    "videos": 1000,
+    "category": "C",
+    "category_name": "생활꿀팁·노하우",
+    "format": "'평생 써먹는' 주방·청소·생활 꿀팁 묶음형",
+    "latest_title": "알아두면 평생 써먹는 주방 꿀팁 5가지 #살림팁 #꿀팁 #생활꿀팁",
+    "verified_at": "2026-12-27",
+    "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+    "source_queries": [
+     "살림 꿀팁",
+     "생활꿀팁",
+     "청소 꿀팁",
+     "주방 꿀팁"
+    ]
+   },
+   {
+    "rank": 10,
+    "name": "정리왕",
+    "url": "https://www.youtube.com/@jungriking",
+    "handle": "@jungriking",
+    "subscribers": 422000,
+    "subs_text": "구독자 42.2만명",
+    "videos": 1000,
+    "category": "A",
+    "category_name": "살림·청소·수납",
+    "format": "tvN '신박한정리' 전문가의 정리수납·공간 솔루션",
+    "latest_title": "정리수납함 이렇게 구매해야 합니다 #정리왕",
+    "verified_at": "2026-12-27",
+    "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+    "source_queries": [
+     "정리정돈",
+     "옷정리"
+    ]
+   },
+   {
+    "rank": 11,
+    "name": "그림처럼_살림,일상vlog",
+    "url": "https://www.youtube.com/@_vlog197",
+    "handle": "@_vlog197",
+    "subscribers": 399000,
+    "subs_text": "구독자 39.9만명",
+    "videos": 287,
+    "category": "A",
+    "category_name": "살림·청소·수납",
+    "format": "주부 살림 노하우·침구·식물·부부여행 일상 브이로그",
+    "latest_title": "​집을 호텔로 만들어주는 보송보송 침구 세팅 | 인생베개 & 호텔이불 추천ㅣ이불 공동구매",
+    "verified_at": "2026-12-27",
+    "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+    "source_queries": [
+     "살림 브이로그"
+    ]
+   },
+   {
+    "rank": 12,
+    "name": "다다살림",
+    "url": "https://www.youtube.com/@dada_salrim",
+    "handle": "@dada_salrim",
+    "subscribers": 363000,
+    "subs_text": "구독자 36.3만명",
+    "videos": 354,
+    "category": "D",
+    "category_name": "가성비·다이소·쿠팡템",
+    "format": "쿠팡템 중심 살림 리필·최저가 공구·집안 루틴",
+    "latest_title": "육퇴 후 남편의 욕실 마감 루틴🫧✨",
+    "verified_at": "2026-12-27",
+    "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+    "source_queries": [
+     "살림"
+    ]
+   },
+   {
+    "rank": 13,
+    "name": "아지Aji살림_Housewife Story",
+    "url": "https://www.youtube.com/@happyaji",
+    "handle": "@happyaji",
+    "subscribers": 306000,
+    "subs_text": "구독자 30.6만명",
+    "videos": 300,
+    "category": "A",
+    "category_name": "살림·청소·수납",
+    "format": "평범한 엄마의 집밥 루틴·냉장고 채우기·정리수납",
+    "latest_title": "🍚 살림이 쉬워지는 집밥 루틴 🛒 | 집밥에 진심인 주부의 채우는 날, 코스트코 장보기와 갈비탕·약밥·누룽지 삼계탕",
+    "verified_at": "2026-12-27",
+    "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+    "source_queries": [
+     "살림 브이로그"
+    ]
+   },
+   {
+    "rank": 14,
+    "name": "정희숙의 똑똑한 정리",
+    "url": "https://www.youtube.com/@sook3190",
+    "handle": "@sook3190",
+    "subscribers": 302000,
+    "subs_text": "구독자 30.2만명",
+    "videos": 1300,
+    "category": "A",
+    "category_name": "살림·청소·수납",
+    "format": "정리 컨설턴트의 공간 정리 진단·사례 강의형",
+    "latest_title": "싸다고 쟁여둔 집, 1년 뒤 벌어진 일",
+    "verified_at": "2026-12-27",
+    "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+    "source_queries": [
+     "수납",
+     "옷정리"
+    ]
+   },
+   {
+    "rank": 15,
+    "name": "cardsu까르슈 살림",
+    "url": "https://www.youtube.com/@cardsu493",
+    "handle": "@cardsu493",
+    "subscribers": 284000,
+    "subs_text": "구독자 28.4만명",
+    "videos": 346,
+    "category": "A",
+    "category_name": "살림·청소·수납",
+    "format": "소박한 일상 속 DIY 살림·집꾸미기·요리 기록",
+    "latest_title": "한 해의 끝에서, 마음을 전하는 방법/ 소중한 사람들을 위한 연말 선물 추천템/ ft. 포이티 플라워티북",
+    "verified_at": "2026-12-27",
+    "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+    "source_queries": [
+     "살림 브이로그"
+    ]
+   },
+   {
+    "rank": 16,
+    "name": "살림로그_살림을 기록하다.",
+    "url": "https://www.youtube.com/@%EC%82%B4%EB%A6%BC%EB%A1%9C%EA%B7%B8",
+    "handle": "@살림로그",
+    "subscribers": 283000,
+    "subs_text": "구독자 28.3만명",
+    "videos": 949,
+    "category": "A",
+    "category_name": "살림·청소·수납",
+    "format": "살림템·다이소·계절 꿀템을 기록하는 살림 루틴형 쇼츠",
+    "latest_title": "써보고 광명 찾은 겨울 필수 꿀템 진짜 없으면 후회합니다. #살림템 #겨울템 #살림꿀팁",
+    "verified_at": "2026-12-27",
+    "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+    "source_queries": [
+     "다이소 추천"
+    ]
+   },
+   {
+    "rank": 17,
+    "name": "라온살림Laon_salrim",
+    "url": "https://www.youtube.com/@Laon_salrim",
+    "handle": "@Laon_salrim",
+    "subscribers": 267000,
+    "subs_text": "구독자 26.7만명",
+    "videos": 513,
+    "category": "E",
+    "category_name": "1인가구·자취·주방",
+    "format": "가정식 집밥·주방용품 사용법·제철 식재료 공구",
+    "latest_title": "🍳주물 프라이팬 사용방법과 세척방법 이것만 기억하세요!📌 쉽게 만드는 오믈렛과 달걀 볶음밥🥚닭볶음탕,치즈 무채전,급식 계란찜",
+    "verified_at": "2026-12-27",
+    "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+    "source_queries": [
+     "살림"
+    ]
+   },
+   {
+    "rank": 18,
+    "name": "우리집오늘의요리",
+    "url": "https://www.youtube.com/@%EC%9A%B0%EB%A6%AC%EC%A7%91%EC%98%A4%EB%8A%98%EC%9D%98%EC%9A%94%EB%A6%AC",
+    "handle": "@우리집오늘의요리",
+    "subscribers": 259000,
+    "subs_text": "구독자 25.9만명",
+    "videos": 268,
+    "category": "E",
+    "category_name": "1인가구·자취·주방",
+    "format": "엄마의 간단 밥도둑 레시피·솥밥·나물 비법",
+    "latest_title": "찬밥 그냥 드시지 마세요✅반찬 없이 한 그릇으로 끝내는 솥밥 4가지👍버섯솥밥, 소고기무솥밥, 콩나물밥, 굴솥밥",
+    "verified_at": "2026-12-27",
+    "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+    "source_queries": [
+     "요리 꿀팁"
+    ]
+   },
+   {
+    "rank": 19,
+    "name": "실뱌 silviahome",
+    "url": "https://www.youtube.com/@silviahome107",
+    "handle": "@silviahome107",
+    "subscribers": 257000,
+    "subs_text": "구독자 25.7만명",
+    "videos": 222,
+    "category": "A",
+    "category_name": "살림·청소·수납",
+    "format": "인테리어 아이디어·캠핑 요리·살림 노하우 브이로그",
+    "latest_title": "작은 텐트와 아늑한 숲 속, 따뜻한 캠핑요리 |  감바스, 샤브샤브 해먹는 힐링 브이로그",
+    "verified_at": "2026-12-27",
+    "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+    "source_queries": [
+     "살림 브이로그"
+    ]
+   },
+   {
+    "rank": 20,
+    "name": "꿀팁발견",
+    "url": "https://www.youtube.com/@tipdiscovery",
+    "handle": "@tipdiscovery",
+    "subscribers": 238000,
+    "subs_text": "구독자 23.8만명",
+    "videos": 224,
+    "category": "C",
+    "category_name": "생활꿀팁·노하우",
+    "format": "요리·주방 중심의 짧은 꿀팁과 레시피",
+    "latest_title": "레스토랑에서 매일 품절되는 역대급 계란밥 & 고기소스 꿀팁✨",
+    "verified_at": "2026-12-27",
+    "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+    "source_queries": [
+     "요리 꿀팁"
+    ]
+   },
+   {
+    "rank": 21,
+    "name": "헤이두 Hejdoo",
+    "url": "https://www.youtube.com/@hejdoo",
+    "handle": "@hejdoo",
+    "subscribers": 234000,
+    "subs_text": "구독자 23.4만명",
+    "videos": 346,
+    "category": "A",
+    "category_name": "살림·청소·수납",
+    "format": "미니멀 살림·'살림템 사지 마세요' 식 소비 점검형",
+    "latest_title": "새해엔 살림템 사지 마세요! 👀🌿",
+    "verified_at": "2026-12-27",
+    "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+    "source_queries": [
+     "다이소 꿀템"
+    ]
+   },
+   {
+    "rank": 22,
+    "name": "산타할매의 요리꿀팁 선물",
+    "url": "https://www.youtube.com/@ssanta_grandma",
+    "handle": "@ssanta_grandma",
+    "subscribers": 234000,
+    "subs_text": "구독자 23.4만명",
+    "videos": 413,
+    "category": "E",
+    "category_name": "1인가구·자취·주방",
+    "format": "40년 경력 할매의 국물·밑간·도매가 요리 비법",
+    "latest_title": "밑간 하나로 달라지는 국물의 품격 [40년 할매 비법]",
+    "verified_at": "2026-12-27",
+    "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+    "source_queries": [
+     "요리 꿀팁"
+    ]
+   },
+   {
+    "rank": 23,
+    "name": "생활속꿀팁",
+    "url": "https://www.youtube.com/@%EC%83%9D%ED%99%9C%EC%86%8D%EA%BF%80%ED%8C%81",
+    "handle": "@생활속꿀팁",
+    "subscribers": 215000,
+    "subs_text": "구독자 21.5만명",
+    "videos": 644,
+    "category": "C",
+    "category_name": "생활꿀팁·노하우",
+    "format": "생활 불편 해결·다이소 제품 비교·돈 아끼는 실속 정보",
+    "latest_title": "냉장고에서 귀뚜라미 소리가 난다면? 해결방법!",
+    "verified_at": "2026-12-27",
+    "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+    "source_queries": [
+     "주방 꿀팁"
+    ]
+   },
+   {
+    "rank": 24,
+    "name": "퇴근후살림",
+    "url": "https://www.youtube.com/@sallim_after_work",
+    "handle": "@sallim_after_work",
+    "subscribers": 186000,
+    "subs_text": "구독자 18.6만명",
+    "videos": 214,
+    "category": "A",
+    "category_name": "살림·청소·수납",
+    "format": "직장인 퇴근 후 가성비 주방템·식비 절약 레시피",
+    "latest_title": "50만원은 부담돼서 찾은 가성비 선반🩶",
+    "verified_at": "2026-12-27",
+    "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+    "source_queries": [
+     "살림"
+    ]
+   },
+   {
+    "rank": 25,
+    "name": "꿀팁주부 백살림",
+    "url": "https://www.youtube.com/@%EA%BF%80%ED%8C%81%EC%A3%BC%EB%B6%80%EB%B0%B1%EC%82%B4%EB%A6%BC",
+    "handle": "@꿀팁주부백살림",
+    "subscribers": 183000,
+    "subs_text": "구독자 18.3만명",
+    "videos": 37,
+    "category": "C",
+    "category_name": "생활꿀팁·노하우",
+    "format": "평소 궁금했던 생활 상식·꿀팁을 '비밀' 시리즈로",
+    "latest_title": "일본의 자부심 박살 낸 명란ㄷㄷ",
+    "verified_at": "2026-12-27",
+    "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+    "source_queries": [
+     "살림 꿀팁"
+    ]
+   },
+   {
+    "rank": 26,
+    "name": "아빠살림",
+    "url": "https://www.youtube.com/@appasallim_official",
+    "handle": "@appasallim_official",
+    "subscribers": 171000,
+    "subs_text": "구독자 17.1만명",
+    "videos": 278,
+    "category": "A",
+    "category_name": "살림·청소·수납",
+    "format": "삼성전자 퇴사 아빠의 실용 살림·집 정리·육아 일상",
+    "latest_title": "충전선 꼴 보기 싫어서 바꿨어요",
+    "verified_at": "2026-12-27",
+    "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+    "source_queries": [
+     "살림"
+    ]
+   },
+   {
+    "rank": 27,
+    "name": "자취리뷰",
+    "url": "https://www.youtube.com/@%EC%9E%90%EC%B7%A8%EB%A6%AC%EB%B7%B0",
+    "handle": "@자취리뷰",
+    "subscribers": 154000,
+    "subs_text": "구독자 15.4만명",
+    "videos": 246,
+    "category": "E",
+    "category_name": "1인가구·자취·주방",
+    "format": "두 남자의 자취 라이프·제품·기능 리뷰",
+    "latest_title": "한국에도 지하돌이 있다구요??? #지하돌",
+    "verified_at": "2026-12-27",
+    "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+    "source_queries": [
+     "자취",
+     "자취 요리"
+    ]
+   },
+   {
+    "rank": 28,
+    "name": "살림맨",
+    "url": "https://www.youtube.com/@%EC%82%B4%EB%A6%BC%EB%A7%A8",
+    "handle": "@살림맨",
+    "subscribers": 143000,
+    "subs_text": "구독자 14.3만명",
+    "videos": 665,
+    "category": "D",
+    "category_name": "가성비·다이소·쿠팡템",
+    "format": "리빙MD 출신 아빠의 코스트코 소분법·제품 꿀팁",
+    "latest_title": "코스트코 인기템 바질페스토 소분법, 지퍼백 하나면 끝 👍 #코스트코",
+    "verified_at": "2026-12-27",
+    "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+    "source_queries": [
+     "살림"
+    ]
+   },
+   {
+    "rank": 29,
+    "name": "자취요리 cooking alone",
+    "url": "https://www.youtube.com/@cooking2alone",
+    "handle": "@cooking2alone",
+    "subscribers": 142000,
+    "subs_text": "구독자 14.2만명",
+    "videos": 38,
+    "category": "E",
+    "category_name": "1인가구·자취·주방",
+    "format": "'작살나게' 시리즈로 전하는 자취생 초간단 요리",
+    "latest_title": "자취생이 작살나게 치즈 닭갈비 만드는 방법 #shorts",
+    "verified_at": "2026-12-27",
+    "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+    "source_queries": [
+     "자취 요리",
+     "자취생 요리"
+    ]
+   },
+   {
+    "rank": 30,
+    "name": "자요뱅_ 자취요리뱅뱅뱅",
+    "url": "https://www.youtube.com/@%EC%9E%90%EC%B7%A8%EC%9A%94%EB%A6%ACBANG",
+    "handle": "@자취요리BANG",
+    "subscribers": 141000,
+    "subs_text": "구독자 14.1만명",
+    "videos": 143,
+    "category": "E",
+    "category_name": "1인가구·자취·주방",
+    "format": "자취 직장인용 간단 레시피·냉장고 정리·혼밥",
+    "latest_title": "자취 고인물의 냉장고 “명품 소고기 3끼 다 먹어요”",
+    "verified_at": "2026-12-27",
+    "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+    "source_queries": [
+     "자취",
+     "자취 요리",
+     "자취생 요리"
+    ]
+   },
+   {
+    "rank": 31,
+    "name": "살림토끼",
+    "url": "https://www.youtube.com/@sallim_rabbit",
+    "handle": "@sallim_rabbit",
+    "subscribers": 137000,
+    "subs_text": "구독자 13.7만명",
+    "videos": 683,
+    "category": "D",
+    "category_name": "가성비·다이소·쿠팡템",
+    "format": "자취 경력 살림토끼의 다이소·이마트·겨울꿀템 BEST3",
+    "latest_title": "별거 아닌데 만족도 대박인 겨울꿀템 BEST3",
+    "verified_at": "2026-12-27",
+    "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+    "source_queries": [
+     "다이소 꿀템"
+    ]
+   },
+   {
+    "rank": 32,
+    "name": "살림라이브",
+    "url": "https://www.youtube.com/@saleamlive",
+    "handle": "@saleamlive",
+    "subscribers": 130000,
+    "subs_text": "구독자 13만명",
+    "videos": 237,
+    "category": "D",
+    "category_name": "가성비·다이소·쿠팡템",
+    "format": "생활 소모품·살림템을 짧게 리뷰하는 추천 쇼츠",
+    "latest_title": "극한으로 좋은 철수세미 추천",
+    "verified_at": "2026-12-27",
+    "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+    "source_queries": [
+     "살림"
+    ]
+   },
+   {
+    "rank": 33,
+    "name": "티아 Tia",
+    "url": "https://www.youtube.com/@TiaHwang",
+    "handle": "@TiaHwang",
+    "subscribers": 117000,
+    "subs_text": "구독자 11.7만명",
+    "videos": 81,
+    "category": "A",
+    "category_name": "살림·청소·수납",
+    "format": "정리정돈 루틴·미니멀 라이프·저널링 습관",
+    "latest_title": "2024 다이어리 추천 📔 | 일기만 17년 쓴 사람이 추천하는 플래너, 저널링 다꾸 일기장 (몰스킨, 호보니치, 미도리, 놀티, 독서 노트)",
+    "verified_at": "2026-12-27",
+    "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+    "source_queries": [
+     "정리정돈"
+    ]
+   },
+   {
+    "rank": 34,
+    "name": "랄라의살림기록",
+    "url": "https://www.youtube.com/@rala",
+    "handle": "@rala",
+    "subscribers": 113000,
+    "subs_text": "구독자 11.3만명",
+    "videos": 564,
+    "category": "A",
+    "category_name": "살림·청소·수납",
+    "format": "5년차 주부의 정리정돈·세제 DIY·건강한 집밥 기록",
+    "latest_title": "파김치,유자청, 타코,크리스마스 그리고 장농면허 탈출기",
+    "verified_at": "2026-12-27",
+    "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+    "source_queries": [
+     "살림"
+    ]
+   },
+   {
+    "rank": 35,
+    "name": "청소고수",
+    "url": "https://www.youtube.com/@%EC%B2%AD%EC%86%8C%EA%B3%A0%EC%88%98",
+    "handle": "@청소고수",
+    "subscribers": 111000,
+    "subs_text": "구독자 11.1만명",
+    "videos": 109,
+    "category": "A",
+    "category_name": "살림·청소·수납",
+    "format": "청소 전문업체 사장의 줄눈·욕실·주방 묵은 때 해법",
+    "latest_title": "\"5분이면 청소 끝납니다\" 청소 전문업체가 알려주는 20년 묵은 줄눈 때 없애는 방법",
+    "verified_at": "2026-12-27",
+    "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+    "source_queries": [
+     "청소",
+     "청소 꿀팁"
+    ]
+   },
+   {
+    "rank": 36,
+    "name": "알뜰연구소",
+    "url": "https://www.youtube.com/@%EC%95%8C%EB%9C%B0%EB%9E%A9%EC%8A%A4",
+    "handle": "@알뜰랩스",
+    "subscribers": 111000,
+    "subs_text": "구독자 11.1만명",
+    "videos": 138,
+    "category": "D",
+    "category_name": "가성비·다이소·쿠팡템",
+    "format": "직접 써 본 가전·IT·생활용품 TOP10 알뜰 쇼핑",
+    "latest_title": "2026년 직접 써 본 키보드 TOP10｜사무용·게이밍·겸용 용도별 추천 (로지텍·독거미·MCHOSE)",
+    "verified_at": "2026-12-27",
+    "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+    "source_queries": [
+     "알뜰"
+    ]
+   },
+   {
+    "rank": 37,
+    "name": "다이소",
+    "url": "https://www.youtube.com/@daiso",
+    "handle": "@daiso",
+    "subscribers": 103000,
+    "subs_text": "구독자 10.3만명",
+    "videos": 1600,
+    "category": "D",
+    "category_name": "가성비·다이소·쿠팡템",
+    "format": "다이소 공식 채널의 신상·신규 매장·계절 상품 소개",
+    "latest_title": "눈 오기 전에 준비!❄️ 다이소 신상✨ 스노우메이커로 눈 공장 OPEN! 🐟붕어빵 🍞식빵 🚂기차 🚗자동차! 🧱벽돌 모양까지! #다이소 #다이소신상 #다이소스노우메이커 #shorts",
+    "verified_at": "2026-12-27",
+    "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+    "source_queries": [
+     "다이소",
+     "다이소 꿀템",
+     "다이소 추천"
+    ]
+   },
+   {
+    "rank": 38,
+    "name": "살림템",
+    "url": "https://www.youtube.com/@%EC%82%B4%EB%A6%BC.%ED%85%9C",
+    "handle": "@살림.템",
+    "subscribers": 101000,
+    "subs_text": "구독자 10.1만명",
+    "videos": 396,
+    "category": "D",
+    "category_name": "가성비·다이소·쿠팡템",
+    "format": "비교·검증 후 '집에 있으면 편한' 생활용품 소개",
+    "latest_title": "잡초 뿌리가 이렇게 길었어요? 발로 밟아 뽑는 제거기",
+    "verified_at": "2026-12-27",
+    "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+    "source_queries": [
+     "살림템"
+    ]
+   },
+   {
+    "rank": 39,
+    "name": "에릭의 청소교실",
+    "url": "https://www.youtube.com/@EricSeong",
+    "handle": "@EricSeong",
+    "subscribers": 97800,
+    "subs_text": "구독자 9.8만명",
+    "videos": 220,
+    "category": "A",
+    "category_name": "살림·청소·수납",
+    "format": "청소 강사의 세정제·도구 사용법 강의형",
+    "latest_title": "나 이거 왜 계속 봄?? #3",
+    "verified_at": "2026-12-27",
+    "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+    "source_queries": [
+     "청소",
+     "청소 꿀팁"
+    ]
+   },
+   {
+    "rank": 40,
+    "name": "에이본홈 | 정리하고 집꾸미기",
+    "url": "https://www.youtube.com/@avon_home",
+    "handle": "@avon_home",
+    "subscribers": 97800,
+    "subs_text": "구독자 9.8만명",
+    "videos": 474,
+    "category": "A",
+    "category_name": "살림·청소·수납",
+    "format": "정리·수납·집꾸미기 아이디어와 미니멀 침실 정리",
+    "latest_title": "다들 미쳤냐고 했어요 ㅠㅠ #온열매트",
+    "verified_at": "2026-12-27",
+    "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+    "source_queries": [
+     "집꾸미기"
+    ]
+   },
+   {
+    "rank": 41,
+    "name": "살림해커",
+    "url": "https://www.youtube.com/@%EC%82%B4%EB%A6%BC%ED%95%B4%EC%BB%A4",
+    "handle": "@살림해커",
+    "subscribers": 95700,
+    "subs_text": "구독자 9.6만명",
+    "videos": 413,
+    "category": "C",
+    "category_name": "생활꿀팁·노하우",
+    "format": "코스트코·다이소·쿠팡 추천템을 TOP3로 정리",
+    "latest_title": "코스트코 가면 꼭 눈여겨봐야 할 추천템 Top3 #코스트코추천템 #코스트코꿀템 #동국제약 #마그네루프",
+    "verified_at": "2026-12-27",
+    "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+    "source_queries": [
+     "살림"
+    ]
+   },
+   {
+    "rank": 42,
+    "name": "자취요리 뚝딱 l 202호 자취요리",
+    "url": "https://www.youtube.com/@%EC%9E%90%EC%B7%A8%EC%9A%94%EB%A6%AC%EB%9A%9D%EB%94%B1",
+    "handle": "@자취요리뚝딱",
+    "subscribers": 92200,
+    "subs_text": "구독자 9.2만명",
+    "videos": 100,
+    "category": "E",
+    "category_name": "1인가구·자취·주방",
+    "format": "방송 레시피를 배달값 아끼게 재현하는 자취 요리",
+    "latest_title": "성시경 해장 계란국, 배달 한 번 값으로 열 번 끓입니다",
+    "verified_at": "2026-12-27",
+    "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+    "source_queries": [
+     "자취 요리",
+     "자취생 요리"
+    ]
+   },
+   {
+    "rank": 43,
+    "name": "청소명장 박보성 / Clean Meister",
+    "url": "https://www.youtube.com/@cleaning_pro_park",
+    "handle": "@cleaning_pro_park",
+    "subscribers": 91900,
+    "subs_text": "구독자 9.2만명",
+    "videos": 252,
+    "category": "A",
+    "category_name": "살림·청소·수납",
+    "format": "베란다·샤워기·창틀 등 청소명장의 현장 청소 비법",
+    "latest_title": "때 범벅 곰팡이 핀 베란다 바닥, 이거 뿌리세요｜청소명장의 베란다 청소 비법",
+    "verified_at": "2026-12-27",
+    "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+    "source_queries": [
+     "청소",
+     "청소 꿀팁"
+    ]
+   },
+   {
+    "rank": 44,
+    "name": "자저씨",
+    "url": "https://www.youtube.com/@%EC%9E%90%EC%B7%A8%ED%95%98%EB%8A%94%EC%95%84%EC%A0%80%EC%94%A8",
+    "handle": "@자취하는아저씨",
+    "subscribers": 91199,
+    "subs_text": "구독자 9.1만명",
+    "videos": 1500,
+    "category": "E",
+    "category_name": "1인가구·자취·주방",
+    "format": "자취 아저씨의 고기·특수부위·간단 안주 요리",
+    "latest_title": "돼지 특수부위 좋아하면 꼭 보세요",
+    "verified_at": "2026-12-27",
+    "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+    "source_queries": [
+     "자취"
+    ]
+   },
+   {
+    "rank": 45,
+    "name": "요리독학",
+    "url": "https://www.youtube.com/@%EC%9A%94%EB%A6%AC%EB%8F%85%ED%95%99",
+    "handle": "@요리독학",
+    "subscribers": 89000,
+    "subs_text": "구독자 8.9만명",
+    "videos": 241,
+    "category": "E",
+    "category_name": "1인가구·자취·주방",
+    "format": "어디서 주워들은 지식으로 따라 하는 홈쿠킹",
+    "latest_title": "대왕크림빵 만드는법",
+    "verified_at": "2026-12-27",
+    "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+    "source_queries": [
+     "자취 요리"
+    ]
+   },
+   {
+    "rank": 46,
+    "name": "축복언니살림꿀팁",
+    "url": "https://www.youtube.com/@%EC%B6%95%EB%B3%B5%EC%96%B8%EB%8B%88%EC%82%B4%EB%A6%BC%EA%BF%80%ED%8C%81",
+    "handle": "@축복언니살림꿀팁",
+    "subscribers": 85600,
+    "subs_text": "구독자 8.6만명",
+    "videos": 208,
+    "category": "C",
+    "category_name": "생활꿀팁·노하우",
+    "format": "밑반찬·주방·배수관 청소 꿀팁을 쇼츠로",
+    "latest_title": "10분 밑반찬 맛있는 고추장 통마늘 무침 만들기 #shorts",
+    "verified_at": "2026-12-27",
+    "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+    "source_queries": [
+     "살림 꿀팁"
+    ]
+   },
+   {
+    "rank": 47,
+    "name": "오후살림",
+    "url": "https://www.youtube.com/@ohusallim",
+    "handle": "@ohusallim",
+    "subscribers": 85399,
+    "subs_text": "구독자 8.5만명",
+    "videos": 345,
+    "category": "C",
+    "category_name": "생활꿀팁·노하우",
+    "format": "신축 아파트·주방·욕실 살림템·꿀팁 쇼츠",
+    "latest_title": "아.. 하나만 산게 실수.. 🤦🏻‍♀️",
+    "verified_at": "2026-12-27",
+    "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+    "source_queries": [
+     "살림"
+    ]
+   },
+   {
+    "rank": 48,
+    "name": "꿈마_생활꿀팁",
+    "url": "https://www.youtube.com/@kkumma",
+    "handle": "@kkumma",
+    "subscribers": 82100,
+    "subs_text": "구독자 8.2만명",
+    "videos": 713,
+    "category": "C",
+    "category_name": "생활꿀팁·노하우",
+    "format": "살림·재활용·다이소 절약템·50대 정보까지 생활 꿀팁",
+    "latest_title": "사진 한 장으로 만드는 세상 귀여운 강아지 이모티콘 #강아지 #이모티콘 #shorts",
+    "verified_at": "2026-12-27",
+    "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+    "source_queries": [
+     "생활꿀팁"
+    ]
+   },
+   {
+    "rank": 49,
+    "name": "생활 꿀팁",
+    "url": "https://www.youtube.com/@lifehacks19912",
+    "handle": "@lifehacks19912",
+    "subscribers": 80600,
+    "subs_text": "구독자 8.1만명",
+    "videos": 77,
+    "category": "C",
+    "category_name": "생활꿀팁·노하우",
+    "format": "짧은 생활 꿀팁·아이디어 영상 모음",
+    "latest_title": "#fyp #생활꿀팁 #꿀팁",
+    "verified_at": "2026-12-27",
+    "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+    "source_queries": [
+     "생활꿀팁"
+    ]
+   },
+   {
+    "rank": 50,
+    "name": "혼자사는키큰언니",
+    "url": "https://www.youtube.com/@%ED%98%BC%EC%9E%90%EC%82%AC%EB%8A%94%ED%82%A4%ED%81%B0%EC%96%B8%EB%8B%88",
+    "handle": "@혼자사는키큰언니",
+    "subscribers": 78700,
+    "subs_text": "구독자 7.9만명",
+    "videos": 194,
+    "category": "E",
+    "category_name": "1인가구·자취·주방",
+    "format": "1인가구 집밥 브이로그 — 배달 대신 뚝딱 차린 한 상",
+    "latest_title": "추운 날씨는 핑계고... 그냥 탄수화물에 미친사람의 집밥브이로그 / 순두부열라면&유부롤김밥, 김장김치정식, 꼬막비빔밥&미역국, 수제피자(feat.호떡반죽)",
+    "verified_at": "2026-12-27",
+    "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+    "source_queries": [
+     "혼자 살기"
+    ]
+   },
+   {
+    "rank": 51,
+    "name": "알뜰직구",
+    "url": "https://www.youtube.com/@%EC%95%8C%EB%9C%B0%EC%A7%81%EA%B5%AC",
+    "handle": "@알뜰직구",
+    "subscribers": 77900,
+    "subs_text": "구독자 7.8만명",
+    "videos": 911,
+    "category": "D",
+    "category_name": "가성비·다이소·쿠팡템",
+    "format": "알리익스프레스 가성비 테크·생활 꿀템 BEST10",
+    "latest_title": "알리에서 이런 것도 파네? 한 번 쓰면 못 빠져나오는 실용·테크 꿀템 10가지 👍",
+    "verified_at": "2026-12-27",
+    "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+    "source_queries": [
+     "알뜰"
+    ]
+   },
+   {
+    "rank": 52,
+    "name": "청소의정석",
+    "url": "https://www.youtube.com/@cleanstandard66",
+    "handle": "@cleanstandard66",
+    "subscribers": 75600,
+    "subs_text": "구독자 7.6만명",
+    "videos": 1000,
+    "category": "A",
+    "category_name": "살림·청소·수납",
+    "format": "화장실·주방 등 집안 곳곳 청소법과 저가 제품 활용",
+    "latest_title": "호오옥시나 화장실에 갇혔다면 이렇게 탈출하세요!",
+    "verified_at": "2026-12-27",
+    "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+    "source_queries": [
+     "청소 꿀팁"
+    ]
+   },
+   {
+    "rank": 53,
+    "name": "살림쇼핑",
+    "url": "https://www.youtube.com/@%EC%82%B4%EB%A6%BC%EC%87%BC%ED%95%91",
+    "handle": "@살림쇼핑",
+    "subscribers": 63000,
+    "subs_text": "구독자 6.3만명",
+    "videos": 994,
+    "category": "D",
+    "category_name": "가성비·다이소·쿠팡템",
+    "format": "주방·욕실·공구 등 실용 생활용품 하나씩 소개",
+    "latest_title": "분무기 스펀지 스퀴지가 하나로! 편리한 유리닦이",
+    "verified_at": "2026-12-27",
+    "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+    "source_queries": [
+     "살림"
+    ]
+   },
+   {
+    "rank": 54,
+    "name": "절약의 달인 곽지현 (舊 자취린이)",
+    "url": "https://www.youtube.com/@%EC%9E%90%EC%B7%A8%EB%A6%B0%EC%9D%B4",
+    "handle": "@자취린이",
+    "subscribers": 62900,
+    "subs_text": "구독자 6.3만명",
+    "videos": 93,
+    "category": "B",
+    "category_name": "절약·생활비·짠테크",
+    "format": "99년생 짠순이의 6년 2억 모으기·절약 일상 브이로그",
+    "latest_title": "누워 있으면 0원, 움직이면 5만 원💰 퇴근 후 N잡 뛰는 짠순이의 4일 기록",
+    "verified_at": "2026-12-27",
+    "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+    "source_queries": [
+     "절약",
+     "짠테크"
+    ]
+   },
+   {
+    "rank": 55,
+    "name": "든든한 생활정보",
+    "url": "https://www.youtube.com/@%EB%93%A0%EB%93%A0%ED%95%9C%ED%95%84%EC%88%98%EC%83%9D%ED%99%9C%EC%A0%95%EB%B3%B4",
+    "handle": "@든든한필수생활정보",
+    "subscribers": 57500,
+    "subs_text": "구독자 5.8만명",
+    "videos": 284,
+    "category": "C",
+    "category_name": "생활꿀팁·노하우",
+    "format": "청소·욕실·건강 등 '몰랐으면 손해' 생활 정보",
+    "latest_title": "20년 청소 전문가가 알려주는 WD 활용법 3가지, 집안일이 편해집니다",
+    "verified_at": "2026-12-27",
+    "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+    "source_queries": [
+     "생활 정보"
+    ]
+   },
+   {
+    "rank": 56,
+    "name": "꿀맛살림",
+    "url": "https://www.youtube.com/@%EA%BF%80%EB%A7%9B%EC%82%B4%EB%A6%BC",
+    "handle": "@꿀맛살림",
+    "subscribers": 56300,
+    "subs_text": "구독자 5.6만명",
+    "videos": 208,
+    "category": "D",
+    "category_name": "가성비·다이소·쿠팡템",
+    "format": "20평대 좁은 집 가성비 가전·집꾸템 리뷰",
+    "latest_title": "한국인들은 모르는 이케아 택배 트롤리👍🏻",
+    "verified_at": "2026-12-27",
+    "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+    "source_queries": [
+     "살림"
+    ]
+   },
+   {
+    "rank": 57,
+    "name": "살림의달인 - 살림 노하우",
+    "url": "https://www.youtube.com/@%EC%82%B4%EB%A6%BC%EC%9D%98%EB%8B%AC%EC%9D%B8-%EA%B5%AC%EB%8F%85%ED%95%98%EA%B8%B0",
+    "handle": "@살림의달인-구독하기",
+    "subscribers": 55000,
+    "subs_text": "구독자 5.5만명",
+    "videos": 88,
+    "category": "C",
+    "category_name": "생활꿀팁·노하우",
+    "format": "살림 달인들의 요리·집안일 노하우 강좌형",
+    "latest_title": "계란말이 이렇게만 따라서 만들어보세요",
+    "verified_at": "2026-12-27",
+    "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+    "source_queries": [
+     "살림 노하우"
+    ]
+   },
+   {
+    "rank": 58,
+    "name": "김대석 생활꿀팁",
+    "url": "https://www.youtube.com/@%EA%B9%80%EB%8C%80%EC%84%9D%EC%83%9D%ED%99%9C%EA%BF%80%ED%8C%81",
+    "handle": "@김대석생활꿀팁",
+    "subscribers": 49900,
+    "subs_text": "구독자 5만명",
+    "videos": 29,
+    "category": "C",
+    "category_name": "생활꿀팁·노하우",
+    "format": "물파스·변기·전자레인지 등 생활 용품 활용 꿀팁",
+    "latest_title": "물파스 꿀팁!",
+    "verified_at": "2026-12-27",
+    "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+    "source_queries": [
+     "생활꿀팁"
+    ]
+   },
+   {
+    "rank": 59,
+    "name": "살림을더하다",
+    "url": "https://www.youtube.com/@sallimplus",
+    "handle": "@sallimplus",
+    "subscribers": 47600,
+    "subs_text": "구독자 4.8만명",
+    "videos": 308,
+    "category": "D",
+    "category_name": "가성비·다이소·쿠팡템",
+    "format": "9년차 살림템 대표의 무타공 가전·주방·빨래 신제품",
+    "latest_title": "드디어 무타공 하츠가 나왔네요! 10만원대",
+    "verified_at": "2026-12-27",
+    "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+    "source_queries": [
+     "살림"
+    ]
+   },
+   {
+    "rank": 60,
+    "name": "가성비 덕후 만두얏",
+    "url": "https://www.youtube.com/@mandooyat2",
+    "handle": "@mandooyat2",
+    "subscribers": 46700,
+    "subs_text": "구독자 4.7만명",
+    "videos": 1500,
+    "category": "D",
+    "category_name": "가성비·다이소·쿠팡템",
+    "format": "노트북 등 IT 가성비 제품 가격·스펙 총정리",
+    "latest_title": "[2026.12.09 기준] 129만원대 16GB·14인치·1.12kg?! 노트북은 싯가, 지금 가격 확인!",
+    "verified_at": "2026-12-27",
+    "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+    "source_queries": [
+     "가성비"
+    ]
+   },
+   {
+    "rank": 61,
+    "name": "살림공장",
+    "url": "https://www.youtube.com/@%EC%82%B4%EB%A6%BC%EA%B3%B5%EC%9E%A5",
+    "handle": "@살림공장",
+    "subscribers": 44000,
+    "subs_text": "구독자 4.4만명",
+    "videos": 389,
+    "category": "D",
+    "category_name": "가성비·다이소·쿠팡템",
+    "format": "주방용품 35년 경력 스테인리스 제품 개발·비교",
+    "latest_title": "이번 크리스마스에는 '큐브'와 함께 행복한 2026년을 마무리하세요! | 에버스텐 큐브 크리스마스 깜짝 특가 이벤트!",
+    "verified_at": "2026-12-27",
+    "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+    "source_queries": [
+     "살림"
+    ]
+   },
+   {
+    "rank": 62,
+    "name": "마스 심플라이프 MasSimpleLife",
+    "url": "https://www.youtube.com/@MasSimpleLife",
+    "handle": "@MasSimpleLife",
+    "subscribers": 42800,
+    "subs_text": "구독자 4.3만명",
+    "videos": 333,
+    "category": "B",
+    "category_name": "절약·생활비·짠테크",
+    "format": "40대 워킹맘의 미니멀·절약 식단·노후 준비 기록",
+    "latest_title": "떨어지는 주식장, 배당주 팔고 성장주 사고있는 40대 워킹맘",
+    "verified_at": "2026-12-27",
+    "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+    "source_queries": [
+     "절약"
+    ]
+   },
+   {
+    "rank": 63,
+    "name": "다이소살림천재 꿀남",
+    "url": "https://www.youtube.com/@Honeypangman",
+    "handle": "@Honeypangman",
+    "subscribers": 40000,
+    "subs_text": "구독자 4만명",
+    "videos": 27,
+    "category": "D",
+    "category_name": "가성비·다이소·쿠팡템",
+    "format": "다이소 신상 살림템 3가지·만 원 절약 아이디어",
+    "latest_title": "요즘 다이소 신상 살림템 3가지!! 만 원으로 집안일 확 줄이기 #다이소 #다이소신상 #살림꿀템",
+    "verified_at": "2026-12-27",
+    "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+    "source_queries": [
+     "다이소 꿀템"
+    ]
+   },
+   {
+    "rank": 64,
+    "name": "우아한짠테크 TV",
+    "url": "https://www.youtube.com/@%EC%9A%B0%EC%95%84%ED%95%9C%EC%A7%A0%ED%85%8C%ED%81%ACTV",
+    "handle": "@우아한짠테크TV",
+    "subscribers": 37000,
+    "subs_text": "구독자 3.7만명",
+    "videos": 238,
+    "category": "B",
+    "category_name": "절약·생활비·짠테크",
+    "format": "15년차 연금 투자자의 ETF·연금·재테크 짠테크",
+    "latest_title": "2026년 반도체 SOXX ETF 수익률 (+118% 폭등 후 얼어붙은 이유)",
+    "verified_at": "2026-12-27",
+    "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+    "source_queries": [
+     "짠테크"
+    ]
+   },
+   {
+    "rank": 65,
+    "name": "모먹찌 - 간단요리, 자취요리",
+    "url": "https://www.youtube.com/@momeokjji",
+    "handle": "@momeokjji",
+    "subscribers": 35200,
+    "subs_text": "구독자 3.5만명",
+    "videos": 809,
+    "category": "E",
+    "category_name": "1인가구·자취·주방",
+    "format": "손질·간단요리·자취요리 초간단 레시피",
+    "latest_title": "초간단 애플망고 손질 자르는 법, 컵만 있으면?! How to Prepare Apple Mangoes",
+    "verified_at": "2026-12-27",
+    "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+    "source_queries": [
+     "자취 요리",
+     "자취생 요리"
+    ]
+   },
+   {
+    "rank": 66,
+    "name": "집콕살림템",
+    "url": "https://www.youtube.com/@%EC%A7%91%EC%BD%95%EC%82%B4%EB%A6%BC%ED%85%9C",
+    "handle": "@집콕살림템",
+    "subscribers": 33700,
+    "subs_text": "구독자 3.4만명",
+    "videos": 193,
+    "category": "D",
+    "category_name": "가성비·다이소·쿠팡템",
+    "format": "집순이 시선의 쿠팡 살림 꿀템·청소기 관리 팁",
+    "latest_title": "살림천재의 살림 꿀템! #쿠팡꿀템 #살림추천 #두유메이커",
+    "verified_at": "2026-12-27",
+    "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+    "source_queries": [
+     "살림템"
+    ]
+   },
+   {
+    "rank": 67,
+    "name": "홈템꿀팁 | 살림, 꿀템",
+    "url": "https://www.youtube.com/@hometem_tip",
+    "handle": "@hometem_tip",
+    "subscribers": 32300,
+    "subs_text": "구독자 3.2만명",
+    "videos": 482,
+    "category": "C",
+    "category_name": "생활꿀팁·노하우",
+    "format": "계절·상황별 쿠팡 꿀템 3~5가지 묶음 소개",
+    "latest_title": "점심시간 식당에서 냄새가 배었다면? 쿠팡 꿀템 4가지",
+    "verified_at": "2026-12-27",
+    "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+    "source_queries": [
+     "살림 꿀팁"
+    ]
+   },
+   {
+    "rank": 68,
+    "name": "솔트마망 · 실패 없는 프리미엄 살림템",
+    "url": "https://www.youtube.com/@%EC%86%94%ED%8A%B8%EB%A7%88%EB%A7%9D",
+    "handle": "@솔트마망",
+    "subscribers": 31400,
+    "subs_text": "구독자 3.1만명",
+    "videos": 320,
+    "category": "D",
+    "category_name": "가성비·다이소·쿠팡템",
+    "format": "16년차 주부의 프리미엄 살림템 후기·공구 예고",
+    "latest_title": "[공구예고] 닌자 크리스피 9개월 매일 쓰고 느낀 후기! 전 세계적으로 난리 난 이유 #에어프라이어",
+    "verified_at": "2026-12-27",
+    "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+    "source_queries": [
+     "살림템"
+    ]
+   },
+   {
+    "rank": 69,
+    "name": "내일살림꿀팁",
+    "url": "https://www.youtube.com/@%EB%82%B4%EC%9D%BC%EC%82%B4%EB%A6%BC%EA%BF%80%ED%8C%81",
+    "handle": "@내일살림꿀팁",
+    "subscribers": 31100,
+    "subs_text": "구독자 3.1만명",
+    "videos": 58,
+    "category": "C",
+    "category_name": "생활꿀팁·노하우",
+    "format": "물때·냄새·니트 복원 등 집안 고민 해결 꿀팁",
+    "latest_title": "전기포트 바닥의 하얀 물때, 그냥 쓰면 위험! 30년 노하우가 알려주는 초간단 세척법!！ #생활꿀팁 #꿀팁 #정보 #지식 #추천",
+    "verified_at": "2026-12-27",
+    "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+    "source_queries": [
+     "살림 꿀팁",
+     "절약 꿀팁"
+    ]
+   },
+   {
+    "rank": 70,
+    "name": "살림써봄",
+    "url": "https://www.youtube.com/@%EC%82%B4%EB%A6%BC%EC%8D%A8%EB%B4%841",
+    "handle": "@살림써봄1",
+    "subscribers": 30900,
+    "subs_text": "구독자 3.1만명",
+    "videos": 23,
+    "category": "D",
+    "category_name": "가성비·다이소·쿠팡템",
+    "format": "자취 8년 차가 직접 써본 1인가구·이케아·MUJI 꿀템",
+    "latest_title": "음쓰 버리러 안 가도 됨❕1인 가구 음식물처리기",
+    "verified_at": "2026-12-27",
+    "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+    "source_queries": [
+     "살림"
+    ]
+   },
+   {
+    "rank": 71,
+    "name": "집순이살림템",
+    "url": "https://www.youtube.com/@jipsuni_salimtem",
+    "handle": "@jipsuni_salimtem",
+    "subscribers": 30200,
+    "subs_text": "구독자 3만명",
+    "videos": 13,
+    "category": "D",
+    "category_name": "가성비·다이소·쿠팡템",
+    "format": "귤·팥·김장 등 주방 상식 '이렇게 하지 마세요'",
+    "latest_title": "귤 박스 절대 위에서 열지 마세요‼️ #shorts",
+    "verified_at": "2026-12-27",
+    "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+    "source_queries": [
+     "살림템"
+    ]
+   },
+   {
+    "rank": 72,
+    "name": "누리의살림템",
+    "url": "https://www.youtube.com/@nurij_living",
+    "handle": "@nurij_living",
+    "subscribers": 30000,
+    "subs_text": "구독자 3만명",
+    "videos": 117,
+    "category": "D",
+    "category_name": "가성비·다이소·쿠팡템",
+    "format": "영상 속 제품을 번호로 찾는 살림·여행·캠핑 꿀템",
+    "latest_title": "구매는 화면에 나오는 제품보기, 혹은 프로필 링크에서 [116] 검색하면 구매 가능합니다#키캡 #키캡키링 #말랑이",
+    "verified_at": "2026-12-27",
+    "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+    "source_queries": [
+     "살림템"
+    ]
+   },
+   {
+    "rank": 73,
+    "name": "효녀생활정보",
+    "url": "https://www.youtube.com/@%ED%9A%A8%EB%85%80%EC%83%9D%ED%99%9C%EC%A0%95%EB%B3%B4",
+    "handle": "@효녀생활정보",
+    "subscribers": 29100,
+    "subs_text": "구독자 2.9만명",
+    "videos": 230,
+    "category": "B",
+    "category_name": "절약·생활비·짠테크",
+    "format": "국민연금·기초연금 수령액 순위 등 부모님 노후 정보",
+    "latest_title": "국민연금 얼마면 상위 몇 %? 금액별 순위표 (2026년 8월 공단 통계) #국민연금",
+    "verified_at": "2026-12-27",
+    "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+    "source_queries": [
+     "생활 정보"
+    ]
+   },
+   {
+    "rank": 74,
+    "name": "가성비리뷰",
+    "url": "https://www.youtube.com/@%EA%B0%80%EC%84%B1%EB%B9%84%ED%83%91%EB%A6%AC%EB%B7%B0",
+    "handle": "@가성비탑리뷰",
+    "subscribers": 28300,
+    "subs_text": "구독자 2.8만명",
+    "videos": 713,
+    "category": "D",
+    "category_name": "가성비·다이소·쿠팡템",
+    "format": "모니터·미니PC·태블릿 등 가성비 IT 최저가 리뷰",
+    "latest_title": "맥북 쓰는 사람들 다 쓰는 모니터",
+    "verified_at": "2026-12-27",
+    "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+    "source_queries": [
+     "가성비"
+    ]
+   },
+   {
+    "rank": 75,
+    "name": "요리팁",
+    "url": "https://www.youtube.com/@yolitib",
+    "handle": "@yolitib",
+    "subscribers": 27599,
+    "subs_text": "구독자 2.8만명",
+    "videos": 713,
+    "category": "E",
+    "category_name": "1인가구·자취·주방",
+    "format": "흔한 집밥 메뉴에 한 가지 팁을 더한 레시피",
+    "latest_title": "토장에 나온 레시피로 배추무침만들기",
+    "verified_at": "2026-12-27",
+    "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+    "source_queries": [
+     "요리 꿀팁"
+    ]
+   },
+   {
+    "rank": 76,
+    "name": "토실댁 가계부",
+    "url": "https://www.youtube.com/@%ED%86%A0%EC%8B%A4%EB%8C%81%EA%B0%80%EA%B3%84%EB%B6%80",
+    "handle": "@토실댁가계부",
+    "subscribers": 26300,
+    "subs_text": "구독자 2.6만명",
+    "videos": 176,
+    "category": "B",
+    "category_name": "절약·생활비·짠테크",
+    "format": "4인가족 생활 가계부·종이 가계부·절약 저축 비결",
+    "latest_title": "절약으로 1억모으기? 종이 1장에 한달 가계부 쓰는법 (무료 다운로드)",
+    "verified_at": "2026-12-27",
+    "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+    "source_queries": [
+     "가계부",
+     "절약 꿀팁",
+     "가계부 브이로그"
+    ]
+   },
+   {
+    "rank": 77,
+    "name": "ZIP살림꿀팁",
+    "url": "https://www.youtube.com/@ZIP%EC%82%B4%EB%A6%BC%EA%BF%80%ED%8C%81",
+    "handle": "@ZIP살림꿀팁",
+    "subscribers": 25900,
+    "subs_text": "구독자 2.6만명",
+    "videos": 10,
+    "category": "C",
+    "category_name": "생활꿀팁·노하우",
+    "format": "지퍼·세탁기·이불 등 '제발 이렇게 하지 마세요' 경고형",
+    "latest_title": "벌어지는 지퍼 제발 통째로 갈지 마세요! 이빨 말고 '여기'를 두 번만 누르면 다시 꽉 잠깁니다 l 뻑뻑한 지퍼 빠진 지퍼까지",
+    "verified_at": "2026-12-27",
+    "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+    "source_queries": [
+     "살림 꿀팁",
+     "생활꿀팁"
+    ]
+   },
+   {
+    "rank": 78,
+    "name": "알뜰한 쩡여사 [가계부 다이어트]",
+    "url": "https://www.youtube.com/@mrszzung_diary",
+    "handle": "@mrszzung_diary",
+    "subscribers": 20800,
+    "subs_text": "구독자 2.1만명",
+    "videos": 344,
+    "category": "B",
+    "category_name": "절약·생활비·짠테크",
+    "format": "24년차 주부의 가계부 다이어트·알뜰 여행·집밥 브이로그",
+    "latest_title": "집밥 먹을때 제일 말 많고 웃는 가족브이로그 / 생선살 발라주는 남자 / 27년전 누가먼저 꼬셨는지 아시는 분?",
+    "verified_at": "2026-12-27",
+    "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+    "source_queries": [
+     "알뜰",
+     "가계부",
+     "가계부 브이로그"
+    ]
+   },
+   {
+    "rank": 79,
+    "name": "생활정보뉴스",
+    "url": "https://www.youtube.com/@%EC%83%9D%ED%99%9C%EC%A0%95%EB%B3%B4%EB%89%B4%EC%8A%A4",
+    "handle": "@생활정보뉴스",
+    "subscribers": 19300,
+    "subs_text": "구독자 1.9만명",
+    "videos": 85,
+    "category": "B",
+    "category_name": "절약·생활비·짠테크",
+    "format": "알면 돈 되는 부동산·세금·금융·복지 실생활 정보",
+    "latest_title": "유명 연예인도 아닌데… 대한민국이 이 두 사람에게 열광한 이유! 이삭토스트 알바생 vs 스카프리오 #스카프리오 #이삭토스트알바 #이순채",
+    "verified_at": "2026-12-27",
+    "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+    "source_queries": [
+     "생활 정보"
+    ]
+   },
+   {
+    "rank": 80,
+    "name": "절약중독 삼백억씨",
+    "url": "https://www.youtube.com/@30billion_D",
+    "handle": "@30billion_D",
+    "subscribers": 19000,
+    "subs_text": "구독자 1.9만명",
+    "videos": 405,
+    "category": "B",
+    "category_name": "절약·생활비·짠테크",
+    "format": "돈·투자·절약 이야기를 솔직하게 푸는 재테크 수다",
+    "latest_title": "1.5억으로 SOXL 무한매수법 무지성으로 따라해 봄 (포트폴리오의 중요성)",
+    "verified_at": "2026-12-27",
+    "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+    "source_queries": [
+     "절약"
+    ]
+   },
+   {
+    "rank": 81,
+    "name": "꿀할매 살림팁🍯",
+    "url": "https://www.youtube.com/@%EA%BF%80%ED%95%A0%EB%A7%A4%EC%82%B4%EB%A6%BC%ED%8C%81",
+    "handle": "@꿀할매살림팁",
+    "subscribers": 14900,
+    "subs_text": "구독자 1.5만명",
+    "videos": 149,
+    "category": "C",
+    "category_name": "생활꿀팁·노하우",
+    "format": "할머니가 전하는 주방·보관·비상 꿀조합 9가지",
+    "latest_title": "요리 시간 확 줄이는 주방 손질·맛 꿀조합 9가지!",
+    "verified_at": "2026-12-27",
+    "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+    "source_queries": [
+     "살림 꿀팁"
+    ]
+   },
+   {
+    "rank": 82,
+    "name": "삼촌의주방 - 1인가구 실생활 요리 채널",
+    "url": "https://www.youtube.com/@%EC%82%BC%EC%B4%8C%EC%9D%98%EC%A3%BC%EB%B0%A9",
+    "handle": "@삼촌의주방",
+    "subscribers": 14700,
+    "subs_text": "구독자 1.5만명",
+    "videos": 123,
+    "category": "E",
+    "category_name": "1인가구·자취·주방",
+    "format": "1인가구 실생활 요리·혼자 촬영·편집한 집밥",
+    "latest_title": "영양만점 낫또덮밥 레시피",
+    "verified_at": "2026-12-27",
+    "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+    "source_queries": [
+     "1인가구"
+    ]
+   },
+   {
+    "rank": 83,
+    "name": "똑똑한 살림생활",
+    "url": "https://www.youtube.com/@%EB%98%91%EB%98%91%ED%95%9C%EC%82%B4%EB%A6%BC%EC%83%9D%ED%99%9C247",
+    "handle": "@똑똑한살림생활247",
+    "subscribers": 11100,
+    "subs_text": "구독자 1.1만명",
+    "videos": 56,
+    "category": "C",
+    "category_name": "생활꿀팁·노하우",
+    "format": "식재료 보관·주방 꿀팁을 요리연구가 지식으로",
+    "latest_title": "【요리연구가 심영순의 이야기】묵은 고춧가루 절대 버리지 마세요! '이것' 섞으면 숙성 없이 10분 만에 초간단 고추장 완성!",
+    "verified_at": "2026-12-27",
+    "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+    "source_queries": [
+     "살림 노하우"
+    ]
+   },
+   {
+    "rank": 84,
+    "name": "자취하는 해달이",
+    "url": "https://www.youtube.com/@sonseaotter",
+    "handle": "@sonseaotter",
+    "subscribers": 10400,
+    "subs_text": "구독자 1만명",
+    "videos": 66,
+    "category": "E",
+    "category_name": "1인가구·자취·주방",
+    "format": "서울 자취생의 갓생 살기·코디·생활 기록",
+    "latest_title": "봄 어서오고, 사랑은 더 어서오길 바라며 끓여온 3색 봄코디🧷 #shorts #패션하울 #매니크 #지그재그 #가성비 룩 #봄코디 #봄하울 #봄데일리룩 #봄옷",
+    "verified_at": "2026-12-27",
+    "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+    "source_queries": [
+     "자취"
+    ]
+   },
+   {
+    "rank": 85,
+    "name": "1인가구 리뷰어",
+    "url": "https://www.youtube.com/@1%EC%9D%B8%EB%A6%AC%EB%B7%B0%EC%96%B4",
+    "handle": "@1인리뷰어",
+    "subscribers": 10000,
+    "subs_text": "구독자 1만명",
+    "videos": 11,
+    "category": "E",
+    "category_name": "1인가구·자취·주방",
+    "format": "혼자 먹고 쓰는 1인가구 쿠팡 추천템 리뷰",
+    "latest_title": "맹물은 싫지만 물은 많이 마시고 싶은 사람에게 추천하는 쿠팡 추천템",
+    "verified_at": "2026-12-27",
+    "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+    "source_queries": [
+     "1인가구"
+    ]
+   },
+   {
+    "rank": 86,
+    "name": "절약왕 리밋",
+    "url": "https://www.youtube.com/@liimiit0",
+    "handle": "@liimiit0",
+    "subscribers": 9610,
+    "subs_text": "구독자 9,610명",
+    "videos": 111,
+    "category": "B",
+    "category_name": "절약·생활비·짠테크",
+    "format": "파이어족 꿈꾸는 20대 신혼부부의 절약 일기·가계부",
+    "latest_title": "물건 줄였을 뿐인데, 내 시간과 돈이 남았습니다",
+    "verified_at": "2026-12-27",
+    "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+    "source_queries": [
+     "절약"
+    ]
+   },
+   {
+    "rank": 87,
+    "name": "절약하는 일상달보리",
+    "url": "https://www.youtube.com/@dalbori",
+    "handle": "@dalbori",
+    "subscribers": 9370,
+    "subs_text": "구독자 9,370명",
+    "videos": 76,
+    "category": "B",
+    "category_name": "절약·생활비·짠테크",
+    "format": "2인가족 짠돌이부부의 식비 절약·가계부 브이로그",
+    "latest_title": "2인가족 일주일식비 57,420원 마트 장보고 집밥 먹고 오랜만에 삼겹살 먹는 식비 절약 브이로그",
+    "verified_at": "2026-12-27",
+    "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+    "source_queries": [
+     "절약",
+     "생활비 절약",
+     "무지출",
+     "식비 절약"
+    ]
+   },
+   {
+    "rank": 88,
+    "name": "짠테크 10년 - 원룸에서 새아파트까지",
+    "url": "https://www.youtube.com/@user-jjan",
+    "handle": "@user-jjan",
+    "subscribers": 8840,
+    "subs_text": "구독자 8,840명",
+    "videos": 26,
+    "category": "B",
+    "category_name": "절약·생활비·짠테크",
+    "format": "아이 셋 40대 주부의 가계부·고정비 절약·부동산 기록",
+    "latest_title": "외벌이/아이셋/40대부부 ㅡ 34평 신축 [자가]를 두고,  28년차 구축아파트 [월세] 사는 이유. 부동산 하락에도 임장. 집값. 폭락?? 대치동 주말",
+    "verified_at": "2026-12-27",
+    "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+    "source_queries": [
+     "짠테크",
+     "생활비 절약"
+    ]
+   },
+   {
+    "rank": 89,
+    "name": "절약의 정석",
+    "url": "https://www.youtube.com/@%EC%A0%88%EC%95%BD%EC%9D%98%EC%A0%95%EC%84%9D",
+    "handle": "@절약의정석",
+    "subscribers": 8189,
+    "subs_text": "구독자 8,189명",
+    "videos": 423,
+    "category": "B",
+    "category_name": "절약·생활비·짠테크",
+    "format": "카드 캐시백·알뜰폰 등 생활비 절약 이벤트 직접 검증",
+    "latest_title": "카드 캐시백, 최대 104만 원 주는 26년 12월 신용카드 캐시백 이벤트 총정리",
+    "verified_at": "2026-12-27",
+    "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+    "source_queries": [
+     "절약",
+     "생활비 절약",
+     "생활비 절약 꿀팁"
+    ]
+   },
+   {
+    "rank": 90,
+    "name": "건행요리",
+    "url": "https://www.youtube.com/@%EA%B1%B4%ED%96%89%EC%9A%94%EB%A6%AC",
+    "handle": "@건행요리",
+    "subscribers": 7550,
+    "subs_text": "구독자 7,550명",
+    "videos": 739,
+    "category": "E",
+    "category_name": "1인가구·자취·주방",
+    "format": "황금 비율·10단계 공식으로 정리한 자취·혼밥 레시피",
+    "latest_title": "장아찌, 비율만 알면 일 년 내내 아삭하고 든든합니다! 깻잎부터 토마토까지 실패 없는 '10가지 장아찌' 황금 비율 초간결 총정리 🧅✨",
+    "verified_at": "2026-12-27",
+    "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+    "source_queries": [
+     "요리 꿀팁"
+    ]
+   },
+   {
+    "rank": 91,
+    "name": "자취반장",
+    "url": "https://www.youtube.com/@Jachwibanjang",
+    "handle": "@Jachwibanjang",
+    "subscribers": 7000,
+    "subs_text": "구독자 7,000명",
+    "videos": 9,
+    "category": "E",
+    "category_name": "1인가구·자취·주방",
+    "format": "100만 원 5평 원룸 인테리어·자취 브이로그",
+    "latest_title": "100만원으로 초현실 5평 원룸 자취방 인테리어 (자취남 출연)",
+    "verified_at": "2026-12-27",
+    "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+    "source_queries": [
+     "자취"
+    ]
+   },
+   {
+    "rank": 92,
+    "name": "매일매일 살림 꿀팁",
+    "url": "https://www.youtube.com/@%EB%A7%A4%EC%9D%BC%EB%A7%A4%EC%9D%BC%EC%82%B4%EB%A6%BC%EA%BF%80%ED%8C%81",
+    "handle": "@매일매일살림꿀팁",
+    "subscribers": 6150,
+    "subs_text": "구독자 6,150명",
+    "videos": 86,
+    "category": "C",
+    "category_name": "생활꿀팁·노하우",
+    "format": "생선·커피·마늘 등 '절대 이렇게 하지 마세요' 경고형",
+    "latest_title": "생선 구울 때 식용유 대신 '이것' 한 스푼 바르세요! 기름 안 튀고 비린내 싹 사라집니다! 전자레인지 7분 고등어조림 비법까지!",
+    "verified_at": "2026-12-27",
+    "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+    "source_queries": [
+     "살림 꿀팁"
+    ]
+   },
+   {
+    "rank": 93,
+    "name": "꿀팁왕국",
+    "url": "https://www.youtube.com/@%EA%BF%80%ED%8C%81%EC%99%95%EA%B5%AD1",
+    "handle": "@꿀팁왕국1",
+    "subscribers": 6120,
+    "subs_text": "구독자 6,120명",
+    "videos": 185,
+    "category": "C",
+    "category_name": "생활꿀팁·노하우",
+    "format": "코스트코 주간 세일·추천 상품 TOP3 정리",
+    "latest_title": "코스트코 치약 TOP3! 가성비 1등은 따로 있다? #코스트코정보 #costco #코스트코",
+    "verified_at": "2026-12-27",
+    "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+    "source_queries": [
+     "장보기 꿀팁"
+    ]
+   },
+   {
+    "rank": 94,
+    "name": "마트맘",
+    "url": "https://www.youtube.com/@martmom_yukyung",
+    "handle": "@martmom_yukyung",
+    "subscribers": 5760,
+    "subs_text": "구독자 5,760명",
+    "videos": 27,
+    "category": "C",
+    "category_name": "생활꿀팁·노하우",
+    "format": "마트 사장 사모가 알려주는 과일·채소 고르기·장보기",
+    "latest_title": "95년생 마트 사장 와이프는 아침에 뭘할까? #브이로그 #shorts #전업주부",
+    "verified_at": "2026-12-27",
+    "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+    "source_queries": [
+     "장보기 꿀팁"
+    ]
+   },
+   {
+    "rank": 95,
+    "name": "극J워킹맘(일하고,집밥하며,절약까지)",
+    "url": "https://www.youtube.com/@workingmom-J",
+    "handle": "@workingmom-J",
+    "subscribers": 4570,
+    "subs_text": "구독자 4,570명",
+    "videos": 271,
+    "category": "B",
+    "category_name": "절약·생활비·짠테크",
+    "format": "6인가구 워킹맘의 한 달 생활비 100만 원 도전기",
+    "latest_title": "⭐️40대6인가구생활비,한달생활비100만원도전⭐️ 이혼아님, 별거아님, 주말부부아님, 당뇨재검결과, 이게 맞나 싶기도...",
+    "verified_at": "2026-12-27",
+    "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+    "source_queries": [
+     "절약"
+    ]
+   },
+   {
+    "rank": 96,
+    "name": "쪼미",
+    "url": "https://www.youtube.com/@chomi82",
+    "handle": "@chomi82",
+    "subscribers": 4320,
+    "subs_text": "구독자 4,320명",
+    "videos": 289,
+    "category": "B",
+    "category_name": "절약·생활비·짠테크",
+    "format": "40대 워킹맘의 청소·집밥·가계부 현실 살림 기록",
+    "latest_title": "미니멀라이프를 꿈꾸는 40대 워킹맘  | 1년지난 음식털이 |독감주사|생일잔치 | 4인가족 가계부 브이로그",
+    "verified_at": "2026-12-27",
+    "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+    "source_queries": [
+     "가계부 브이로그"
+    ]
+   },
+   {
+    "rank": 97,
+    "name": "오후야 [4인가족 생활비지출 가계부 vlog]",
+    "url": "https://www.youtube.com/@vlog-rj3cm",
+    "handle": "@vlog-rj3cm",
+    "subscribers": 3230,
+    "subs_text": "구독자 3,230명",
+    "videos": 339,
+    "category": "B",
+    "category_name": "절약·생활비·짠테크",
+    "format": "4인가족 생활비 지출 공개 가계부 브이로그",
+    "latest_title": "뮤즈와 피클ai비서로 광고를 만들어보니..결과는? #스킨구하리#ai비서",
+    "verified_at": "2026-12-27",
+    "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+    "source_queries": [
+     "가계부",
+     "가계부 브이로그"
+    ]
+   },
+   {
+    "rank": 98,
+    "name": "똑띠 TTOKTTI",
+    "url": "https://www.youtube.com/@ttoktti4855",
+    "handle": "@ttoktti4855",
+    "subscribers": 3210,
+    "subs_text": "구독자 3,210명",
+    "videos": 83,
+    "category": "B",
+    "category_name": "절약·생활비·짠테크",
+    "format": "냉장고 파먹기·일주일 식비 0원 도전 집밥 브이로그",
+    "latest_title": "#80 냉장고 파먹기 하려다가 제대로 차려 먹었어요🤣 | 이번 주 집밥 브이로그",
+    "verified_at": "2026-12-27",
+    "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+    "source_queries": [
+     "식비 절약"
+    ]
+   },
+   {
+    "rank": 99,
+    "name": "똑마",
+    "url": "https://www.youtube.com/@okmomday",
+    "handle": "@okmomday",
+    "subscribers": 3180,
+    "subs_text": "구독자 3,180명",
+    "videos": 34,
+    "category": "B",
+    "category_name": "절약·생활비·짠테크",
+    "format": "4인가족 식비 절약도 재테크라는 주부의 절약 집밥",
+    "latest_title": "일주일 식비 9만원 짠순이네 누수로 150만원 위기..? | 현실 절약브이로그",
+    "verified_at": "2026-12-27",
+    "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+    "source_queries": [
+     "식비 절약"
+    ]
+   },
+   {
+    "rank": 100,
+    "name": "절약왕 엄마",
+    "url": "https://www.youtube.com/@%EC%A0%88%EC%95%BD%EC%99%95%EC%97%84%EB%A7%88",
+    "handle": "@절약왕엄마",
+    "subscribers": 2630,
+    "subs_text": "구독자 2,630명",
+    "videos": 159,
+    "category": "B",
+    "category_name": "절약·생활비·짠테크",
+    "format": "3인가족 외벌이 육아맘의 절약·식비·잔액 공개 브이로그",
+    "latest_title": "3인가족 외벌이 절약 육아 일상 브이로그/ 주말이 길다 / 잔액공개 / 가족 모두 겨울왕국마라톤 참여 / 주방용품들 구입하기",
+    "verified_at": "2026-12-27",
+    "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+    "source_queries": [
+     "절약"
+    ]
+   }
+  ]
  }
 }
