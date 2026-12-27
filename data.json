@@ -1,6 +1,16 @@
 {
  "shorts": [
   {
+   "id": "u_spoWTBs-Q",
+   "title": "전기장판 접어서 보관했다면…꺼내기 전 3가지만 확인하세요",
+   "kind": "issue",
+   "published": "2026-12-27T14:30:00+09:00",
+   "date": "2026-12-27",
+   "slot": "14:30",
+   "link": "https://youtube.com/shorts/u_spoWTBs-Q",
+   "approx": true
+  },
+  {
    "id": "ZykSD7ndRqk",
    "title": "세탁조에 식초 붓지 마세요…월 1회 300ml면 끝납니다",
    "kind": "issue",
@@ -625,11 +635,11 @@
     "ig": "14:42"
    },
    "yt": {
-    "done": false,
-    "url": null,
-    "title": null,
+    "done": true,
+    "url": "https://youtube.com/shorts/u_spoWTBs-Q",
+    "title": "전기장판 접어서 보관했다면…꺼내기 전 3가지만 확인하세요",
     "ep": null,
-    "id": null
+    "id": "u_spoWTBs-Q"
    },
    "th": {
     "done": false,
@@ -724,11 +734,11 @@
    "date": "2026-12-27",
    "weekday": "일",
    "is_today": true,
-   "yt_done": 2,
+   "yt_done": 3,
    "th_done": 2,
    "ig_done": 2,
    "complete_slots": 2,
-   "missing": 12,
+   "missing": 11,
    "slots": [
     {
      "slot": "07:30",
@@ -793,11 +803,11 @@
       "ig": "14:42"
      },
      "yt": {
-      "done": false,
-      "url": null,
-      "title": null,
+      "done": true,
+      "url": "https://youtube.com/shorts/u_spoWTBs-Q",
+      "title": "전기장판 접어서 보관했다면…꺼내기 전 3가지만 확인하세요",
       "ep": null,
-      "id": null
+      "id": "u_spoWTBs-Q"
      },
      "th": {
       "done": false,
@@ -3928,19 +3938,19 @@
   "source": "사용자 캡처(12-19, ~12/18 집계)"
  },
  "summary": {
-  "shorts_total": 42,
-  "shorts_issue": 22,
+  "shorts_total": 43,
+  "shorts_issue": 23,
   "shorts_coupang": 20,
   "th_total": 75,
   "ig_total": 68,
   "today": "2026-12-27",
-  "today_yt": 2,
+  "today_yt": 3,
   "today_th": 2,
   "today_ig": 2,
   "deals_count": 50,
   "deals_latest": 50,
   "deals_updated": "2026-12-26",
-  "last_published": "2026-12-27T02:14:37+00:00",
+  "last_published": "2026-12-27T14:30:00+09:00",
   "channel": "프리스토리지",
   "channel_url": "https://www.youtube.com/@프리스토리지",
   "threads_url": "https://www.threads.com/@freestorage_kr",
@@ -3948,7 +3958,7 @@
   "deals_url": "https://apthink-cyber.github.io/deals/",
   "partners_id": "AF5328756",
   "target": 150000,
-  "generated_at": "2026-12-27T11:48:17+09:00"
+  "generated_at": "2026-12-27T14:49:09+09:00"
  },
  "benchmark": {
   "title": "살림·절약·생활꿀팁 TOP 100 벤치마킹",
