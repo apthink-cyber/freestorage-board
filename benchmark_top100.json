@@ -1,15 +1,15 @@
 {
  "title": "살림·절약·생활꿀팁 TOP 100 벤치마킹",
  "description": "실제 한국 살림·절약·생활꿀팁·가성비·자취 채널 100곳을 YouTube 채널 검색과 채널 페이지에서 확인해 구독자 순으로 정리하고, 공통 성공 공식과 우리 채널(프리스토리지) 반영 전·후를 비교합니다.",
- "method": "YouTube 채널 검색(살림·청소·수납·정리정돈·절약·짠테크·생활비 절약·생활꿀팁·다이소·쿠팡 꿀템·가성비·자취·1인가구·주방·가계부 등 40여 개 검색어)으로 후보 703곳을 모은 뒤, 카테고리 적합성과 채널 페이지 실측(구독자·영상 수)을 확인한 100곳만 수록했습니다. 구독자·영상 수는 각 채널 페이지의 표시값(2026-12-27 확인)이며 반올림된 표시값 기준입니다. 살림·절약과 무관한 종합뉴스·연예·건강·패션·중고차·부업 유도 채널은 제외했습니다.",
- "verified_at": "2026-12-27",
+ "method": "YouTube 채널 검색(살림·청소·수납·정리정돈·절약·짠테크·생활비 절약·생활꿀팁·다이소·쿠팡 꿀템·가성비·자취·1인가구·주방·가계부 등 40여 개 검색어)으로 후보 703곳을 모은 뒤, 카테고리 적합성과 채널 페이지 실측(구독자·영상 수)을 확인한 100곳만 수록했습니다. 구독자·영상 수는 각 채널 페이지의 표시값(2026-12-28 확인)이며 반올림된 표시값 기준입니다. 살림·절약과 무관한 종합뉴스·연예·건강·패션·중고차·부업 유도 채널은 제외했습니다.",
+ "verified_at": "2026-12-28",
  "totals": {
   "channels": 100,
   "verified": 100,
   "target": 100,
   "subs_ge_200k": 23,
   "subs_ge_100k": 38,
-  "total_subscribers": 20974126
+  "total_subscribers": 20975126
  },
  "categories": [
   {
@@ -175,8 +175,8 @@
    "category_name": "살림·청소·수납",
    "format": "새벽 기상·냉장고 정리·도시락까지 담백한 살림 루틴 브이로그",
    "latest_title": "온 가족 건강 루틴 ✨ 요즘 우리 가족 가방 속 필수템, 테일러 푸룬",
-   "verified_at": "2026-12-27",
-   "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+   "verified_at": "2026-12-28",
+   "source": "YouTube 채널 페이지·Shorts 탭 확인 (2026-12-28)",
    "source_queries": [
     "살림 브이로그",
     "냉장고 정리"
@@ -194,8 +194,8 @@
    "category_name": "살림·청소·수납",
    "format": "정돈된 집·계절 집밥·집꾸미기 일상 브이로그",
    "latest_title": "어른이 되어도 겨울이 설레는 이유 🎄ㅣ딸기 타르트, 크리스마스 장식, 명동 나들이ㅣ일상 VLOG",
-   "verified_at": "2026-12-27",
-   "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+   "verified_at": "2026-12-28",
+   "source": "YouTube 채널 페이지·Shorts 탭 확인 (2026-12-28)",
    "source_queries": [
     "살림 브이로그"
    ]
@@ -211,9 +211,9 @@
    "category": "E",
    "category_name": "1인가구·자취·주방",
    "format": "요리 초보도 따라 하는 초간단 자취 요리 레시피",
-   "latest_title": "별거 안 들어갔는데 진짜 맛있습니다.",
-   "verified_at": "2026-12-27",
-   "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+   "latest_title": "이건 만드는 게 진짜 많이 쌉니다.",
+   "verified_at": "2026-12-28",
+   "source": "YouTube 채널 페이지·Shorts 탭 확인 (2026-12-28)",
    "source_queries": [
     "자취",
     "자취 요리",
@@ -233,8 +233,8 @@
    "category_name": "절약·생활비·짠테크",
    "format": "벌고 쓰고 모으는 돈·절약·절세 정보를 쉽게 정리",
    "latest_title": "지금 바로 할 수 있는 연말정산 148만 원 더 받는 법",
-   "verified_at": "2026-12-27",
-   "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+   "verified_at": "2026-12-28",
+   "source": "YouTube 채널 페이지·Shorts 탭 확인 (2026-12-28)",
    "source_queries": [
     "짠테크"
    ]
@@ -250,9 +250,9 @@
    "category": "E",
    "category_name": "1인가구·자취·주방",
    "format": "1인가구·신혼집을 찾아가 삶과 공간을 담는 집 탐방",
-   "latest_title": "언니 집 갔다가 발견한 꿀템",
-   "verified_at": "2026-12-27",
-   "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+   "latest_title": "절약과 가성비의 집 l 인천 오피스텔 월세",
+   "verified_at": "2026-12-28",
+   "source": "YouTube 채널 페이지·Shorts 탭 확인 (2026-12-28)",
    "source_queries": [
     "자취",
     "자취 꿀팁"
@@ -269,9 +269,9 @@
    "category": "E",
    "category_name": "1인가구·자취·주방",
    "format": "5평 원룸·자취방 꾸미기, 가구·호불호 아이템 리뷰",
-   "latest_title": "이게 그렇게 호불호 갈린다던데…",
-   "verified_at": "2026-12-27",
-   "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+   "latest_title": "가랑이 드라이어? 솔직한 리뷰…",
+   "verified_at": "2026-12-28",
+   "source": "YouTube 채널 페이지·Shorts 탭 확인 (2026-12-28)",
    "source_queries": [
     "원룸"
    ]
@@ -288,8 +288,8 @@
    "category_name": "살림·청소·수납",
    "format": "청소 전문가의 집수리·홈케어 실전 팁(창업 교육 포함)",
    "latest_title": "실패하지 않는 집수리 창업 교육, 디테일 커리큘럼 집수리 교육",
-   "verified_at": "2026-12-27",
-   "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+   "verified_at": "2026-12-28",
+   "source": "YouTube 채널 페이지·Shorts 탭 확인 (2026-12-28)",
    "source_queries": [
     "청소",
     "청소 꿀팁"
@@ -307,8 +307,8 @@
    "category_name": "절약·생활비·짠테크",
    "format": "생활 속 절약·부업 노하우를 수다 형식으로 전하는 절약 채널",
    "latest_title": "(99.99%가 모르는) 27년 NEW 자동 부업! 1번만 ‘이렇게’ 해보세요! 매달 돈이 계속 들어옵니다! (집에서 자동 부수입 만드는 새로운 방법) ft.학력 경력 무관",
-   "verified_at": "2026-12-27",
-   "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+   "verified_at": "2026-12-28",
+   "source": "YouTube 채널 페이지·Shorts 탭 확인 (2026-12-28)",
    "source_queries": [
     "절약"
    ]
@@ -324,9 +324,9 @@
    "category": "C",
    "category_name": "생활꿀팁·노하우",
    "format": "'평생 써먹는' 주방·청소·생활 꿀팁 묶음형",
-   "latest_title": "알아두면 평생 써먹는 주방 꿀팁 5가지 #살림팁 #꿀팁 #생활꿀팁",
-   "verified_at": "2026-12-27",
-   "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+   "latest_title": "알아두면 평생 써먹는 생활 꿀팁 10가지 #재활용 #살림팁 #생활꿀팁",
+   "verified_at": "2026-12-28",
+   "source": "YouTube 채널 페이지·Shorts 탭 확인 (2026-12-28)",
    "source_queries": [
     "살림 꿀팁",
     "생활꿀팁",
@@ -346,8 +346,8 @@
    "category_name": "살림·청소·수납",
    "format": "tvN '신박한정리' 전문가의 정리수납·공간 솔루션",
    "latest_title": "정리수납함 이렇게 구매해야 합니다 #정리왕",
-   "verified_at": "2026-12-27",
-   "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+   "verified_at": "2026-12-28",
+   "source": "YouTube 채널 페이지·Shorts 탭 확인 (2026-12-28)",
    "source_queries": [
     "정리정돈",
     "옷정리"
@@ -365,8 +365,8 @@
    "category_name": "살림·청소·수납",
    "format": "주부 살림 노하우·침구·식물·부부여행 일상 브이로그",
    "latest_title": "​집을 호텔로 만들어주는 보송보송 침구 세팅 | 인생베개 & 호텔이불 추천ㅣ이불 공동구매",
-   "verified_at": "2026-12-27",
-   "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+   "verified_at": "2026-12-28",
+   "source": "YouTube 채널 페이지·Shorts 탭 확인 (2026-12-28)",
    "source_queries": [
     "살림 브이로그"
    ]
@@ -378,13 +378,13 @@
    "handle": "@dada_salrim",
    "subscribers": 363000,
    "subs_text": "구독자 36.3만명",
-   "videos": 354,
+   "videos": 355,
    "category": "D",
    "category_name": "가성비·다이소·쿠팡템",
    "format": "쿠팡템 중심 살림 리필·최저가 공구·집안 루틴",
-   "latest_title": "육퇴 후 남편의 욕실 마감 루틴🫧✨",
-   "verified_at": "2026-12-27",
-   "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+   "latest_title": "27년 가격 인상 전 최저가 공구 open🌟구매인증 이곳에 ! 디어커스 욕실템 연말특집 총집합",
+   "verified_at": "2026-12-28",
+   "source": "YouTube 채널 페이지·Shorts 탭 확인 (2026-12-28)",
    "source_queries": [
     "살림"
    ]
@@ -401,8 +401,8 @@
    "category_name": "살림·청소·수납",
    "format": "평범한 엄마의 집밥 루틴·냉장고 채우기·정리수납",
    "latest_title": "🍚 살림이 쉬워지는 집밥 루틴 🛒 | 집밥에 진심인 주부의 채우는 날, 코스트코 장보기와 갈비탕·약밥·누룽지 삼계탕",
-   "verified_at": "2026-12-27",
-   "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+   "verified_at": "2026-12-28",
+   "source": "YouTube 채널 페이지·Shorts 탭 확인 (2026-12-28)",
    "source_queries": [
     "살림 브이로그"
    ]
@@ -419,8 +419,8 @@
    "category_name": "살림·청소·수납",
    "format": "정리 컨설턴트의 공간 정리 진단·사례 강의형",
    "latest_title": "싸다고 쟁여둔 집, 1년 뒤 벌어진 일",
-   "verified_at": "2026-12-27",
-   "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+   "verified_at": "2026-12-28",
+   "source": "YouTube 채널 페이지·Shorts 탭 확인 (2026-12-28)",
    "source_queries": [
     "수납",
     "옷정리"
@@ -438,8 +438,8 @@
    "category_name": "살림·청소·수납",
    "format": "소박한 일상 속 DIY 살림·집꾸미기·요리 기록",
    "latest_title": "한 해의 끝에서, 마음을 전하는 방법/ 소중한 사람들을 위한 연말 선물 추천템/ ft. 포이티 플라워티북",
-   "verified_at": "2026-12-27",
-   "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+   "verified_at": "2026-12-28",
+   "source": "YouTube 채널 페이지·Shorts 탭 확인 (2026-12-28)",
    "source_queries": [
     "살림 브이로그"
    ]
@@ -456,8 +456,8 @@
    "category_name": "살림·청소·수납",
    "format": "살림템·다이소·계절 꿀템을 기록하는 살림 루틴형 쇼츠",
    "latest_title": "써보고 광명 찾은 겨울 필수 꿀템 진짜 없으면 후회합니다. #살림템 #겨울템 #살림꿀팁",
-   "verified_at": "2026-12-27",
-   "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+   "verified_at": "2026-12-28",
+   "source": "YouTube 채널 페이지·Shorts 탭 확인 (2026-12-28)",
    "source_queries": [
     "다이소 추천"
    ]
@@ -467,15 +467,15 @@
    "name": "라온살림Laon_salrim",
    "url": "https://www.youtube.com/@Laon_salrim",
    "handle": "@Laon_salrim",
-   "subscribers": 267000,
-   "subs_text": "구독자 26.7만명",
+   "subscribers": 268000,
+   "subs_text": "구독자 26.8만명",
    "videos": 513,
    "category": "E",
    "category_name": "1인가구·자취·주방",
    "format": "가정식 집밥·주방용품 사용법·제철 식재료 공구",
    "latest_title": "🍳주물 프라이팬 사용방법과 세척방법 이것만 기억하세요!📌 쉽게 만드는 오믈렛과 달걀 볶음밥🥚닭볶음탕,치즈 무채전,급식 계란찜",
-   "verified_at": "2026-12-27",
-   "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+   "verified_at": "2026-12-28",
+   "source": "YouTube 채널 페이지·Shorts 탭 확인 (2026-12-28)",
    "source_queries": [
     "살림"
    ]
@@ -492,8 +492,8 @@
    "category_name": "1인가구·자취·주방",
    "format": "엄마의 간단 밥도둑 레시피·솥밥·나물 비법",
    "latest_title": "찬밥 그냥 드시지 마세요✅반찬 없이 한 그릇으로 끝내는 솥밥 4가지👍버섯솥밥, 소고기무솥밥, 콩나물밥, 굴솥밥",
-   "verified_at": "2026-12-27",
-   "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+   "verified_at": "2026-12-28",
+   "source": "YouTube 채널 페이지·Shorts 탭 확인 (2026-12-28)",
    "source_queries": [
     "요리 꿀팁"
    ]
@@ -510,8 +510,8 @@
    "category_name": "살림·청소·수납",
    "format": "인테리어 아이디어·캠핑 요리·살림 노하우 브이로그",
    "latest_title": "작은 텐트와 아늑한 숲 속, 따뜻한 캠핑요리 |  감바스, 샤브샤브 해먹는 힐링 브이로그",
-   "verified_at": "2026-12-27",
-   "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+   "verified_at": "2026-12-28",
+   "source": "YouTube 채널 페이지·Shorts 탭 확인 (2026-12-28)",
    "source_queries": [
     "살림 브이로그"
    ]
@@ -528,8 +528,8 @@
    "category_name": "생활꿀팁·노하우",
    "format": "요리·주방 중심의 짧은 꿀팁과 레시피",
    "latest_title": "레스토랑에서 매일 품절되는 역대급 계란밥 & 고기소스 꿀팁✨",
-   "verified_at": "2026-12-27",
-   "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+   "verified_at": "2026-12-28",
+   "source": "YouTube 채널 페이지·Shorts 탭 확인 (2026-12-28)",
    "source_queries": [
     "요리 꿀팁"
    ]
