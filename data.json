@@ -1,6 +1,17 @@
 {
  "shorts": [
   {
+   "id": "ZykSD7ndRqk",
+   "title": "세탁조에 식초 붓지 마세요…월 1회 300ml면 끝납니다",
+   "kind": "issue",
+   "published": "2026-12-27T02:14:37+00:00",
+   "date": "2026-12-27",
+   "slot": "14:30",
+   "link": "https://www.youtube.com/shorts/ZykSD7ndRqk",
+   "threads_url": "https://www.threads.com/@freestorage_kr/post/Dhb1lWcE9O5",
+   "threads_reply_url": "https://www.threads.com/@freestorage_kr/post/Dhb1q8ok4dB"
+  },
+  {
    "id": "vMEGhfR3Hs4",
    "title": "배달비 3천 원 붙으면 10명 중 7명 '주문 반토막'…수수료 상한제 멈춘 진짜 이유",
    "kind": "issue",
@@ -184,10 +195,11 @@
    "id": "nvkCNS-u9KU",
    "title": "AI로 돈 번 대만, 전 국민에 40만원 쏜 진짜 이유",
    "kind": "issue",
-   "published": "2026-12-24T11:11:40+00:00",
+   "published": "2026-12-24T20:00:00+09:00",
    "date": "2026-12-24",
    "slot": "20:00",
-   "link": "https://www.youtube.com/shorts/nvkCNS-u9KU",
+   "link": "https://youtube.com/shorts/nvkCNS-u9KU",
+   "approx": true,
    "threads_url": "https://www.threads.com/@freestorage_kr/post/DhVFA5AExMw",
    "threads_reply_url": "https://www.threads.com/@freestorage_kr/post/DhVFIiVE_JX",
    "instagram_url": "https://www.instagram.com/reel/DhVFDhcBLWJ/"
@@ -609,15 +621,15 @@
     "ig": "14:42"
    },
    "yt": {
-    "done": false,
-    "url": null,
-    "title": null,
+    "done": true,
+    "url": "https://www.youtube.com/shorts/ZykSD7ndRqk",
+    "title": "세탁조에 식초 붓지 마세요…월 1회 300ml면 끝납니다",
     "ep": null,
-    "id": null
+    "id": "ZykSD7ndRqk"
    },
    "th": {
-    "done": false,
-    "url": null
+    "done": true,
+    "url": "https://www.threads.com/@freestorage_kr/post/Dhb1lWcE9O5"
    },
    "ig": {
     "done": false,
@@ -705,11 +717,11 @@
    "date": "2026-12-27",
    "weekday": "일",
    "is_today": true,
-   "yt_done": 1,
-   "th_done": 1,
+   "yt_done": 2,
+   "th_done": 2,
    "ig_done": 1,
    "complete_slots": 1,
-   "missing": 15,
+   "missing": 13,
    "slots": [
     {
      "slot": "07:30",
@@ -771,15 +783,15 @@
       "ig": "14:42"
      },
      "yt": {
-      "done": false,
-      "url": null,
-      "title": null,
+      "done": true,
+      "url": "https://www.youtube.com/shorts/ZykSD7ndRqk",
+      "title": "세탁조에 식초 붓지 마세요…월 1회 300ml면 끝납니다",
       "ep": null,
-      "id": null
+      "id": "ZykSD7ndRqk"
      },
      "th": {
-      "done": false,
-      "url": null
+      "done": true,
+      "url": "https://www.threads.com/@freestorage_kr/post/Dhb1lWcE9O5"
      },
      "ig": {
       "done": false,
@@ -1308,7 +1320,7 @@
      },
      "yt": {
       "done": true,
-      "url": "https://www.youtube.com/shorts/nvkCNS-u9KU",
+      "url": "https://youtube.com/shorts/nvkCNS-u9KU",
       "title": "AI로 돈 번 대만, 전 국민에 40만원 쏜 진짜 이유",
       "ep": null,
       "id": "nvkCNS-u9KU"
@@ -3806,19 +3818,19 @@
   "source": "사용자 캡처(12-19, ~12/18 집계)"
  },
  "summary": {
-  "shorts_total": 41,
-  "shorts_issue": 21,
+  "shorts_total": 42,
+  "shorts_issue": 22,
   "shorts_coupang": 20,
-  "th_total": 74,
+  "th_total": 75,
   "ig_total": 67,
   "today": "2026-12-27",
-  "today_yt": 1,
-  "today_th": 1,
+  "today_yt": 2,
+  "today_th": 2,
   "today_ig": 1,
   "deals_count": 50,
   "deals_latest": 50,
   "deals_updated": "2026-12-26",
-  "last_published": "2026-12-26T22:44:03+00:00",
+  "last_published": "2026-12-27T02:14:37+00:00",
   "channel": "프리스토리지",
   "channel_url": "https://www.youtube.com/@프리스토리지",
   "threads_url": "https://www.threads.com/@freestorage_kr",
@@ -3826,7 +3838,7 @@
   "deals_url": "https://apthink-cyber.github.io/deals/",
   "partners_id": "AF5328756",
   "target": 150000,
-  "generated_at": "2026-12-27T10:43:18+09:00"
+  "generated_at": "2026-12-27T11:21:01+09:00"
  },
  "benchmark": {
   "title": "살림·절약·생활꿀팁 TOP 100 벤치마킹",
