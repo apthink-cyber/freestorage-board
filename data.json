@@ -1,6 +1,15 @@
 {
  "shorts": [
   {
+   "id": "mEaiDl1E4ME",
+   "title": "감자·양파·토마토, 냉장고에 넣지 마세요…1인가구 12.2%가 버리는 이유",
+   "kind": "issue",
+   "published": "2026-12-27T13:18:30+00:00",
+   "date": "2026-12-27",
+   "slot": "22:00",
+   "link": "https://www.youtube.com/shorts/mEaiDl1E4ME"
+  },
+  {
    "id": "kg_3W6yaLuU",
    "title": "정가 25,000원 코멧 후라이팬, 오늘 12,790원… 단점은 '인덕션 사용 불가'",
    "kind": "coupang",
@@ -180,14 +189,15 @@
   },
   {
    "id": "tkVAy4pxeqo",
-   "title": "정품 장당 8,043원 더스트백이 호환 10매 10,900원, 단점은 '종이판 확인'",
+   "title": "로보락 S7 Plus / S7 MaxV Plus 호환 더스트백 10매",
    "kind": "coupang",
-   "published": "2026-12-25T05:46:34+00:00",
+   "published": "2026-12-25T14:44:00+09:00",
    "date": "2026-12-25",
    "slot": "17:30",
-   "link": "https://www.youtube.com/shorts/tkVAy4pxeqo",
+   "link": "https://youtube.com/shorts/tkVAy4pxeqo",
    "ep": "46",
    "product": "로보락 S7 Plus / S7 MaxV Plus 호환 더스트백 10매",
+   "approx": true,
    "threads_url": "https://www.threads.com/@freestorage_kr/post/DhXEC_Xk3NA",
    "threads_reply_url": "https://www.threads.com/@freestorage_kr/post/DhXEHEKE8k7",
    "instagram_url": "https://www.instagram.com/reel/DhXEcR4B-8F/"
@@ -731,11 +741,11 @@
     "ig": "22:12"
    },
    "yt": {
-    "done": false,
-    "url": null,
-    "title": null,
+    "done": true,
+    "url": "https://www.youtube.com/shorts/mEaiDl1E4ME",
+    "title": "감자·양파·토마토, 냉장고에 넣지 마세요…1인가구 12.2%가 버리는 이유",
     "ep": null,
-    "id": null
+    "id": "mEaiDl1E4ME"
    },
    "th": {
     "done": false,
@@ -752,11 +762,11 @@
    "date": "2026-12-27",
    "weekday": "일",
    "is_today": true,
-   "yt_done": 5,
+   "yt_done": 6,
    "th_done": 5,
    "ig_done": 5,
    "complete_slots": 5,
-   "missing": 3,
+   "missing": 2,
    "slots": [
     {
      "slot": "07:30",
@@ -899,11 +909,11 @@
       "ig": "22:12"
      },
      "yt": {
-      "done": false,
-      "url": null,
-      "title": null,
+      "done": true,
+      "url": "https://www.youtube.com/shorts/mEaiDl1E4ME",
+      "title": "감자·양파·토마토, 냉장고에 넣지 마세요…1인가구 12.2%가 버리는 이유",
       "ep": null,
-      "id": null
+      "id": "mEaiDl1E4ME"
      },
      "th": {
       "done": false,
@@ -1184,8 +1194,8 @@
      },
      "yt": {
       "done": true,
-      "url": "https://www.youtube.com/shorts/tkVAy4pxeqo",
-      "title": "정품 장당 8,043원 더스트백이 호환 10매 10,900원, 단점은 '종이판 확인'",
+      "url": "https://youtube.com/shorts/tkVAy4pxeqo",
+      "title": "로보락 S7 Plus / S7 MaxV Plus 호환 더스트백 10매",
       "ep": "46",
       "id": "tkVAy4pxeqo"
      },
@@ -3969,19 +3979,19 @@
   "source": "사용자 캡처(12-19, ~12/18 집계)"
  },
  "summary": {
-  "shorts_total": 44,
-  "shorts_issue": 23,
+  "shorts_total": 45,
+  "shorts_issue": 24,
   "shorts_coupang": 21,
   "th_total": 78,
   "ig_total": 71,
   "today": "2026-12-27",
-  "today_yt": 5,
+  "today_yt": 6,
   "today_th": 5,
   "today_ig": 5,
   "deals_count": 51,
   "deals_latest": 51,
   "deals_updated": "2026-12-27",
-  "last_published": "2026-12-27T11:31:23+00:00",
+  "last_published": "2026-12-27T13:18:30+00:00",
   "channel": "프리스토리지",
   "channel_url": "https://www.youtube.com/@프리스토리지",
   "threads_url": "https://www.threads.com/@freestorage_kr",
@@ -3989,7 +3999,7 @@
   "deals_url": "https://apthink-cyber.github.io/deals/",
   "partners_id": "AF5328756",
   "target": 150000,
-  "generated_at": "2026-12-27T20:45:47+09:00"
+  "generated_at": "2026-12-27T22:22:15+09:00"
  },
  "benchmark": {
   "title": "살림·절약·생활꿀팁 TOP 100 벤치마킹",
