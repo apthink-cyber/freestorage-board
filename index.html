@@ -2561,7 +2561,7 @@
       var isTH = state.benchCh === "threads";
       kpis.innerHTML =
         kpiBox("수집·검증 계정", String(total), "곳", (isTH ? "목표 100곳 중 활동 확인 " + total + "곳" : "목표 100곳 · 공개 프로필 확인")) +
-        kpiBox(isTH ? "1만 팔로워+" : "10만 팔로워+", String(isTH ? g10k : g100k), "곳", isTH ? ("5만+ " + g50k + "곳 · 10만+ " + g100k + "곳") : ("50만+ " + g50k + "곳 · 1만+ " + g10k + "곳")) +
+        kpiBox(isTH ? "1만 팔로워+" : "10만 팔로워+", String(isTH ? g10k : g100k), "곳", isTH ? ("5만+ " + g50k + "곳 · 10만+ " + g100k + "곳") : ("5만+ " + g50k + "곳 · 1만+ " + g10k + "곳")) +
         kpiBox("총 팔로워 합", nf.format(Math.round(totalSubs / 10000)), "만", "단순 합계 기준") +
         kpiBox("검증일", esc(b.verified_at || ""), "", isTH ? "Threads 프로필·최신 게시물" : "인스타그램 프로필");
     }
