@@ -1,14 +1,23 @@
 {
  "shorts": [
   {
+   "id": "iVcF6xZaRQA",
+   "title": "겨울 창문 물방울, 그냥 두지 마세요…곰팡이 막는 48시간·습도 50%",
+   "kind": "issue",
+   "published": "2026-12-28T02:21:03+00:00",
+   "date": "2026-12-28",
+   "slot": "11:00",
+   "link": "https://www.youtube.com/shorts/iVcF6xZaRQA",
+   "instagram_url": "https://www.instagram.com/reel/DhebBYQy2MT/"
+  },
+  {
    "id": "Um3MPjZCEss",
    "title": "외출할 때 보일러 끄지 마세요…한 달 36,101원 아끼는 법",
    "kind": "issue",
-   "published": "2026-12-28T07:30:00+09:00",
+   "published": "2026-12-27T22:49:58+00:00",
    "date": "2026-12-28",
    "slot": "07:30",
-   "link": "https://youtube.com/shorts/Um3MPjZCEss",
-   "approx": true,
+   "link": "https://www.youtube.com/shorts/Um3MPjZCEss",
    "threads_url": "https://www.threads.com/@freestorage_kr/post/DheC2tyk5rl",
    "threads_reply_url": "https://www.threads.com/@freestorage_kr/post/DheC8ifk7o0",
    "instagram_url": "https://www.instagram.com/reel/DheDNZEBFXF/"
@@ -178,27 +187,16 @@
    "instagram_url": "https://www.instagram.com/reel/DhY4tJGur1_/"
   },
   {
-   "id": "2UuvF9_Z15w",
-   "title": "아직도 직접 검색하고 정리하세요? 일 대신 해주는 AI 비서 '피클', 초대 링크로 시작하면 둘 다 초기화 티켓",
-   "kind": "issue",
-   "published": "2026-12-25T06:55:02+00:00",
-   "date": "2026-12-25",
-   "slot": "14:30",
-   "link": "https://www.youtube.com/shorts/2UuvF9_Z15w",
-   "threads_url": "https://www.threads.com/@freestorage_kr/post/DhXDNiBk7ua",
-   "threads_reply_url": "https://www.threads.com/@freestorage_kr/post/DhXDUsCE1Z5",
-   "instagram_url": "https://www.instagram.com/reel/DhXEp26AoPq/"
-  },
-  {
    "id": "LQXzwXbbX8Q",
-   "title": "정품 76,150원 로보락 소모품 키트, 호환 풀세트는 13,610원… 단점은 '브러쉬 끝 마감'",
+   "title": "멋진공간 로보락 S7 / S7 Plus 호환 소모품 4종 세트 (헤파필터 2개)",
    "kind": "coupang",
-   "published": "2026-12-25T05:59:49+00:00",
+   "published": "2026-12-25T14:59:00+09:00",
    "date": "2026-12-25",
    "slot": "22:30",
-   "link": "https://www.youtube.com/shorts/LQXzwXbbX8Q",
+   "link": "https://youtube.com/shorts/LQXzwXbbX8Q",
    "ep": "47",
    "product": "멋진공간 로보락 S7 / S7 Plus 호환 소모품 4종 세트 (헤파필터 2개)",
+   "approx": true,
    "threads_url": "https://www.threads.com/@freestorage_kr/post/DhXFiRNEx8I",
    "threads_reply_url": "https://www.threads.com/@freestorage_kr/post/DhXFm-NE2ga",
    "instagram_url": "https://www.instagram.com/reel/DhXF-w-Bpva/"
@@ -547,7 +545,7 @@
    },
    "yt": {
     "done": true,
-    "url": "https://youtube.com/shorts/Um3MPjZCEss",
+    "url": "https://www.youtube.com/shorts/Um3MPjZCEss",
     "title": "외출할 때 보일러 끄지 마세요…한 달 36,101원 아끼는 법",
     "ep": null,
     "id": "Um3MPjZCEss"
@@ -572,19 +570,19 @@
     "ig": "11:12"
    },
    "yt": {
-    "done": false,
-    "url": null,
-    "title": null,
+    "done": true,
+    "url": "https://www.youtube.com/shorts/iVcF6xZaRQA",
+    "title": "겨울 창문 물방울, 그냥 두지 마세요…곰팡이 막는 48시간·습도 50%",
     "ep": null,
-    "id": null
+    "id": "iVcF6xZaRQA"
    },
    "th": {
     "done": false,
     "url": null
    },
    "ig": {
-    "done": false,
-    "url": null
+    "done": true,
+    "url": "https://www.instagram.com/reel/DhebBYQy2MT/"
    }
   },
   {
@@ -697,11 +695,11 @@
    "date": "2026-12-28",
    "weekday": "월",
    "is_today": true,
-   "yt_done": 1,
+   "yt_done": 2,
    "th_done": 1,
-   "ig_done": 1,
+   "ig_done": 2,
    "complete_slots": 1,
-   "missing": 15,
+   "missing": 13,
    "slots": [
     {
      "slot": "07:30",
@@ -715,7 +713,7 @@
      },
      "yt": {
       "done": true,
-      "url": "https://youtube.com/shorts/Um3MPjZCEss",
+      "url": "https://www.youtube.com/shorts/Um3MPjZCEss",
       "title": "외출할 때 보일러 끄지 마세요…한 달 36,101원 아끼는 법",
       "ep": null,
       "id": "Um3MPjZCEss"
@@ -740,19 +738,19 @@
       "ig": "11:12"
      },
      "yt": {
-      "done": false,
-      "url": null,
-      "title": null,
+      "done": true,
+      "url": "https://www.youtube.com/shorts/iVcF6xZaRQA",
+      "title": "겨울 창문 물방울, 그냥 두지 마세요…곰팡이 막는 48시간·습도 50%",
       "ep": null,
-      "id": null
+      "id": "iVcF6xZaRQA"
      },
      "th": {
       "done": false,
       "url": null
      },
      "ig": {
-      "done": false,
-      "url": null
+      "done": true,
+      "url": "https://www.instagram.com/reel/DhebBYQy2MT/"
      }
     },
     {
@@ -1271,10 +1269,10 @@
      },
      "yt": {
       "done": true,
-      "url": "https://www.youtube.com/shorts/2UuvF9_Z15w",
-      "title": "아직도 직접 검색하고 정리하세요? 일 대신 해주는 AI 비서 '피클', 초대 링크로 시작하면 둘 다 초기화 티켓",
+      "url": "https://youtube.com/shorts/srpOFlt2-DY",
+      "title": "147대 1 뚫고 합격했는데…출근 나흘 앞 '안 갑니다' 통보한 이유",
       "ep": null,
-      "id": "2UuvF9_Z15w"
+      "id": "srpOFlt2-DY"
      },
      "th": {
       "done": true,
@@ -1349,8 +1347,8 @@
      },
      "yt": {
       "done": true,
-      "url": "https://www.youtube.com/shorts/LQXzwXbbX8Q",
-      "title": "정품 76,150원 로보락 소모품 키트, 호환 풀세트는 13,610원… 단점은 '브러쉬 끝 마감'",
+      "url": "https://youtube.com/shorts/LQXzwXbbX8Q",
+      "title": "멋진공간 로보락 S7 / S7 Plus 호환 소모품 4종 세트 (헤파필터 2개)",
       "ep": "47",
       "id": "LQXzwXbbX8Q"
      },
@@ -4086,15 +4084,15 @@
   "shorts_issue": 22,
   "shorts_coupang": 18,
   "th_total": 80,
-  "ig_total": 73,
+  "ig_total": 74,
   "today": "2026-12-28",
-  "today_yt": 1,
+  "today_yt": 2,
   "today_th": 1,
-  "today_ig": 1,
+  "today_ig": 2,
   "deals_count": 51,
   "deals_latest": 51,
   "deals_updated": "2026-12-27",
-  "last_published": "2026-12-28T07:30:00+09:00",
+  "last_published": "2026-12-28T02:21:03+00:00",
   "channel": "프리스토리지",
   "channel_url": "https://www.youtube.com/@프리스토리지",
   "threads_url": "https://www.threads.com/@freestorage_kr",
@@ -4102,7 +4100,7 @@
   "deals_url": "https://apthink-cyber.github.io/deals/",
   "partners_id": "AF5328756",
   "target": 150000,
-  "generated_at": "2026-12-28T08:01:21+09:00"
+  "generated_at": "2026-12-28T11:25:44+09:00"
  },
  "benchmark": {
   "title": "살림·절약·생활꿀팁 TOP 100 벤치마킹",
