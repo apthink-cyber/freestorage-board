@@ -1,15 +1,15 @@
 {
  "title": "살림·절약·생활꿀팁 TOP 100 벤치마킹",
  "description": "실제 한국 살림·절약·생활꿀팁·가성비·자취 채널 100곳을 YouTube 채널 검색과 채널 페이지에서 확인해 구독자 순으로 정리하고, 공통 성공 공식과 우리 채널(프리스토리지) 반영 전·후를 비교합니다.",
- "method": "YouTube 채널 검색(살림·청소·수납·정리정돈·절약·짠테크·생활비 절약·생활꿀팁·다이소·쿠팡 꿀템·가성비·자취·1인가구·주방·가계부 등 40여 개 검색어)으로 후보 703곳을 모은 뒤, 카테고리 적합성과 채널 페이지 실측(구독자·영상 수)을 확인한 100곳만 수록했습니다. 구독자·영상 수는 각 채널 페이지의 표시값(2026-12-28 확인)이며 반올림된 표시값 기준입니다. 살림·절약과 무관한 종합뉴스·연예·건강·패션·중고차·부업 유도 채널은 제외했습니다.",
- "verified_at": "2026-12-28",
+ "method": "YouTube 채널 검색(살림·청소·수납·정리정돈·절약·짠테크·생활비 절약·생활꿀팁·다이소·쿠팡 꿀템·가성비·자취·1인가구·주방·가계부 등 40여 개 검색어)으로 후보 703곳을 모은 뒤, 카테고리 적합성과 채널 페이지 실측(구독자·영상 수)을 확인한 100곳만 수록했습니다. 구독자·영상 수는 각 채널 페이지의 표시값(2026-12-29 확인)이며 반올림된 표시값 기준입니다. 살림·절약과 무관한 종합뉴스·연예·건강·패션·중고차·부업 유도 채널은 제외했습니다.",
+ "verified_at": "2026-12-29",
  "totals": {
   "channels": 100,
   "verified": 100,
   "target": 100,
   "subs_ge_200k": 23,
   "subs_ge_100k": 38,
-  "total_subscribers": 20975126
+  "total_subscribers": 20977126
  },
  "categories": [
   {
@@ -43,7 +43,8 @@
   "최근 영상 제목은 숫자(금액·시간·기간), 금기 경고('~하지 마세요'), 타깃('자취생·1인가구·4인가족') 중 하나로 시작하는 경우가 압도적이고, '이것/여기'로 궁금증을 남깁니다.",
   "다이소·코스트코·이마트·알리 등 '구매처 + 가격/기간 한정'을 붙인 제품 영상과 TOP3·BEST3 묶음 포맷이 반복적으로 나옵니다.",
   "리뷰형 채널은 장점만 말하지 않고 '솔직 단점 1개·호불호·소신발언'을 먼저 꺼내는 팩트체크 톤으로 신뢰를 만듭니다.",
-  "가계부·절약 브이로그는 '한 달 100만 원', '일주일 식비 5.7만 원', '6년 2억'처럼 본인 실제 숫자를 공개하는 시리즈형이 강합니다."
+  "가계부·절약 브이로그는 '한 달 100만 원', '일주일 식비 5.7만 원', '6년 2억'처럼 본인 실제 숫자를 공개하는 시리즈형이 강합니다.",
+  "2026-12-29 순환 갱신(21~40위): Shorts 최고 조회는 ‘OO의 진실·비밀 ㄷㄷ’형이 압도합니다 — “콘센트의 진실ㄷㄷ”(368만회)·“마트에서 위험한 것들ㄷㄷ”(223만회)·“교통카드 찍기 전에 이거 놓치지마세요”(191만회, 이상 꿀팁주부백살림), “아빠가 청소에 미치면 생기는 일”(358만회, appasallim_official), “친구놈이 아끼는 키보드를 목공풀로 청소해봤습니다!”(196만회, 자취리뷰). 금기형(~하지 마세요: “평생 칼 갈지 마세요!🔪”, “비데 설치비 내지 마세요!”)과 다이소·코스트코 리스트(BEST3·4가지)도 반복됩니다."
  ],
  "success_formulas": [
   {
@@ -541,13 +542,13 @@
    "handle": "@hejdoo",
    "subscribers": 234000,
    "subs_text": "구독자 23.4만명",
-   "videos": 346,
+   "videos": 347,
    "category": "A",
    "category_name": "살림·청소·수납",
    "format": "미니멀 살림·'살림템 사지 마세요' 식 소비 점검형",
-   "latest_title": "새해엔 살림템 사지 마세요! 👀🌿",
-   "verified_at": "2026-12-27",
-   "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+   "latest_title": "평생 칼 갈지 마세요!🔪",
+   "verified_at": "2026-12-29",
+   "source": "YouTube 채널 페이지·Shorts 탭 확인 (2026-12-29)",
    "source_queries": [
     "다이소 꿀템"
    ]
@@ -564,8 +565,8 @@
    "category_name": "1인가구·자취·주방",
    "format": "40년 경력 할매의 국물·밑간·도매가 요리 비법",
    "latest_title": "밑간 하나로 달라지는 국물의 품격 [40년 할매 비법]",
-   "verified_at": "2026-12-27",
-   "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+   "verified_at": "2026-12-29",
+   "source": "YouTube 채널 페이지·Shorts 탭 확인 (2026-12-29)",
    "source_queries": [
     "요리 꿀팁"
    ]
@@ -577,13 +578,13 @@
    "handle": "@생활속꿀팁",
    "subscribers": 215000,
    "subs_text": "구독자 21.5만명",
-   "videos": 644,
+   "videos": 646,
    "category": "C",
    "category_name": "생활꿀팁·노하우",
    "format": "생활 불편 해결·다이소 제품 비교·돈 아끼는 실속 정보",
-   "latest_title": "냉장고에서 귀뚜라미 소리가 난다면? 해결방법!",
-   "verified_at": "2026-12-27",
-   "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+   "latest_title": "샤워기 물 샐 때, 호스부터 확인하세요 | 샤워기 호스 교체 방법",
+   "verified_at": "2026-12-29",
+   "source": "YouTube 채널 페이지·Shorts 탭 확인 (2026-12-29)",
    "source_queries": [
     "주방 꿀팁"
    ]
@@ -600,8 +601,8 @@
    "category_name": "살림·청소·수납",
    "format": "직장인 퇴근 후 가성비 주방템·식비 절약 레시피",
    "latest_title": "50만원은 부담돼서 찾은 가성비 선반🩶",
-   "verified_at": "2026-12-27",
-   "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+   "verified_at": "2026-12-29",
+   "source": "YouTube 채널 페이지·Shorts 탭 확인 (2026-12-29)",
    "source_queries": [
     "살림"
    ]
@@ -618,8 +619,8 @@
    "category_name": "생활꿀팁·노하우",
    "format": "평소 궁금했던 생활 상식·꿀팁을 '비밀' 시리즈로",
    "latest_title": "일본의 자부심 박살 낸 명란ㄷㄷ",
-   "verified_at": "2026-12-27",
-   "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+   "verified_at": "2026-12-29",
+   "source": "YouTube 채널 페이지·Shorts 탭 확인 (2026-12-29)",
    "source_queries": [
     "살림 꿀팁"
    ]
@@ -636,8 +637,8 @@
    "category_name": "살림·청소·수납",
    "format": "삼성전자 퇴사 아빠의 실용 살림·집 정리·육아 일상",
    "latest_title": "충전선 꼴 보기 싫어서 바꿨어요",
-   "verified_at": "2026-12-27",
-   "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+   "verified_at": "2026-12-29",
+   "source": "YouTube 채널 페이지·Shorts 탭 확인 (2026-12-29)",
    "source_queries": [
     "살림"
    ]
@@ -647,15 +648,15 @@
    "name": "자취리뷰",
    "url": "https://www.youtube.com/@%EC%9E%90%EC%B7%A8%EB%A6%AC%EB%B7%B0",
    "handle": "@자취리뷰",
-   "subscribers": 154000,
-   "subs_text": "구독자 15.4만명",
+   "subscribers": 155000,
+   "subs_text": "구독자 15.5만명",
    "videos": 246,
    "category": "E",
    "category_name": "1인가구·자취·주방",
    "format": "두 남자의 자취 라이프·제품·기능 리뷰",
    "latest_title": "한국에도 지하돌이 있다구요??? #지하돌",
-   "verified_at": "2026-12-27",
-   "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+   "verified_at": "2026-12-29",
+   "source": "YouTube 채널 페이지·Shorts 탭 확인 (2026-12-29)",
    "source_queries": [
     "자취",
     "자취 요리"
@@ -666,15 +667,15 @@
    "name": "살림맨",
    "url": "https://www.youtube.com/@%EC%82%B4%EB%A6%BC%EB%A7%A8",
    "handle": "@살림맨",
-   "subscribers": 143000,
-   "subs_text": "구독자 14.3만명",
-   "videos": 665,
+   "subscribers": 144000,
+   "subs_text": "구독자 14.4만명",
+   "videos": 667,
    "category": "D",
    "category_name": "가성비·다이소·쿠팡템",
    "format": "리빙MD 출신 아빠의 코스트코 소분법·제품 꿀팁",
-   "latest_title": "코스트코 인기템 바질페스토 소분법, 지퍼백 하나면 끝 👍 #코스트코",
-   "verified_at": "2026-12-27",
-   "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+   "latest_title": "코스트코 크랜베리 월넛 브레드, 치즈 끼워서 얼려보세요 🧀 #코스트코",
+   "verified_at": "2026-12-29",
+   "source": "YouTube 채널 페이지·Shorts 탭 확인 (2026-12-29)",
    "source_queries": [
     "살림"
    ]
@@ -691,8 +692,8 @@
    "category_name": "1인가구·자취·주방",
    "format": "'작살나게' 시리즈로 전하는 자취생 초간단 요리",
    "latest_title": "자취생이 작살나게 치즈 닭갈비 만드는 방법 #shorts",
-   "verified_at": "2026-12-27",
-   "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+   "verified_at": "2026-12-29",
+   "source": "YouTube 채널 페이지·Shorts 탭 확인 (2026-12-29)",
    "source_queries": [
     "자취 요리",
     "자취생 요리"
@@ -710,8 +711,8 @@
    "category_name": "1인가구·자취·주방",
    "format": "자취 직장인용 간단 레시피·냉장고 정리·혼밥",
    "latest_title": "자취 고인물의 냉장고 “명품 소고기 3끼 다 먹어요”",
-   "verified_at": "2026-12-27",
-   "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+   "verified_at": "2026-12-29",
+   "source": "YouTube 채널 페이지·Shorts 탭 확인 (2026-12-29)",
    "source_queries": [
     "자취",
     "자취 요리",
@@ -725,13 +726,13 @@
    "handle": "@sallim_rabbit",
    "subscribers": 137000,
    "subs_text": "구독자 13.7만명",
-   "videos": 683,
+   "videos": 684,
    "category": "D",
    "category_name": "가성비·다이소·쿠팡템",
    "format": "자취 경력 살림토끼의 다이소·이마트·겨울꿀템 BEST3",
-   "latest_title": "별거 아닌데 만족도 대박인 겨울꿀템 BEST3",
-   "verified_at": "2026-12-27",
-   "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+   "latest_title": "만든 사람 천재 아님..? 쿠팡 신박템 BEST3",
+   "verified_at": "2026-12-29",
+   "source": "YouTube 채널 페이지·Shorts 탭 확인 (2026-12-29)",
    "source_queries": [
     "다이소 꿀템"
    ]
@@ -743,13 +744,13 @@
    "handle": "@saleamlive",
    "subscribers": 130000,
    "subs_text": "구독자 13만명",
-   "videos": 237,
+   "videos": 238,
    "category": "D",
    "category_name": "가성비·다이소·쿠팡템",
    "format": "생활 소모품·살림템을 짧게 리뷰하는 추천 쇼츠",
-   "latest_title": "극한으로 좋은 철수세미 추천",
-   "verified_at": "2026-12-27",
-   "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+   "latest_title": "겨울철 각질, 건조함 1초컷하는 꿀템?! 이젠 손대지 말고 바르세요! 스틱 바세린",
+   "verified_at": "2026-12-29",
+   "source": "YouTube 채널 페이지·Shorts 탭 확인 (2026-12-29)",
    "source_queries": [
     "살림"
    ]
@@ -766,8 +767,8 @@
    "category_name": "살림·청소·수납",
    "format": "정리정돈 루틴·미니멀 라이프·저널링 습관",
    "latest_title": "2024 다이어리 추천 📔 | 일기만 17년 쓴 사람이 추천하는 플래너, 저널링 다꾸 일기장 (몰스킨, 호보니치, 미도리, 놀티, 독서 노트)",
-   "verified_at": "2026-12-27",
-   "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+   "verified_at": "2026-12-29",
+   "source": "YouTube 채널 페이지·Shorts 탭 확인 (2026-12-29)",
    "source_queries": [
     "정리정돈"
    ]
@@ -784,8 +785,8 @@
    "category_name": "살림·청소·수납",
    "format": "5년차 주부의 정리정돈·세제 DIY·건강한 집밥 기록",
    "latest_title": "파김치,유자청, 타코,크리스마스 그리고 장농면허 탈출기",
-   "verified_at": "2026-12-27",
-   "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+   "verified_at": "2026-12-29",
+   "source": "YouTube 채널 페이지·Shorts 탭 확인 (2026-12-29)",
    "source_queries": [
     "살림"
    ]
@@ -802,8 +803,8 @@
    "category_name": "살림·청소·수납",
    "format": "청소 전문업체 사장의 줄눈·욕실·주방 묵은 때 해법",
    "latest_title": "\"5분이면 청소 끝납니다\" 청소 전문업체가 알려주는 20년 묵은 줄눈 때 없애는 방법",
-   "verified_at": "2026-12-27",
-   "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+   "verified_at": "2026-12-29",
+   "source": "YouTube 채널 페이지·Shorts 탭 확인 (2026-12-29)",
    "source_queries": [
     "청소",
     "청소 꿀팁"
@@ -821,8 +822,8 @@
    "category_name": "가성비·다이소·쿠팡템",
    "format": "직접 써 본 가전·IT·생활용품 TOP10 알뜰 쇼핑",
    "latest_title": "2026년 직접 써 본 키보드 TOP10｜사무용·게이밍·겸용 용도별 추천 (로지텍·독거미·MCHOSE)",
-   "verified_at": "2026-12-27",
-   "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+   "verified_at": "2026-12-29",
+   "source": "YouTube 채널 페이지·Shorts 탭 확인 (2026-12-29)",
    "source_queries": [
     "알뜰"
    ]
@@ -838,9 +839,9 @@
    "category": "D",
    "category_name": "가성비·다이소·쿠팡템",
    "format": "다이소 공식 채널의 신상·신규 매장·계절 상품 소개",
-   "latest_title": "눈 오기 전에 준비!❄️ 다이소 신상✨ 스노우메이커로 눈 공장 OPEN! 🐟붕어빵 🍞식빵 🚂기차 🚗자동차! 🧱벽돌 모양까지! #다이소 #다이소신상 #다이소스노우메이커 #shorts",
-   "verified_at": "2026-12-27",
-   "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+   "latest_title": "다이소신상 꾹- 꾹- 눌러보고 싶은👆 젤리 스티커 등장!💫 스티커야? 말랑이야?!😳 원숭이🐵디저트🍮 손이 가는 비주얼! 말랑하게 폰꾸&다꾸 완성💗#다이소 #다이소신상 #다이소스티커",
+   "verified_at": "2026-12-29",
+   "source": "YouTube 채널 페이지·Shorts 탭 확인 (2026-12-29)",
    "source_queries": [
     "다이소",
     "다이소 꿀템",
@@ -854,13 +855,13 @@
    "handle": "@살림.템",
    "subscribers": 101000,
    "subs_text": "구독자 10.1만명",
-   "videos": 396,
+   "videos": 402,
    "category": "D",
    "category_name": "가성비·다이소·쿠팡템",
    "format": "비교·검증 후 '집에 있으면 편한' 생활용품 소개",
-   "latest_title": "잡초 뿌리가 이렇게 길었어요? 발로 밟아 뽑는 제거기",
-   "verified_at": "2026-12-27",
-   "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+   "latest_title": "골프백만 싣는 줄 알았는데, 사람도 타네요!",
+   "verified_at": "2026-12-29",
+   "source": "YouTube 채널 페이지·Shorts 탭 확인 (2026-12-29)",
    "source_queries": [
     "살림템"
    ]
@@ -877,8 +878,8 @@
    "category_name": "살림·청소·수납",
    "format": "청소 강사의 세정제·도구 사용법 강의형",
    "latest_title": "나 이거 왜 계속 봄?? #3",
-   "verified_at": "2026-12-27",
-   "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+   "verified_at": "2026-12-29",
+   "source": "YouTube 채널 페이지·Shorts 탭 확인 (2026-12-29)",
    "source_queries": [
     "청소",
     "청소 꿀팁"
@@ -896,8 +897,8 @@
    "category_name": "살림·청소·수납",
    "format": "정리·수납·집꾸미기 아이디어와 미니멀 침실 정리",
    "latest_title": "다들 미쳤냐고 했어요 ㅠㅠ #온열매트",
-   "verified_at": "2026-12-27",
-   "source": "YouTube 채널 검색·채널 페이지 확인 (2026-12-27)",
+   "verified_at": "2026-12-29",
+   "source": "YouTube 채널 페이지·Shorts 탭 확인 (2026-12-29)",
    "source_queries": [
     "집꾸미기"
    ]
