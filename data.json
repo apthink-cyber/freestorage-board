@@ -1,6 +1,17 @@
 {
  "shorts": [
   {
+   "id": "kw_7iJVI-ao",
+   "title": "겨울 차 앞유리, 히터만 틀지 마세요…에어컨부터 켜야 김서림이 사라져요",
+   "kind": "issue",
+   "published": "2026-12-28T14:30:00+09:00",
+   "date": "2026-12-28",
+   "slot": "14:30",
+   "link": "https://youtube.com/shorts/kw_7iJVI-ao",
+   "approx": true,
+   "threads_url": "https://www.threads.com/@freestorage_kr/post/Dheyk1_EzzY"
+  },
+  {
    "id": "iVcF6xZaRQA",
    "title": "겨울 창문 물방울, 그냥 두지 마세요…곰팡이 막는 48시간·습도 50%",
    "kind": "issue",
@@ -598,11 +609,11 @@
     "ig": "14:42"
    },
    "yt": {
-    "done": false,
-    "url": null,
-    "title": null,
+    "done": true,
+    "url": "https://youtube.com/shorts/kw_7iJVI-ao",
+    "title": "겨울 차 앞유리, 히터만 틀지 마세요…에어컨부터 켜야 김서림이 사라져요",
     "ep": null,
-    "id": null
+    "id": "kw_7iJVI-ao"
    },
    "th": {
     "done": true,
@@ -697,11 +708,11 @@
    "date": "2026-12-28",
    "weekday": "월",
    "is_today": true,
-   "yt_done": 2,
+   "yt_done": 3,
    "th_done": 3,
    "ig_done": 2,
    "complete_slots": 2,
-   "missing": 11,
+   "missing": 10,
    "slots": [
     {
      "slot": "07:30",
@@ -766,11 +777,11 @@
       "ig": "14:42"
      },
      "yt": {
-      "done": false,
-      "url": null,
-      "title": null,
+      "done": true,
+      "url": "https://youtube.com/shorts/kw_7iJVI-ao",
+      "title": "겨울 차 앞유리, 히터만 틀지 마세요…에어컨부터 켜야 김서림이 사라져요",
       "ep": null,
-      "id": null
+      "id": "kw_7iJVI-ao"
      },
      "th": {
       "done": true,
@@ -4082,19 +4093,19 @@
   "source": "사용자 캡처(12-19, ~12/18 집계)"
  },
  "summary": {
-  "shorts_total": 40,
-  "shorts_issue": 22,
+  "shorts_total": 41,
+  "shorts_issue": 23,
   "shorts_coupang": 18,
   "th_total": 82,
   "ig_total": 74,
   "today": "2026-12-28",
-  "today_yt": 2,
+  "today_yt": 3,
   "today_th": 3,
   "today_ig": 2,
   "deals_count": 51,
   "deals_latest": 51,
   "deals_updated": "2026-12-27",
-  "last_published": "2026-12-28T02:21:03+00:00",
+  "last_published": "2026-12-28T14:30:00+09:00",
   "channel": "프리스토리지",
   "channel_url": "https://www.youtube.com/@프리스토리지",
   "threads_url": "https://www.threads.com/@freestorage_kr",
@@ -4102,7 +4113,7 @@
   "deals_url": "https://apthink-cyber.github.io/deals/",
   "partners_id": "AF5328756",
   "target": 150000,
-  "generated_at": "2026-12-28T14:52:36+09:00"
+  "generated_at": "2026-12-28T14:53:29+09:00"
  },
  "benchmark": {
   "title": "살림·절약·생활꿀팁 TOP 100 벤치마킹",
