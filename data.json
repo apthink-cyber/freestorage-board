@@ -527,6 +527,60 @@
    "approx": true,
    "threads_url": "https://www.threads.com/@freestorage_kr/post/DhMAKlhkwzH",
    "instagram_url": "https://www.instagram.com/reel/DhMA1n3PV8x/"
+  },
+  {
+   "id": "7aU81v0-jSg",
+   "title": "쿠첸 전자레인지 다이얼식 20L, CMW-N201W (화이트)",
+   "kind": "coupang",
+   "published": "2026-12-20T17:45:00+09:00",
+   "date": "2026-12-20",
+   "slot": "17:30",
+   "link": "https://youtube.com/shorts/7aU81v0-jSg",
+   "ep": "35",
+   "product": "쿠첸 전자레인지 다이얼식 20L, CMW-N201W (화이트)",
+   "approx": true,
+   "threads_url": "https://www.threads.com/@freestorage_kr/post/DhOqhORE8IX",
+   "threads_reply_url": "https://www.threads.com/@freestorage_kr/post/DhOqnFcE_LW",
+   "instagram_url": "https://www.instagram.com/reel/DhOq6BIBfiZ/"
+  },
+  {
+   "id": "hWlH--dmcB8",
+   "title": "24일부터 집에서 진료·처방…초진은 7일치, 같은 시·도만 가능한 이유",
+   "kind": "issue",
+   "published": "2026-12-20T14:30:00+09:00",
+   "date": "2026-12-20",
+   "slot": "14:30",
+   "link": "https://youtube.com/shorts/hWlH--dmcB8",
+   "approx": true,
+   "threads_url": "https://www.threads.com/@freestorage_kr/post/DhKLmYpE8tA",
+   "instagram_url": "https://www.instagram.com/reel/DhKMJXKPM6X/"
+  },
+  {
+   "id": "8AMXdJxegMc",
+   "title": "NICESUN 대용량 스마트 가습기 UV 살균 자동 습도 조절 2 in 1 디퓨저 겸용 가정용/사무실용 가습기 8L, 화이트, H10",
+   "kind": "coupang",
+   "published": "2026-12-20T11:25:00+09:00",
+   "date": "2026-12-20",
+   "slot": "11:00",
+   "link": "https://youtube.com/shorts/8AMXdJxegMc",
+   "ep": "34",
+   "product": "NICESUN 대용량 스마트 가습기 UV 살균 자동 습도 조절 2 in 1 디퓨저 겸용 가정용/사무실용 가습기 8L, 화이트, H10",
+   "approx": true,
+   "threads_url": "https://www.threads.com/@freestorage_kr/post/DhJ1TXgkx5Z",
+   "threads_reply_url": "https://www.threads.com/@freestorage_kr/post/DhJ1WDvkyib",
+   "instagram_url": "https://www.instagram.com/p/DhJ1gWfB4-b/"
+  },
+  {
+   "id": "i3eRJ43MUek",
+   "title": "정년연장 첫 수혜 11만 명…10년 뒤엔 61만 명이 일터에 남는다",
+   "kind": "issue",
+   "published": "2026-12-20T07:30:00+09:00",
+   "date": "2026-12-20",
+   "slot": "07:30",
+   "link": "https://youtube.com/shorts/i3eRJ43MUek",
+   "approx": true,
+   "threads_url": "https://www.threads.com/@freestorage_kr/post/DhJbj84k4vT",
+   "instagram_url": "https://www.instagram.com/reel/DhJcVIiNF23/"
   }
  ],
  "today_matrix": [
@@ -2204,11 +2258,11 @@
    "date": "2026-12-20",
    "weekday": "일",
    "is_today": false,
-   "yt_done": 0,
-   "th_done": 3,
-   "ig_done": 3,
-   "complete_slots": 0,
-   "missing": 12,
+   "yt_done": 4,
+   "th_done": 4,
+   "ig_done": 4,
+   "complete_slots": 4,
+   "missing": 6,
    "slots": [
     {
      "slot": "07:30",
@@ -2221,11 +2275,11 @@
       "ig": "07:42"
      },
      "yt": {
-      "done": false,
-      "url": null,
-      "title": null,
+      "done": true,
+      "url": "https://youtube.com/shorts/i3eRJ43MUek",
+      "title": "정년연장 첫 수혜 11만 명…10년 뒤엔 61만 명이 일터에 남는다",
       "ep": null,
-      "id": null
+      "id": "i3eRJ43MUek"
      },
      "th": {
       "done": true,
@@ -2247,11 +2301,11 @@
       "ig": "11:24"
      },
      "yt": {
-      "done": false,
-      "url": null,
-      "title": null,
-      "ep": null,
-      "id": null
+      "done": true,
+      "url": "https://youtube.com/shorts/8AMXdJxegMc",
+      "title": "NICESUN 대용량 스마트 가습기 UV 살균 자동 습도 조절 2 in 1 디퓨저 겸용 가정용/사무실용 가습기 8L, 화이트, H10",
+      "ep": "34",
+      "id": "8AMXdJxegMc"
      },
      "th": {
       "done": true,
@@ -2273,11 +2327,11 @@
       "ig": "14:42"
      },
      "yt": {
-      "done": false,
-      "url": null,
-      "title": null,
+      "done": true,
+      "url": "https://youtube.com/shorts/hWlH--dmcB8",
+      "title": "24일부터 집에서 진료·처방…초진은 7일치, 같은 시·도만 가능한 이유",
       "ep": null,
-      "id": null
+      "id": "hWlH--dmcB8"
      },
      "th": {
       "done": true,
@@ -2299,19 +2353,19 @@
       "ig": "17:54"
      },
      "yt": {
-      "done": false,
-      "url": null,
-      "title": null,
-      "ep": null,
-      "id": null
+      "done": true,
+      "url": "https://youtube.com/shorts/7aU81v0-jSg",
+      "title": "쿠첸 전자레인지 다이얼식 20L, CMW-N201W (화이트)",
+      "ep": "35",
+      "id": "7aU81v0-jSg"
      },
      "th": {
-      "done": false,
-      "url": null
+      "done": true,
+      "url": "https://www.threads.com/@freestorage_kr/post/DhOqhORE8IX"
      },
      "ig": {
-      "done": false,
-      "url": null
+      "done": true,
+      "url": "https://www.instagram.com/reel/DhOq6BIBfiZ/"
      }
     },
     {
@@ -4246,8 +4300,8 @@
  },
  "summary": {
   "shorts_total": 44,
-  "shorts_issue": 24,
-  "shorts_coupang": 16,
+  "shorts_issue": 26,
+  "shorts_coupang": 18,
   "th_total": 85,
   "ig_total": 78,
   "today": "2026-12-29",
