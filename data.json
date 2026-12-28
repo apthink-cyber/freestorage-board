@@ -1,6 +1,16 @@
 {
  "shorts": [
   {
+   "id": "5qlWZ26AD20",
+   "title": "찬밥 그냥 드시지 마세요…실온 2시간 넘기면 볶음밥 증후군 위험",
+   "kind": "issue",
+   "published": "2026-12-28T13:17:33+00:00",
+   "date": "2026-12-28",
+   "slot": "22:00",
+   "link": "https://www.youtube.com/shorts/5qlWZ26AD20",
+   "threads_url": "https://www.threads.com/@freestorage_kr/post/Dhfl_hkE258"
+  },
+  {
    "id": "vKVNckZCdH4",
    "title": "코스트코 vs 트레이더스, 단가 1원 차이…연회비 43,000원 vs 0원",
    "kind": "issue",
@@ -174,14 +184,15 @@
   },
   {
    "id": "h7vjyZ5TVC8",
-   "title": "정가 58,800원 다우니 실내건조, 오늘 32,890원… 단점은 '향이 강한 편'",
+   "title": "다우니 실내건조 초고농축 섬유유연제 프레시 클린 본품, 2L, 3개",
    "kind": "coupang",
-   "published": "2026-12-26T02:18:18+00:00",
+   "published": "2026-12-26T11:18:00+09:00",
    "date": "2026-12-26",
    "slot": "11:00",
-   "link": "https://www.youtube.com/shorts/h7vjyZ5TVC8",
+   "link": "https://youtube.com/shorts/h7vjyZ5TVC8",
    "ep": "48",
    "product": "다우니 실내건조 초고농축 섬유유연제 프레시 클린 본품, 2L, 3개",
+   "approx": true,
    "threads_url": "https://www.threads.com/@freestorage_kr/post/DhZRMOKEyD6",
    "threads_reply_url": "https://www.threads.com/@freestorage_kr/post/DhZRQtvE5f7",
    "instagram_url": "https://www.instagram.com/reel/DhZRj2KBmxh/"
@@ -700,15 +711,15 @@
     "ig": "22:12"
    },
    "yt": {
-    "done": false,
-    "url": null,
-    "title": null,
+    "done": true,
+    "url": "https://www.youtube.com/shorts/5qlWZ26AD20",
+    "title": "찬밥 그냥 드시지 마세요…실온 2시간 넘기면 볶음밥 증후군 위험",
     "ep": null,
-    "id": null
+    "id": "5qlWZ26AD20"
    },
    "th": {
-    "done": false,
-    "url": null
+    "done": true,
+    "url": "https://www.threads.com/@freestorage_kr/post/Dhfl_hkE258"
    },
    "ig": {
     "done": false,
@@ -721,11 +732,11 @@
    "date": "2026-12-28",
    "weekday": "월",
    "is_today": true,
-   "yt_done": 4,
-   "th_done": 4,
+   "yt_done": 5,
+   "th_done": 5,
    "ig_done": 4,
    "complete_slots": 4,
-   "missing": 6,
+   "missing": 4,
    "slots": [
     {
      "slot": "07:30",
@@ -868,15 +879,15 @@
       "ig": "22:12"
      },
      "yt": {
-      "done": false,
-      "url": null,
-      "title": null,
+      "done": true,
+      "url": "https://www.youtube.com/shorts/5qlWZ26AD20",
+      "title": "찬밥 그냥 드시지 마세요…실온 2시간 넘기면 볶음밥 증후군 위험",
       "ep": null,
-      "id": null
+      "id": "5qlWZ26AD20"
      },
      "th": {
-      "done": false,
-      "url": null
+      "done": true,
+      "url": "https://www.threads.com/@freestorage_kr/post/Dhfl_hkE258"
      },
      "ig": {
       "done": false,
@@ -1101,8 +1112,8 @@
      },
      "yt": {
       "done": true,
-      "url": "https://www.youtube.com/shorts/h7vjyZ5TVC8",
-      "title": "정가 58,800원 다우니 실내건조, 오늘 32,890원… 단점은 '향이 강한 편'",
+      "url": "https://youtube.com/shorts/h7vjyZ5TVC8",
+      "title": "다우니 실내건조 초고농축 섬유유연제 프레시 클린 본품, 2L, 3개",
       "ep": "48",
       "id": "h7vjyZ5TVC8"
      },
@@ -4106,19 +4117,19 @@
   "source": "사용자 캡처(12-19, ~12/18 집계)"
  },
  "summary": {
-  "shorts_total": 42,
-  "shorts_issue": 24,
+  "shorts_total": 43,
+  "shorts_issue": 25,
   "shorts_coupang": 18,
-  "th_total": 83,
+  "th_total": 84,
   "ig_total": 76,
   "today": "2026-12-28",
-  "today_yt": 4,
-  "today_th": 4,
+  "today_yt": 5,
+  "today_th": 5,
   "today_ig": 4,
   "deals_count": 51,
   "deals_latest": 51,
   "deals_updated": "2026-12-27",
-  "last_published": "2026-12-28T08:47:38+00:00",
+  "last_published": "2026-12-28T13:17:33+00:00",
   "channel": "프리스토리지",
   "channel_url": "https://www.youtube.com/@프리스토리지",
   "threads_url": "https://www.threads.com/@freestorage_kr",
@@ -4126,7 +4137,7 @@
   "deals_url": "https://apthink-cyber.github.io/deals/",
   "partners_id": "AF5328756",
   "target": 150000,
-  "generated_at": "2026-12-28T17:55:00+09:00"
+  "generated_at": "2026-12-28T22:21:41+09:00"
  },
  "benchmark": {
   "title": "살림·절약·생활꿀팁 TOP 100 벤치마킹",
