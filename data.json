@@ -1,6 +1,18 @@
 {
  "shorts": [
   {
+   "id": "YOwFEg4kINk",
+   "title": "12월 31일 전에 꼭 하세요…안 하면 최대 148만 원 날리는 연말정산",
+   "kind": "issue",
+   "published": "2026-12-28T22:55:55+00:00",
+   "date": "2026-12-29",
+   "slot": "07:30",
+   "link": "https://www.youtube.com/shorts/YOwFEg4kINk",
+   "threads_url": "https://www.threads.com/@freestorage_kr/post/DhgoYy8k3ru",
+   "threads_reply_url": "https://www.threads.com/@freestorage_kr/post/Dhgod2AE2GB",
+   "instagram_url": "https://www.instagram.com/reel/DhgofNYhurO/"
+  },
+  {
    "id": "5qlWZ26AD20",
    "title": "찬밥 그냥 드시지 마세요…실온 2시간 넘기면 볶음밥 증후군 위험",
    "kind": "issue",
@@ -175,10 +187,11 @@
    "id": "FM-YYIpGDng",
    "title": "굴 안 먹었는데 걸린다?…노로바이러스 7주 만에 3.5배, 집단감염 69%는 사람 간 전파",
    "kind": "issue",
-   "published": "2026-12-26T05:40:12+00:00",
+   "published": "2026-12-26T14:30:00+09:00",
    "date": "2026-12-26",
    "slot": "14:30",
-   "link": "https://www.youtube.com/shorts/FM-YYIpGDng",
+   "link": "https://youtube.com/shorts/FM-YYIpGDng",
+   "approx": true,
    "threads_url": "https://www.threads.com/@freestorage_kr/post/DhZomItk_98",
    "threads_reply_url": "https://www.threads.com/@freestorage_kr/post/DhZouBqk4dZ",
    "instagram_url": "https://www.instagram.com/reel/DhZoq7Bhk04/"
@@ -514,60 +527,6 @@
    "approx": true,
    "threads_url": "https://www.threads.com/@freestorage_kr/post/DhMAKlhkwzH",
    "instagram_url": "https://www.instagram.com/reel/DhMA1n3PV8x/"
-  },
-  {
-   "id": "7aU81v0-jSg",
-   "title": "쿠첸 전자레인지 다이얼식 20L, CMW-N201W (화이트)",
-   "kind": "coupang",
-   "published": "2026-12-20T17:45:00+09:00",
-   "date": "2026-12-20",
-   "slot": "17:30",
-   "link": "https://youtube.com/shorts/7aU81v0-jSg",
-   "ep": "35",
-   "product": "쿠첸 전자레인지 다이얼식 20L, CMW-N201W (화이트)",
-   "approx": true,
-   "threads_url": "https://www.threads.com/@freestorage_kr/post/DhOqhORE8IX",
-   "threads_reply_url": "https://www.threads.com/@freestorage_kr/post/DhOqnFcE_LW",
-   "instagram_url": "https://www.instagram.com/reel/DhOq6BIBfiZ/"
-  },
-  {
-   "id": "hWlH--dmcB8",
-   "title": "24일부터 집에서 진료·처방…초진은 7일치, 같은 시·도만 가능한 이유",
-   "kind": "issue",
-   "published": "2026-12-20T14:30:00+09:00",
-   "date": "2026-12-20",
-   "slot": "14:30",
-   "link": "https://youtube.com/shorts/hWlH--dmcB8",
-   "approx": true,
-   "threads_url": "https://www.threads.com/@freestorage_kr/post/DhKLmYpE8tA",
-   "instagram_url": "https://www.instagram.com/reel/DhKMJXKPM6X/"
-  },
-  {
-   "id": "8AMXdJxegMc",
-   "title": "NICESUN 대용량 스마트 가습기 UV 살균 자동 습도 조절 2 in 1 디퓨저 겸용 가정용/사무실용 가습기 8L, 화이트, H10",
-   "kind": "coupang",
-   "published": "2026-12-20T11:25:00+09:00",
-   "date": "2026-12-20",
-   "slot": "11:00",
-   "link": "https://youtube.com/shorts/8AMXdJxegMc",
-   "ep": "34",
-   "product": "NICESUN 대용량 스마트 가습기 UV 살균 자동 습도 조절 2 in 1 디퓨저 겸용 가정용/사무실용 가습기 8L, 화이트, H10",
-   "approx": true,
-   "threads_url": "https://www.threads.com/@freestorage_kr/post/DhJ1TXgkx5Z",
-   "threads_reply_url": "https://www.threads.com/@freestorage_kr/post/DhJ1WDvkyib",
-   "instagram_url": "https://www.instagram.com/p/DhJ1gWfB4-b/"
-  },
-  {
-   "id": "i3eRJ43MUek",
-   "title": "정년연장 첫 수혜 11만 명…10년 뒤엔 61만 명이 일터에 남는다",
-   "kind": "issue",
-   "published": "2026-12-20T07:30:00+09:00",
-   "date": "2026-12-20",
-   "slot": "07:30",
-   "link": "https://youtube.com/shorts/i3eRJ43MUek",
-   "approx": true,
-   "threads_url": "https://www.threads.com/@freestorage_kr/post/DhJbj84k4vT",
-   "instagram_url": "https://www.instagram.com/reel/DhJcVIiNF23/"
   }
  ],
  "today_matrix": [
@@ -582,19 +541,19 @@
     "ig": "07:42"
    },
    "yt": {
-    "done": false,
-    "url": null,
-    "title": null,
+    "done": true,
+    "url": "https://www.youtube.com/shorts/YOwFEg4kINk",
+    "title": "12월 31일 전에 꼭 하세요…안 하면 최대 148만 원 날리는 연말정산",
     "ep": null,
-    "id": null
+    "id": "YOwFEg4kINk"
    },
    "th": {
-    "done": false,
-    "url": null
+    "done": true,
+    "url": "https://www.threads.com/@freestorage_kr/post/DhgoYy8k3ru"
    },
    "ig": {
-    "done": false,
-    "url": null
+    "done": true,
+    "url": "https://www.instagram.com/reel/DhgofNYhurO/"
    }
   },
   {
@@ -733,11 +692,11 @@
    "date": "2026-12-29",
    "weekday": "화",
    "is_today": true,
-   "yt_done": 0,
-   "th_done": 0,
-   "ig_done": 0,
-   "complete_slots": 0,
-   "missing": 18,
+   "yt_done": 1,
+   "th_done": 1,
+   "ig_done": 1,
+   "complete_slots": 1,
+   "missing": 15,
    "slots": [
     {
      "slot": "07:30",
@@ -750,19 +709,19 @@
       "ig": "07:42"
      },
      "yt": {
-      "done": false,
-      "url": null,
-      "title": null,
+      "done": true,
+      "url": "https://www.youtube.com/shorts/YOwFEg4kINk",
+      "title": "12월 31일 전에 꼭 하세요…안 하면 최대 148만 원 날리는 연말정산",
       "ep": null,
-      "id": null
+      "id": "YOwFEg4kINk"
      },
      "th": {
-      "done": false,
-      "url": null
+      "done": true,
+      "url": "https://www.threads.com/@freestorage_kr/post/DhgoYy8k3ru"
      },
      "ig": {
-      "done": false,
-      "url": null
+      "done": true,
+      "url": "https://www.instagram.com/reel/DhgofNYhurO/"
      }
     },
     {
@@ -1307,7 +1266,7 @@
      },
      "yt": {
       "done": true,
-      "url": "https://www.youtube.com/shorts/FM-YYIpGDng",
+      "url": "https://youtube.com/shorts/FM-YYIpGDng",
       "title": "굴 안 먹었는데 걸린다?…노로바이러스 7주 만에 3.5배, 집단감염 69%는 사람 간 전파",
       "ep": null,
       "id": "FM-YYIpGDng"
@@ -2245,11 +2204,11 @@
    "date": "2026-12-20",
    "weekday": "일",
    "is_today": false,
-   "yt_done": 4,
-   "th_done": 4,
-   "ig_done": 4,
-   "complete_slots": 4,
-   "missing": 6,
+   "yt_done": 0,
+   "th_done": 3,
+   "ig_done": 3,
+   "complete_slots": 0,
+   "missing": 12,
    "slots": [
     {
      "slot": "07:30",
@@ -2262,11 +2221,11 @@
       "ig": "07:42"
      },
      "yt": {
-      "done": true,
-      "url": "https://youtube.com/shorts/i3eRJ43MUek",
-      "title": "정년연장 첫 수혜 11만 명…10년 뒤엔 61만 명이 일터에 남는다",
+      "done": false,
+      "url": null,
+      "title": null,
       "ep": null,
-      "id": "i3eRJ43MUek"
+      "id": null
      },
      "th": {
       "done": true,
@@ -2288,11 +2247,11 @@
       "ig": "11:24"
      },
      "yt": {
-      "done": true,
-      "url": "https://youtube.com/shorts/8AMXdJxegMc",
-      "title": "NICESUN 대용량 스마트 가습기 UV 살균 자동 습도 조절 2 in 1 디퓨저 겸용 가정용/사무실용 가습기 8L, 화이트, H10",
-      "ep": "34",
-      "id": "8AMXdJxegMc"
+      "done": false,
+      "url": null,
+      "title": null,
+      "ep": null,
+      "id": null
      },
      "th": {
       "done": true,
@@ -2314,11 +2273,11 @@
       "ig": "14:42"
      },
      "yt": {
-      "done": true,
-      "url": "https://youtube.com/shorts/hWlH--dmcB8",
-      "title": "24일부터 집에서 진료·처방…초진은 7일치, 같은 시·도만 가능한 이유",
+      "done": false,
+      "url": null,
+      "title": null,
       "ep": null,
-      "id": "hWlH--dmcB8"
+      "id": null
      },
      "th": {
       "done": true,
@@ -2340,19 +2299,19 @@
       "ig": "17:54"
      },
      "yt": {
-      "done": true,
-      "url": "https://youtube.com/shorts/7aU81v0-jSg",
-      "title": "쿠첸 전자레인지 다이얼식 20L, CMW-N201W (화이트)",
-      "ep": "35",
-      "id": "7aU81v0-jSg"
+      "done": false,
+      "url": null,
+      "title": null,
+      "ep": null,
+      "id": null
      },
      "th": {
-      "done": true,
-      "url": "https://www.threads.com/@freestorage_kr/post/DhOqhORE8IX"
+      "done": false,
+      "url": null
      },
      "ig": {
-      "done": true,
-      "url": "https://www.instagram.com/reel/DhOq6BIBfiZ/"
+      "done": false,
+      "url": null
      }
     },
     {
@@ -4286,19 +4245,19 @@
   "source": "사용자 캡처(12-19, ~12/18 집계)"
  },
  "summary": {
-  "shorts_total": 43,
-  "shorts_issue": 25,
-  "shorts_coupang": 18,
-  "th_total": 84,
-  "ig_total": 77,
+  "shorts_total": 44,
+  "shorts_issue": 24,
+  "shorts_coupang": 16,
+  "th_total": 85,
+  "ig_total": 78,
   "today": "2026-12-29",
-  "today_yt": 0,
-  "today_th": 0,
-  "today_ig": 0,
+  "today_yt": 1,
+  "today_th": 1,
+  "today_ig": 1,
   "deals_count": 51,
   "deals_latest": 51,
   "deals_updated": "2026-12-27",
-  "last_published": "2026-12-28T13:17:33+00:00",
+  "last_published": "2026-12-28T22:55:55+00:00",
   "channel": "프리스토리지",
   "channel_url": "https://www.youtube.com/@프리스토리지",
   "threads_url": "https://www.threads.com/@freestorage_kr",
@@ -4306,7 +4265,7 @@
   "deals_url": "https://apthink-cyber.github.io/deals/",
   "partners_id": "AF5328756",
   "target": 150000,
-  "generated_at": "2026-12-29T06:42:29+09:00"
+  "generated_at": "2026-12-29T08:04:14+09:00"
  },
  "benchmark": {
   "title": "살림·절약·생활꿀팁 TOP 100 벤치마킹",
