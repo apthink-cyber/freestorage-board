@@ -9,7 +9,8 @@
    "slot": "14:30",
    "link": "https://youtube.com/shorts/kw_7iJVI-ao",
    "approx": true,
-   "threads_url": "https://www.threads.com/@freestorage_kr/post/Dheyk1_EzzY"
+   "threads_url": "https://www.threads.com/@freestorage_kr/post/Dheyk1_EzzY",
+   "instagram_url": "https://www.instagram.com/reel/Dhey6J_JJC2/"
   },
   {
    "id": "iVcF6xZaRQA",
@@ -620,8 +621,8 @@
     "url": "https://www.threads.com/@freestorage_kr/post/Dheyk1_EzzY"
    },
    "ig": {
-    "done": false,
-    "url": null
+    "done": true,
+    "url": "https://www.instagram.com/reel/Dhey6J_JJC2/"
    }
   },
   {
@@ -710,9 +711,9 @@
    "is_today": true,
    "yt_done": 3,
    "th_done": 3,
-   "ig_done": 2,
-   "complete_slots": 2,
-   "missing": 10,
+   "ig_done": 3,
+   "complete_slots": 3,
+   "missing": 9,
    "slots": [
     {
      "slot": "07:30",
@@ -788,8 +789,8 @@
       "url": "https://www.threads.com/@freestorage_kr/post/Dheyk1_EzzY"
      },
      "ig": {
-      "done": false,
-      "url": null
+      "done": true,
+      "url": "https://www.instagram.com/reel/Dhey6J_JJC2/"
      }
     },
     {
@@ -4097,11 +4098,11 @@
   "shorts_issue": 23,
   "shorts_coupang": 18,
   "th_total": 82,
-  "ig_total": 74,
+  "ig_total": 75,
   "today": "2026-12-28",
   "today_yt": 3,
   "today_th": 3,
-  "today_ig": 2,
+  "today_ig": 3,
   "deals_count": 51,
   "deals_latest": 51,
   "deals_updated": "2026-12-27",
@@ -4113,7 +4114,7 @@
   "deals_url": "https://apthink-cyber.github.io/deals/",
   "partners_id": "AF5328756",
   "target": 150000,
-  "generated_at": "2026-12-28T14:53:29+09:00"
+  "generated_at": "2026-12-28T14:55:24+09:00"
  },
  "benchmark": {
   "title": "살림·절약·생활꿀팁 TOP 100 벤치마킹",
