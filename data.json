@@ -1,14 +1,22 @@
 {
  "shorts": [
   {
+   "id": "vKVNckZCdH4",
+   "title": "코스트코 vs 트레이더스, 단가 1원 차이…연회비 43,000원 vs 0원",
+   "kind": "issue",
+   "published": "2026-12-28T08:47:38+00:00",
+   "date": "2026-12-28",
+   "slot": "17:30",
+   "link": "https://www.youtube.com/shorts/vKVNckZCdH4"
+  },
+  {
    "id": "kw_7iJVI-ao",
    "title": "겨울 차 앞유리, 히터만 틀지 마세요…에어컨부터 켜야 김서림이 사라져요",
    "kind": "issue",
-   "published": "2026-12-28T14:30:00+09:00",
+   "published": "2026-12-28T05:47:54+00:00",
    "date": "2026-12-28",
    "slot": "14:30",
-   "link": "https://youtube.com/shorts/kw_7iJVI-ao",
-   "approx": true,
+   "link": "https://www.youtube.com/shorts/kw_7iJVI-ao",
    "threads_url": "https://www.threads.com/@freestorage_kr/post/Dheyk1_EzzY",
    "instagram_url": "https://www.instagram.com/reel/Dhey6J_JJC2/"
   },
@@ -177,28 +185,30 @@
    "instagram_url": "https://www.instagram.com/reel/DhZRj2KBmxh/"
   },
   {
-   "id": "23XpGs2YKY0",
-   "title": "밤 9시 출근에 월 350만원…라면공장 정규직에 6500명이 몰린 진짜 이유",
-   "kind": "issue",
-   "published": "2026-12-25T23:09:45+00:00",
-   "date": "2026-12-25",
-   "slot": "20:00",
-   "link": "https://www.youtube.com/shorts/23XpGs2YKY0",
-   "threads_url": "https://www.threads.com/@freestorage_kr/post/DhY7iCyE0mI",
-   "threads_reply_url": "https://www.threads.com/@freestorage_kr/post/DhY7qaME-er",
-   "instagram_url": "https://www.instagram.com/reel/DhY8saig7bG/"
-  },
-  {
    "id": "p78krc9c3oA",
    "title": "매일 세 번 양치했는데…치대 교수가 '하루 한 번'이라 한 진짜 이유",
    "kind": "issue",
-   "published": "2026-12-25T22:43:26+00:00",
+   "published": "2026-12-26T07:30:00+09:00",
    "date": "2026-12-26",
    "slot": "07:30",
-   "link": "https://www.youtube.com/shorts/p78krc9c3oA",
+   "link": "https://youtube.com/shorts/p78krc9c3oA",
+   "approx": true,
    "threads_url": "https://www.threads.com/@freestorage_kr/post/DhY4k8AE9ZX",
    "threads_reply_url": "https://www.threads.com/@freestorage_kr/post/DhY4rBOk9kC",
    "instagram_url": "https://www.instagram.com/reel/DhY4tJGur1_/"
+  },
+  {
+   "id": "23XpGs2YKY0",
+   "title": "밤 9시 출근에 월 350만원…라면공장 정규직에 6500명이 몰린 진짜 이유",
+   "kind": "issue",
+   "published": "2026-12-25T20:00:00+09:00",
+   "date": "2026-12-25",
+   "slot": "20:00",
+   "link": "https://youtube.com/shorts/23XpGs2YKY0",
+   "approx": true,
+   "threads_url": "https://www.threads.com/@freestorage_kr/post/DhY7iCyE0mI",
+   "threads_reply_url": "https://www.threads.com/@freestorage_kr/post/DhY7qaME-er",
+   "instagram_url": "https://www.instagram.com/reel/DhY8saig7bG/"
   },
   {
    "id": "LQXzwXbbX8Q",
@@ -611,7 +621,7 @@
    },
    "yt": {
     "done": true,
-    "url": "https://youtube.com/shorts/kw_7iJVI-ao",
+    "url": "https://www.youtube.com/shorts/kw_7iJVI-ao",
     "title": "겨울 차 앞유리, 히터만 틀지 마세요…에어컨부터 켜야 김서림이 사라져요",
     "ep": null,
     "id": "kw_7iJVI-ao"
@@ -636,11 +646,11 @@
     "ig": "17:42"
    },
    "yt": {
-    "done": false,
-    "url": null,
-    "title": null,
+    "done": true,
+    "url": "https://www.youtube.com/shorts/vKVNckZCdH4",
+    "title": "코스트코 vs 트레이더스, 단가 1원 차이…연회비 43,000원 vs 0원",
     "ep": null,
-    "id": null
+    "id": "vKVNckZCdH4"
    },
    "th": {
     "done": false,
@@ -709,11 +719,11 @@
    "date": "2026-12-28",
    "weekday": "월",
    "is_today": true,
-   "yt_done": 3,
+   "yt_done": 4,
    "th_done": 3,
    "ig_done": 3,
    "complete_slots": 3,
-   "missing": 9,
+   "missing": 8,
    "slots": [
     {
      "slot": "07:30",
@@ -779,7 +789,7 @@
      },
      "yt": {
       "done": true,
-      "url": "https://youtube.com/shorts/kw_7iJVI-ao",
+      "url": "https://www.youtube.com/shorts/kw_7iJVI-ao",
       "title": "겨울 차 앞유리, 히터만 틀지 마세요…에어컨부터 켜야 김서림이 사라져요",
       "ep": null,
       "id": "kw_7iJVI-ao"
@@ -804,11 +814,11 @@
       "ig": "17:42"
      },
      "yt": {
-      "done": false,
-      "url": null,
-      "title": null,
+      "done": true,
+      "url": "https://www.youtube.com/shorts/vKVNckZCdH4",
+      "title": "코스트코 vs 트레이더스, 단가 1원 차이…연회비 43,000원 vs 0원",
       "ep": null,
-      "id": null
+      "id": "vKVNckZCdH4"
      },
      "th": {
       "done": false,
@@ -1063,7 +1073,7 @@
      },
      "yt": {
       "done": true,
-      "url": "https://www.youtube.com/shorts/p78krc9c3oA",
+      "url": "https://youtube.com/shorts/p78krc9c3oA",
       "title": "매일 세 번 양치했는데…치대 교수가 '하루 한 번'이라 한 진짜 이유",
       "ep": null,
       "id": "p78krc9c3oA"
@@ -1335,7 +1345,7 @@
      },
      "yt": {
       "done": true,
-      "url": "https://www.youtube.com/shorts/23XpGs2YKY0",
+      "url": "https://youtube.com/shorts/23XpGs2YKY0",
       "title": "밤 9시 출근에 월 350만원…라면공장 정규직에 6500명이 몰린 진짜 이유",
       "ep": null,
       "id": "23XpGs2YKY0"
@@ -4094,19 +4104,19 @@
   "source": "사용자 캡처(12-19, ~12/18 집계)"
  },
  "summary": {
-  "shorts_total": 41,
-  "shorts_issue": 23,
+  "shorts_total": 42,
+  "shorts_issue": 24,
   "shorts_coupang": 18,
   "th_total": 82,
   "ig_total": 75,
   "today": "2026-12-28",
-  "today_yt": 3,
+  "today_yt": 4,
   "today_th": 3,
   "today_ig": 3,
   "deals_count": 51,
   "deals_latest": 51,
   "deals_updated": "2026-12-27",
-  "last_published": "2026-12-28T14:30:00+09:00",
+  "last_published": "2026-12-28T08:47:38+00:00",
   "channel": "프리스토리지",
   "channel_url": "https://www.youtube.com/@프리스토리지",
   "threads_url": "https://www.threads.com/@freestorage_kr",
@@ -4114,7 +4124,7 @@
   "deals_url": "https://apthink-cyber.github.io/deals/",
   "partners_id": "AF5328756",
   "target": 150000,
-  "generated_at": "2026-12-28T14:55:24+09:00"
+  "generated_at": "2026-12-28T17:50:47+09:00"
  },
  "benchmark": {
   "title": "살림·절약·생활꿀팁 TOP 100 벤치마킹",
