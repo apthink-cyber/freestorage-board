@@ -7,7 +7,9 @@
    "published": "2026-12-28T08:47:38+00:00",
    "date": "2026-12-28",
    "slot": "17:30",
-   "link": "https://www.youtube.com/shorts/vKVNckZCdH4"
+   "link": "https://www.youtube.com/shorts/vKVNckZCdH4",
+   "threads_url": "https://www.threads.com/@freestorage_kr/post/DhfHU-CEzbr",
+   "instagram_url": "https://www.instagram.com/reel/DhfHZMPB4y3/"
   },
   {
    "id": "kw_7iJVI-ao",
@@ -653,12 +655,12 @@
     "id": "vKVNckZCdH4"
    },
    "th": {
-    "done": false,
-    "url": null
+    "done": true,
+    "url": "https://www.threads.com/@freestorage_kr/post/DhfHU-CEzbr"
    },
    "ig": {
-    "done": false,
-    "url": null
+    "done": true,
+    "url": "https://www.instagram.com/reel/DhfHZMPB4y3/"
    }
   },
   {
@@ -720,10 +722,10 @@
    "weekday": "월",
    "is_today": true,
    "yt_done": 4,
-   "th_done": 3,
-   "ig_done": 3,
-   "complete_slots": 3,
-   "missing": 8,
+   "th_done": 4,
+   "ig_done": 4,
+   "complete_slots": 4,
+   "missing": 6,
    "slots": [
     {
      "slot": "07:30",
@@ -821,12 +823,12 @@
       "id": "vKVNckZCdH4"
      },
      "th": {
-      "done": false,
-      "url": null
+      "done": true,
+      "url": "https://www.threads.com/@freestorage_kr/post/DhfHU-CEzbr"
      },
      "ig": {
-      "done": false,
-      "url": null
+      "done": true,
+      "url": "https://www.instagram.com/reel/DhfHZMPB4y3/"
      }
     },
     {
@@ -4107,12 +4109,12 @@
   "shorts_total": 42,
   "shorts_issue": 24,
   "shorts_coupang": 18,
-  "th_total": 82,
-  "ig_total": 75,
+  "th_total": 83,
+  "ig_total": 76,
   "today": "2026-12-28",
   "today_yt": 4,
-  "today_th": 3,
-  "today_ig": 3,
+  "today_th": 4,
+  "today_ig": 4,
   "deals_count": 51,
   "deals_latest": 51,
   "deals_updated": "2026-12-27",
@@ -4124,7 +4126,7 @@
   "deals_url": "https://apthink-cyber.github.io/deals/",
   "partners_id": "AF5328756",
   "target": 150000,
-  "generated_at": "2026-12-28T17:50:47+09:00"
+  "generated_at": "2026-12-28T17:54:15+09:00"
  },
  "benchmark": {
   "title": "살림·절약·생활꿀팁 TOP 100 벤치마킹",
