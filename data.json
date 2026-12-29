@@ -1,6 +1,15 @@
 {
  "shorts": [
   {
+   "id": "5TAmQG8ePkA",
+   "title": "1월 월급에서 8,319원 더 빠집니다…국민연금 10%·장기요양료 인상",
+   "kind": "issue",
+   "published": "2026-12-29T22:51:49+00:00",
+   "date": "2026-12-30",
+   "slot": "07:30",
+   "link": "https://www.youtube.com/shorts/5TAmQG8ePkA"
+  },
+  {
    "id": "jXDc2XVLA3U",
    "title": "정가 17,200원 탐사 주방세제 4개, 오늘 8,130원… 단점은 '약한 거품'",
    "kind": "coupang",
@@ -636,11 +645,11 @@
     "ig": "07:42"
    },
    "yt": {
-    "done": false,
-    "url": null,
-    "title": null,
+    "done": true,
+    "url": "https://youtube.com/shorts/5TAmQG8ePkA",
+    "title": "1월 월급에서 8,319원 더 빠집니다…국민연금 10%·장기요양료 인상",
     "ep": null,
-    "id": null
+    "id": "5TAmQG8ePkA"
    },
    "th": {
     "done": false,
@@ -787,11 +796,11 @@
    "date": "2026-12-30",
    "weekday": "수",
    "is_today": true,
-   "yt_done": 0,
+   "yt_done": 1,
    "th_done": 0,
    "ig_done": 0,
    "complete_slots": 0,
-   "missing": 18,
+   "missing": 17,
    "slots": [
     {
      "slot": "07:30",
@@ -804,11 +813,11 @@
       "ig": "07:42"
      },
      "yt": {
-      "done": false,
-      "url": null,
-      "title": null,
+      "done": true,
+      "url": "https://youtube.com/shorts/5TAmQG8ePkA",
+      "title": "1월 월급에서 8,319원 더 빠집니다…국민연금 10%·장기요양료 인상",
       "ep": null,
-      "id": null
+      "id": "5TAmQG8ePkA"
      },
      "th": {
       "done": false,
@@ -4521,19 +4530,19 @@
   "source": "사용자 캡처(12-19, ~12/18 집계)"
  },
  "summary": {
-  "shorts_total": 48,
-  "shorts_issue": 29,
+  "shorts_total": 49,
+  "shorts_issue": 30,
   "shorts_coupang": 19,
   "th_total": 86,
   "ig_total": 79,
   "today": "2026-12-30",
-  "today_yt": 0,
+  "today_yt": 1,
   "today_th": 0,
   "today_ig": 0,
   "deals_count": 52,
   "deals_latest": 52,
   "deals_updated": "2026-12-29",
-  "last_published": "2026-12-29T11:27:01+00:00",
+  "last_published": "2026-12-29T22:51:49+00:00",
   "channel": "프리스토리지",
   "channel_url": "https://www.youtube.com/@프리스토리지",
   "threads_url": "https://www.threads.com/@freestorage_kr",
@@ -4541,7 +4550,7 @@
   "deals_url": "https://apthink-cyber.github.io/deals/",
   "partners_id": "AF5328756",
   "target": 150000,
-  "generated_at": "2026-12-30T06:32:47+09:00"
+  "generated_at": "2026-12-30T08:01:28+09:00"
  },
  "benchmark": {
   "title": "살림·절약·생활꿀팁 TOP 100 벤치마킹",
