@@ -1,6 +1,17 @@
 {
  "shorts": [
   {
+   "id": "jXDc2XVLA3U",
+   "title": "정가 17,200원 탐사 주방세제 4개, 오늘 8,130원… 단점은 '약한 거품'",
+   "kind": "coupang",
+   "published": "2026-12-29T11:27:01+00:00",
+   "date": "2026-12-29",
+   "slot": "19:30",
+   "link": "https://www.youtube.com/shorts/jXDc2XVLA3U",
+   "ep": "52",
+   "product": "탐사 주방세제 리필, 1.2L, 4개"
+  },
+  {
    "id": "_qXVMmufTWI",
    "title": "다이소 주방 꿀템의 진실ㄷㄷ…4개 다 해도 8,000원, 리뷰 2,284개",
    "kind": "issue",
@@ -729,11 +740,11 @@
     "ig": "19:54"
    },
    "yt": {
-    "done": false,
-    "url": null,
-    "title": null,
-    "ep": null,
-    "id": null
+    "done": true,
+    "url": "https://www.youtube.com/shorts/jXDc2XVLA3U",
+    "title": "정가 17,200원 탐사 주방세제 4개, 오늘 8,130원… 단점은 '약한 거품'",
+    "ep": "52",
+    "id": "jXDc2XVLA3U"
    },
    "th": {
     "done": false,
@@ -776,11 +787,11 @@
    "date": "2026-12-29",
    "weekday": "화",
    "is_today": true,
-   "yt_done": 4,
+   "yt_done": 5,
    "th_done": 2,
    "ig_done": 2,
    "complete_slots": 2,
-   "missing": 10,
+   "missing": 9,
    "slots": [
     {
      "slot": "07:30",
@@ -897,11 +908,11 @@
       "ig": "19:54"
      },
      "yt": {
-      "done": false,
-      "url": null,
-      "title": null,
-      "ep": null,
-      "id": null
+      "done": true,
+      "url": "https://www.youtube.com/shorts/jXDc2XVLA3U",
+      "title": "정가 17,200원 탐사 주방세제 4개, 오늘 8,130원… 단점은 '약한 거품'",
+      "ep": "52",
+      "id": "jXDc2XVLA3U"
      },
      "th": {
       "done": false,
@@ -3631,6 +3642,19 @@
  ],
  "deals": [
   {
+   "id": 52,
+   "name": "탐사 주방세제 리필, 1.2L, 4개",
+   "point": "정가 17,200→8,130원, 탐사 주방세제 리필 1.2L×4개",
+   "category": "주방·생활",
+   "price": 8130,
+   "listPrice": 17200,
+   "discount": 53,
+   "url": "https://link.coupang.com/a/jSoLfNIvxA",
+   "updated": "2026-12-29",
+   "reason": "탐사 주방세제 리필, 1.2L, 4개입니다. 2026년 12월 29일 오늘의 골드박스 특가로 8,130원(정가 17,200원, 53% 할인, 와우회원 7,330원·57% 할인, 100ml당 152원, 로켓배송)입니다. 골드박스에 5번째 등장했고 와우회원 7,330원은 ",
+   "image": "images/p52.jpg"
+  },
+  {
    "id": 51,
    "name": "코멧 키친 티타늄코팅 후라이팬, 28 cm, 1개",
    "point": "정가 25,000→12,790원, 코멧 티타늄 후라이팬 28cm",
@@ -4211,7 +4235,7 @@
    "listPrice": 17800,
    "discount": 38,
    "url": "https://link.coupang.com/a/jiRw4AFvHg",
-   "updated": "2026-12-27",
+   "updated": "2026-12-29",
    "reason": "김장철 할머니·엄마 조끼로 인기, 꽃무늬 누빔에 무료배송 10,900원(38% 할인) — 상품평 799개 평점 4.5",
    "image": "images/p7.jpg"
   },
@@ -4224,7 +4248,7 @@
    "listPrice": null,
    "discount": 31,
    "url": "https://link.coupang.com/a/jhWPexWT4m",
-   "updated": "2026-12-27",
+   "updated": "2026-12-29",
    "reason": "선 없이 책상에 두는 충전식 500ml 가습기, 듀얼 분사에 무드등까지 2만 원대",
    "image": "images/p6.jpg"
   },
@@ -4237,7 +4261,7 @@
    "listPrice": 28500,
    "discount": 41,
    "url": "https://link.coupang.com/a/jgeYrAvo3E",
-   "updated": "2026-12-27",
+   "updated": "2026-12-29",
    "reason": "모니터 위에 얹기만 하면 화면 반사 없이 책상만 밝히는 1만 원대 눈편한 조명",
    "image": "images/p5.jpg"
   },
@@ -4250,7 +4274,7 @@
    "listPrice": 22500,
    "discount": 28,
    "url": "https://link.coupang.com/a/jfAE5cr86m",
-   "updated": "2026-12-27",
+   "updated": "2026-12-29",
    "reason": "C타입 포트 부족할 때 HDMI·USB 한 번에 해결하는 5포트 허브",
    "image": "images/p4.jpg"
   },
@@ -4263,7 +4287,7 @@
    "listPrice": 32000,
    "discount": 15,
    "url": "https://link.coupang.com/a/jfADC6vWoK",
-   "updated": "2026-12-27",
+   "updated": "2026-12-29",
    "reason": "오래 마우스 잡아도 손목 편한 저소음 충전식 버티컬 마우스",
    "image": "images/p3.jpg"
   },
@@ -4276,7 +4300,7 @@
    "listPrice": null,
    "discount": null,
    "url": "https://link.coupang.com/a/jfACk4qBpY",
-   "updated": "2026-12-27",
+   "updated": "2026-12-29",
    "reason": "노트북·폰·워치 한 번에 65W 초고속 충전, 책상 위 선 정리 끝",
    "image": "images/p2.jpg"
   },
@@ -4289,7 +4313,7 @@
    "listPrice": null,
    "discount": null,
    "url": "https://link.coupang.com/a/jfAAUo3fiu",
-   "updated": "2026-12-27",
+   "updated": "2026-12-29",
    "reason": "목·어깨 뻐근할 때 시선 높이 딱 잡아 주는 1만 원대 국민 거치대",
    "image": "images/p1.jpg"
   }
@@ -4329,19 +4353,19 @@
   "source": "사용자 캡처(12-19, ~12/18 집계)"
  },
  "summary": {
-  "shorts_total": 47,
+  "shorts_total": 48,
   "shorts_issue": 29,
-  "shorts_coupang": 18,
+  "shorts_coupang": 19,
   "th_total": 86,
   "ig_total": 79,
   "today": "2026-12-29",
-  "today_yt": 4,
+  "today_yt": 5,
   "today_th": 2,
   "today_ig": 2,
-  "deals_count": 51,
-  "deals_latest": 51,
-  "deals_updated": "2026-12-27",
-  "last_published": "2026-12-29T08:51:06+00:00",
+  "deals_count": 52,
+  "deals_latest": 52,
+  "deals_updated": "2026-12-29",
+  "last_published": "2026-12-29T11:27:01+00:00",
   "channel": "프리스토리지",
   "channel_url": "https://www.youtube.com/@프리스토리지",
   "threads_url": "https://www.threads.com/@freestorage_kr",
@@ -4349,7 +4373,7 @@
   "deals_url": "https://apthink-cyber.github.io/deals/",
   "partners_id": "AF5328756",
   "target": 150000,
-  "generated_at": "2026-12-29T17:55:57+09:00"
+  "generated_at": "2026-12-29T20:29:34+09:00"
  },
  "benchmark": {
   "title": "살림·절약·생활꿀팁 TOP 100 벤치마킹",
