@@ -1,30 +1,30 @@
 {
- "title": "쓰레드(Threads) 살림·절약·생활꿀팁 TOP 72 벤치마킹",
+ "title": "쓰레드(Threads) 살림·절약·생활꿀팁 TOP 77 벤치마킹",
  "platform": "threads",
- "description": "실제 한국 살림·절약·생활꿀팁·가성비·자취 Threads 계정 중 2026-12-27~29 기준 게시물 활동이 확인된 72곳을 팔로워 순으로 정리하고, 첫 줄 텍스트 후킹·줄바꿈·댓글 키워드 DM·첫 댓글 링크 등 Threads 성공 공식과 우리 채널(프리스토리지) 반영 전·후를 비교합니다.",
- "method": "Threads 임베드 프로필로 후보 127곳의 팔로워 표시값을 확인하고(2026-12-27~29), 웹 검색으로 찾은 Threads-native 살림·절약 계정 약 60곳을 더한 뒤, 프로필·최신 게시물을 직접 열어(web_fetch, 2026-12-27) 최근 게시가 확인된 계정만 수록했습니다. Threads 프로필은 있으나 게시물이 없거나 오래된(2024~2025년) 계정 21곳은 제외 목록에 기록했습니다. 목표 100곳 대비 72곳만 활동이 확인돼 정직하게 72곳을 수록하며, 18곳은 최신 게시 시점만 확인하고 대표 문구는 수집하지 못했습니다.",
- "verified_at": "2026-12-29",
+ "description": "실제 한국 살림·절약·생활꿀팁·가성비·자취 Threads 계정 중 2026-12-27~30 기준 게시물 활동이 확인된 77곳을 팔로워 순으로 정리하고, 첫 줄 텍스트 후킹·줄바꿈·댓글 키워드 DM·첫 댓글 링크 등 Threads 성공 공식과 우리 채널(프리스토리지) 반영 전·후를 비교합니다.",
+ "method": "Threads 임베드 프로필로 후보 127곳의 팔로워 표시값을 확인하고(2026-12-27~30), 웹 검색으로 찾은 Threads-native 살림·절약 계정 약 60곳을 더한 뒤, 프로필·최신 게시물을 직접 열어(web_fetch, 2026-12-27) 최근 게시가 확인된 계정만 수록했습니다. Threads 프로필은 있으나 게시물이 없거나 오래된(2024~2025년) 계정 21곳은 제외 목록에 기록했습니다. 목표 100곳 대비 77곳만 활동이 확인돼 정직하게 77곳을 수록하며, 18곳은 최신 게시 시점만 확인하고 대표 문구는 수집하지 못했습니다.",
+ "verified_at": "2026-12-30",
  "totals": {
-  "channels": 72,
-  "verified": 72,
+  "channels": 77,
+  "verified": 77,
   "target": 100,
-  "total_followers": 1249197,
+  "total_followers": 1252515,
   "followers_ge_100k": 1,
   "followers_ge_50k": 6,
   "followers_ge_10k": 29,
-  "hook_text_verified": 54,
+  "hook_text_verified": 59,
   "excluded_no_recent_posts": 21
  },
  "categories": [
   {
    "key": "A",
    "name": "살림·청소·수납",
-   "count": 15
+   "count": 18
   },
   {
    "key": "B",
    "name": "절약·생활비·짠테크",
-   "count": 12
+   "count": 14
   },
   {
    "key": "C",
@@ -66,7 +66,7 @@
   "dongchae___(14.7K, 2024-11-26 최근)"
  ],
  "insights": [
-  "게시물 활동이 확인된 72곳 중 팔로워 10만 이상 1곳(hommongmong 130K), 5만 이상 5곳, 1만 이상 27곳. Threads는 아직 인스타그램 대비 팔로워 규모가 작고, 1만 이하 살림 전문 계정이 다수입니다.",
+  "게시물 활동이 확인된 77곳 중 팔로워 10만 이상 1곳(hommongmong 130K), 5만 이상 5곳, 1만 이상 27곳. Threads는 아직 인스타그램 대비 팔로워 규모가 작고, 1만 이하 살림 전문 계정이 다수입니다.",
   "인스타그램 100만 팔로워 계정도 Threads에는 게시물이 없거나(jiemma_official·jimmytable__·100ban_88 등) 2024~2025년에 멈춘 경우가 많아, 'Threads 활동'은 별도로 확인해야 합니다(21곳 제외).",
   "Threads-native 성장 계정이 뚜렷합니다 — salimromance_official 26.9K, sallim_gajang 16.6K, kkomi.salim 9.6K, tip__salim 7.5K, gobang.kr 4.3K, woo_percent 2.9K, moneydok_bubu 2.5K, igeo.mollasseo 1.6K 등은 인스타 라이브보다 Threads를 먼저/주로 쓰는 계정입니다.",
   "활성 인스타 크리에이터의 Threads는 '인스타와 다른 가벼운 잡담·질문' 중심입니다 — miracle_eunju119 “꿈꾸던 어른이 되었니? 솔로크리스마스♡♡♡”, jibbab_doumi “울 마님들은 얼마에 가능 인가요??”, appasallim “나 잘못 한거야?🥹”, zzan.boo “2026년 돈 관련해서 가장 잘한 결정 하나만 꼽는다면?”.",
@@ -74,7 +74,8 @@
   "형식은 텍스트 단독이 기본이고, 한 줄 잡담·짧은 문단 줄바꿈·1️⃣2️⃣3️⃣/✔️ 리스트가 주류입니다. 영상 첨부는 일부(lifegooditem “마지막 장면에 뭘까요⁉️”, muhan_.shop “영상 속 제품은 프로필 상단 링크”)에만 쓰입니다.",
   "기한·시각을 박는 문장이 많습니다 — “오늘 자정 마감되어요”(sallim_after_work), “12/17목 오전10시 OPEN”(lifegooditem), “#내일공구마감 일요일 11시 59분”(save_soyul), “12/25 00:00~23:59 단 하루”(simplefty).",
   "2026-12-28 신규 발굴 5곳은 규모는 작지만(집살림 후회노트 412·꿀팁 저장소 80·가성비 연구소 65·생활비 다이어트 23·꿀템연구소 16) ‘4지선다 선택형 질문 + 첫 답글 정답·링크’ 형식이 공통입니다 — “서랍 하나에 가전 설명서와 보증서가 뒤엉킨 집. 버리기 전에 3가지만 보세요”, “[1분 살림 퀴즈 #12] … 정답은 첫 답글에 있어요”, “자취방 바닥이 얼음장 같은 사람? 🧊 1. … 2. … 3. … 4. …”처럼 답하기 쉬운 선택지를 주고 답글로 유도합니다.",
-  "2026-12-29 순환 갱신: 신규 5곳(식비세이버 2,332 · 대충맘 정인 540 · 생활비 절약노트 389 · 살림고 240 · 오늘도 잘 삽니다 102)은 ‘① 오늘의 특가·역대 최저가 N개, 최대 O%↓’ 숫자 리스트형(sikbisaver) ② ‘1년이면 91시간 15분’처럼 개인 경험을 숫자로 환산한 정리 일기+질문(new_salrim) ③ 답하기 쉬운 질문 하나로 답글 유도(jeolyak.note “받고 좋았던 거 뭐야?”) ④ 쇼핑백 접기·비닐장갑 뒤집기 같은 생활꿀팁+팔로우 유도(salim__go) ⑤ ‘외벌이 400으로 올해 1,200 모았다’ 절약 경험담+핫딜방 유도(todayjalsam)로 나뉩니다."
+  "2026-12-29 순환 갱신: 신규 5곳(식비세이버 2,332 · 대충맘 정인 540 · 생활비 절약노트 389 · 살림고 240 · 오늘도 잘 삽니다 102)은 ‘① 오늘의 특가·역대 최저가 N개, 최대 O%↓’ 숫자 리스트형(sikbisaver) ② ‘1년이면 91시간 15분’처럼 개인 경험을 숫자로 환산한 정리 일기+질문(new_salrim) ③ 답하기 쉬운 질문 하나로 답글 유도(jeolyak.note “받고 좋았던 거 뭐야?”) ④ 쇼핑백 접기·비닐장갑 뒤집기 같은 생활꿀팁+팔로우 유도(salim__go) ⑤ ‘외벌이 400으로 올해 1,200 모았다’ 절약 경험담+핫딜방 유도(todayjalsam)로 나뉩니다.",
+  "2026-12-30 순환 갱신: 신규 5곳(엘리슨 홈 1,697 · 소희살림 634 · 월급 지키는 짠테크러 286 · 살림냥 262 · 우리집 잘살기 239)은 ① 다이소 시즌템·제품협찬 리뷰 + ‘어떤 스타일이 마음에 드세요?’ 질문(엘리슨 홈) ② ‘A/B/C 중 어느 쪽이야?’ 선택형 질문·‘살림노트 61번’ 번호 연재(소희살림) ③ ‘실수령 284만 6,200원을 10분 만에 4통장으로’·‘지른 것 14,800원 vs 참은 것 89,000원’ 숫자 결산형(월급 지키는 짠테크러) ④ ‘일요일 저녁 10분 정리 루틴 1·2·3·4’ 체크리스트(살림냥) ⑤ ‘3인 가족 생활비 주25만원 도전 — 오늘 -32,520원, 남은 예산 167,480원’ 주간 가계부 실황(우리집 잘살기)으로 나뉩니다. 21~30위는 팔로워 변동 2곳(미라클식탁 27.9K→28K · 봄집사 21.1K→21.2K)뿐이고, 집도미(솥밥)·꼬미살림(귤 얼려 먹기·밥솥 비프스튜)·봄집사(어그 공구)가 신규 게시를 이어 갔습니다."
  ],
  "success_formulas": [
   {
@@ -497,13 +498,13 @@
    "handle": "miracle_eunju119",
    "name": "미라클식탁 임은주",
    "url": "https://www.threads.com/@miracle_eunju119",
-   "followers": 27900,
-   "followers_display": "27.9K",
+   "followers": 28000,
+   "followers_display": "28K",
    "posts_or_note": "최근 게시 1일 전 · 텍스트 짧은 잡담",
    "format_style": "텍스트 짧은 잡담",
    "hook_pattern": "“꿈꾸던 어른이 되었니? 솔로크리스마스♡♡♡” · “군침이 싹도노 바로 연락옴”",
-   "verified_at": "2026-12-27",
-   "verified_source": "Threads 프로필·최신 게시물 직접 확인(2026-12-27)"
+   "verified_at": "2026-12-30",
+   "verified_source": "Threads 프로필·최신 게시물 직접 확인(2026-12-30)"
   },
   {
    "rank": 22,
@@ -514,11 +515,11 @@
    "url": "https://www.threads.com/@jibbab_doumi",
    "followers": 27000,
    "followers_display": "27K",
-   "posts_or_note": "최근 게시 22시간 전 · 텍스트 잡담+질문",
+   "posts_or_note": "최근 게시 9시간 전 · 텍스트 잡담+질문",
    "format_style": "텍스트 잡담+질문",
-   "hook_pattern": "“아놔~ 느낌에 200만원이면 될듯요🤣 울 마님들은 얼마에 가능 인가요??ㅎㅎㅎ #마누라 #빌려주기”",
-   "verified_at": "2026-12-27",
-   "verified_source": "Threads 프로필·최신 게시물 직접 확인(2026-12-27)"
+   "hook_pattern": "“아~요 솥밥 징챠 너무너무 맛있어요😍 시오콤부 버터를 만들어 올려 먹으니 세상에 이런 꿀맛이 없네융🫠💕 1️⃣불린 쌀과 물 1:1비율로 넣고 올리브오일 1바퀴, 쯔유2스푼 넣고 섞어서 중강불로 끓으면 2️⃣한번 섞어주고 불 중약불로 낮춰 10분 끓여주고 약불로 5-10분 뒀다가 불끄고 3️⃣다진 쪽파 많이, 구운 스테이크 올리고 …” · “🔥 추가수량 화이트 품절 임박‼️ 오늘자정 큰용기 하나 더 드리는 최저가 공구 마감합니다🚨”",
+   "verified_at": "2026-12-30",
+   "verified_source": "Threads 프로필·최신 게시물 직접 확인(2026-12-30)"
   },
   {
    "rank": 23,
@@ -532,8 +533,8 @@
    "posts_or_note": "최근 게시 2026-03-13 · 텍스트+이미지",
    "format_style": "텍스트+이미지",
    "hook_pattern": "“또! 나만 몰랐던 차량꿀템 3가지👇 📌'차량' 남겨주시면 즉시 발송해드려요✨”",
-   "verified_at": "2026-12-27",
-   "verified_source": "Threads 프로필 임베드(팔로워) + 웹 검색 최신 게시물 교차 확인(2026-12-27)"
+   "verified_at": "2026-12-30",
+   "verified_source": "Threads 프로필·최신 게시물 직접 확인(2026-12-30)"
   },
   {
    "rank": 24,
@@ -547,8 +548,8 @@
    "posts_or_note": "최근 게시 2026-10-05 · 텍스트 일화+질문",
    "format_style": "텍스트 일화+질문",
    "hook_pattern": "“아 ~ 이거 내가 잘못 한건가? 오늘 첫째 아들이랑 보드게임을 했어 … 나 잘못 한거야? 🥹”",
-   "verified_at": "2026-12-27",
-   "verified_source": "Threads 프로필·최신 게시물 직접 확인(2026-12-27)"
+   "verified_at": "2026-12-30",
+   "verified_source": "Threads 프로필·최신 게시물 직접 확인(2026-12-30)"
   },
   {
    "rank": 25,
@@ -557,13 +558,13 @@
    "handle": "bomzipsa",
    "name": "봄집사👨🏻‍💼 깔끔한 살림 | 생활꿀팁 🌈",
    "url": "https://www.threads.com/@bomzipsa",
-   "followers": 21100,
-   "followers_display": "21.1K",
-   "posts_or_note": "최근 게시 1일 전 · 텍스트",
+   "followers": 21200,
+   "followers_display": "21.2K",
+   "posts_or_note": "최근 게시 3일 전 · 텍스트",
    "format_style": "텍스트",
-   "hook_pattern": "“🤎 추워지면서 부쩍 많이 찾으시는 어그! 올해 새롭게 출시된 신상 라인업부터…”",
-   "verified_at": "2026-12-27",
-   "verified_source": "Threads 프로필·최신 게시물 직접 확인(2026-12-27)"
+   "hook_pattern": "“🤎 추워지면서 부쩍 많이 찾으시는 어그! 올해 새롭게 출시된 신상 라인업부터 꾸준히 사랑받는 스테디셀러까지 … 📌 배송 안내 현재 주문 폭주로 인해 배송까지 약 2주 정도 소요 … 🤎 어그 공구 진행 중 프로필 링크에서 전체 라인업 확인해 주세요!” · “‹오늘공구마감› 발레 커트러리 … 받는 사람은 비싸 보인다고 좋아하고 주는 사람은 가격 부담이 적어서 더 좋은 선물 🎁”",
+   "verified_at": "2026-12-30",
+   "verified_source": "Threads 프로필·최신 게시물 직접 확인(2026-12-30)"
   },
   {
    "rank": 26,
@@ -577,8 +578,8 @@
    "posts_or_note": "최근 게시 2026-12-18 · 텍스트+이미지",
    "format_style": "텍스트+이미지",
    "hook_pattern": "“#내일공구마감 일요일 11시 59분 냉장고 계란 칸, 한번 열어 보세요. 계란 몇 알 남았나요? 🥚”",
-   "verified_at": "2026-12-27",
-   "verified_source": "Threads 프로필·최신 게시물 직접 확인(2026-12-27)"
+   "verified_at": "2026-12-30",
+   "verified_source": "Threads 프로필·최신 게시물 직접 확인(2026-12-30)"
   },
   {
    "rank": 27,
@@ -589,11 +590,11 @@
    "url": "https://www.threads.com/@good_tip_issue",
    "followers": 18500,
    "followers_display": "18.5K",
-   "posts_or_note": "최근 게시 8시간 전 · 텍스트 한 줄",
+   "posts_or_note": "최근 게시 2일 전 · 텍스트 한 줄",
    "format_style": "텍스트 한 줄",
    "hook_pattern": "“아니 교장쌤보다 더.... #고딩형사 #1월13일대개봉” · “미나리 곰탕이 1위였어🍲”",
-   "verified_at": "2026-12-27",
-   "verified_source": "Threads 프로필·최신 게시물 직접 확인(2026-12-27)"
+   "verified_at": "2026-12-30",
+   "verified_source": "Threads 프로필·최신 게시물 직접 확인(2026-12-30)"
   },
   {
    "rank": 28,
@@ -607,8 +608,8 @@
    "posts_or_note": "최근 게시 2026-12-18 · 텍스트 단독",
    "format_style": "텍스트 단독",
    "hook_pattern": "“2026년 돈 관련해서 가장 잘한 결정 하나만 꼽는다면?” · “ETF, 많이 넣는 사람이 이기는 게 아니에요. 오래 넣는 사람이 이깁니다”",
-   "verified_at": "2026-12-27",
-   "verified_source": "Threads 프로필·최신 게시물 직접 확인(2026-12-27)"
+   "verified_at": "2026-12-30",
+   "verified_source": "Threads 프로필·최신 게시물 직접 확인(2026-12-30)"
   },
   {
    "rank": 29,
@@ -619,11 +620,11 @@
    "url": "https://www.threads.com/@sallim_gajang",
    "followers": 16600,
    "followers_display": "16.6K",
-   "posts_or_note": "최근 게시 4일 전 · 텍스트 단독",
+   "posts_or_note": "최근 게시 6일 전 · 텍스트 단독",
    "format_style": "텍스트 단독",
    "hook_pattern": "“이건 무조건 다 따라사요! 📣아무 댓글 남겨주시면 최저가 구매링크 바로 보내드릴게요! 여러분! 이런 칼 보셨어요? 오픈하면 품절되는 테이블나이프인데…”",
-   "verified_at": "2026-12-27",
-   "verified_source": "Threads 프로필·최신 게시물 직접 확인(2026-12-27)"
+   "verified_at": "2026-12-30",
+   "verified_source": "Threads 프로필·최신 게시물 직접 확인(2026-12-30)"
   },
   {
    "rank": 30,
@@ -634,11 +635,11 @@
    "url": "https://www.threads.com/@kkomi.salim",
    "followers": 9620,
    "followers_display": "9,620",
-   "posts_or_note": "최근 게시 2일 전 · 텍스트+이미지",
+   "posts_or_note": "최근 게시 1일 전 · 텍스트+이미지",
    "format_style": "텍스트+이미지",
-   "hook_pattern": "“반죽 없는 피자? … 레시피는 댓글에 남길게🤗” · “💛 2027 고정지출 달력표 💬 댓글 아무거나 남겨주시면 양식 보내드릴게요! 🎁”",
-   "verified_at": "2026-12-27",
-   "verified_source": "Threads 프로필 임베드(팔로워) + 웹 검색 최신 게시물 교차 확인(2026-12-27)"
+   "hook_pattern": "“귤 사면 다 먹을때쯤이면 한두개 상하더라고 그래서 이젠 사자마자 얼려서 보관하니까 버리는 거 없고 다양하게 먹을 수 있어서 좋아 💚 레시피는 댓글에 남길게🤗” · “반죽 없는 피자? 단호박 무스 또띠아 피자 레시피는 댓글에 남길게🤗” · “칼질 없이 간단하게 만드는 비프스튜 💚 야채도 통째로 넣어 취사 버튼 한번이면 끝!!~ 레시피는 댓글에 남길게🤗”",
+   "verified_at": "2026-12-30",
+   "verified_source": "Threads 프로필·최신 게시물 직접 확인(2026-12-30)"
   },
   {
    "rank": 31,
@@ -732,6 +733,21 @@
   },
   {
    "rank": 37,
+   "category": "A",
+   "category_name": "살림·청소·수납",
+   "handle": "_eilison_home",
+   "name": "엘리슨 홈| 정리수납ㆍ살림꿀템",
+   "url": "https://www.threads.com/@_eilison_home",
+   "followers": 1697,
+   "followers_display": "1,697",
+   "posts_or_note": "최근 게시 2026-12-21 · 텍스트+사진 살림일기·다이소 리뷰",
+   "format_style": "텍스트+사진 살림일기·다이소 리뷰",
+   "hook_pattern": "“🎀 다이소에 크리스마스용품 미쳤다 … 트리 장식부터 반짝이는 오너먼트, 아기자기한 소품까지 … 여러분은 어떤 크리스마스 소품이 가장 마음에 드시나요?” · “제품협찬 🎀 빨래걱정은 이제 그만! 보타닉베일 실내건조 세탁세제&섬유유연제 … 🌻탈취원료가 악취유발 분자를 가두며 … ✅️저자극 테스트 완료” · “🎀 소소하지만 행복한 일상이 되길.... 햇살이 잘 드는 거실을 보면 왠지 웃음이 살포시 나고 기분이 좋아진다”",
+   "verified_at": "2026-12-30",
+   "verified_source": "Threads 프로필·최신 게시물 직접 확인(2026-12-30)"
+  },
+  {
+   "rank": 38,
    "category": "C",
    "category_name": "생활꿀팁·노하우",
    "handle": "igeo.mollasseo",
@@ -746,7 +762,7 @@
    "verified_source": "Threads 프로필 임베드(팔로워) + 웹 검색 최신 게시물 교차 확인(2026-12-27)"
   },
   {
-   "rank": 38,
+   "rank": 39,
    "category": "B",
    "category_name": "절약·생활비·짠테크",
    "handle": "kkbenefit",
@@ -761,7 +777,7 @@
    "verified_source": "Threads 프로필·최신 게시물 직접 확인(2026-12-27)"
   },
   {
-   "rank": 39,
+   "rank": 40,
    "category": "B",
    "category_name": "절약·생활비·짠테크",
    "handle": "half__salim___",
@@ -776,7 +792,7 @@
    "verified_source": "Threads 프로필·최신 게시물 직접 확인(2026-12-27)"
   },
   {
-   "rank": 40,
+   "rank": 41,
    "category": "D",
    "category_name": "가성비·다이소·쿠팡템",
    "handle": "kimhc6807",
@@ -791,7 +807,7 @@
    "verified_source": "Threads 프로필·최신 게시물 직접 확인(2026-12-27)"
   },
   {
-   "rank": 41,
+   "rank": 42,
    "category": "E",
    "category_name": "1인가구·자취·주방",
    "handle": "jachwi_hacker",
@@ -806,7 +822,7 @@
    "verified_source": "Threads 프로필·최신 게시물 직접 확인(2026-12-27)"
   },
   {
-   "rank": 42,
+   "rank": 43,
    "category": "B",
    "category_name": "절약·생활비·짠테크",
    "handle": "mymoney_log",
@@ -821,7 +837,22 @@
    "verified_source": "Threads 프로필 임베드(팔로워) + 웹 검색 최신 게시물 교차 확인(2026-12-27)"
   },
   {
-   "rank": 43,
+   "rank": 44,
+   "category": "A",
+   "category_name": "살림·청소·수납",
+   "handle": "sohee_salim",
+   "name": "소희살림 | 자취·살림 꿀팁 🌷",
+   "url": "https://www.threads.com/@sohee_salim",
+   "followers": 634,
+   "followers_display": "634",
+   "posts_or_note": "최근 게시 17시간 전 · 텍스트 살림노트·질문형",
+   "format_style": "텍스트 살림노트·질문형",
+   "hook_pattern": "“대체로 맑은 화요일 소파는 어떻게 관리해? 🪄 A 커버를 벗겨 세탁한다 B 청소기로 먼지를 빨아들인다 C 쿠션을 털고 햇볕에 말린다 다들 어느 쪽이야?” · “살림노트 61번 🏮 … 욕실 매트는 쓰고 나서 물기를 털고 걸어서 말리기 매트 아래 바닥도 물기를 닦아 두기 …” · “대체로 맑은 화요일 신발장 정리 같이 이야기할 스친 찾아 💌 신발 자리 나누는 법이랑 신발장 냄새 잡는 요령”",
+   "verified_at": "2026-12-30",
+   "verified_source": "Threads 프로필·최신 게시물 직접 확인(2026-12-30)"
+  },
+  {
+   "rank": 45,
    "category": "A",
    "category_name": "살림·청소·수납",
    "handle": "new_salrim",
@@ -836,7 +867,7 @@
    "verified_source": "Threads 프로필·최신 게시물 직접 확인(2026-12-29)"
   },
   {
-   "rank": 44,
+   "rank": 46,
    "category": "A",
    "category_name": "살림·청소·수납",
    "handle": "huhoe.note",
@@ -851,7 +882,7 @@
    "verified_source": "Threads 프로필·최신 게시물 직접 확인(2026-12-28)"
   },
   {
-   "rank": 45,
+   "rank": 47,
    "category": "B",
    "category_name": "절약·생활비·짠테크",
    "handle": "jeolyak.note",
@@ -866,7 +897,7 @@
    "verified_source": "Threads 프로필·최신 게시물 직접 확인(2026-12-29)"
   },
   {
-   "rank": 46,
+   "rank": 48,
    "category": "D",
    "category_name": "가성비·다이소·쿠팡템",
    "handle": "oneul_sallimtem",
@@ -881,7 +912,37 @@
    "verified_source": "Threads 프로필·최신 게시물 직접 확인(2026-12-27)"
   },
   {
-   "rank": 47,
+   "rank": 49,
+   "category": "B",
+   "category_name": "절약·생활비·짠테크",
+   "handle": "jjan.saver",
+   "name": "월급 지키는 짠테크러",
+   "url": "https://www.threads.com/@jjan.saver",
+   "followers": 286,
+   "followers_display": "286",
+   "posts_or_note": "최근 게시 9시간 전 · 텍스트 무지출 챌린지·숫자 결산형",
+   "format_style": "텍스트 무지출 챌린지·숫자 결산형",
+   "hook_pattern": "“이번 달 실수령 284만 6,200원 들어오자마자 10분 만에 0원으로 만들었어. … 월급날 바로 4개로 찢어버리는 내 배분 공식 그대로 푼다” · “이번 주 결산하다가 심장 덜컹했어. 지른 것 14,800원 vs 참은 것 89,000원 … 충동구매 방어율은 89,000원 방어 성공, 14,800원 지출로 순방어액 74,200원 달성했어” · “편의점에서 파스타 땡길 때 배달앱 켜지 마. 오늘 저녁 3,680원으로 꾸덕한 크림파스타 만들어 먹었거든”",
+   "verified_at": "2026-12-30",
+   "verified_source": "Threads 프로필·최신 게시물 직접 확인(2026-12-30)"
+  },
+  {
+   "rank": 50,
+   "category": "A",
+   "category_name": "살림·청소·수납",
+   "handle": "salim_nyang",
+   "name": "살림냥 | 생활꿀템 | 생활용품 리뷰",
+   "url": "https://www.threads.com/@salim_nyang",
+   "followers": 262,
+   "followers_display": "262",
+   "posts_or_note": "최근 게시 2026-12-20 · 텍스트 정리 루틴·소통형",
+   "format_style": "텍스트 정리 루틴·소통형",
+   "hook_pattern": "“일요일 저녁 10분 정리 루틴 ✨ 1. 현관 신발 정리 2. 싱크대 비우기 3. 거실 바닥 물건 제자리 4. 내일 입을 옷 꺼내두기 월요일 아침이 훨씬 가벼워져” · “주말 끝나는 거 실화야? 😭 월요일 생각하면 벌써 피곤해 스친들은 일요일 밤에 뭐 하면서 마음 달래?” · “살림냥 스레드 천명 프로젝트 시작할게 🐱 인스타에서는 살림꿀팁 올리는 살림냥인데 스레드는 친구가 별로 없어서 이제부터 제대로 소통해보려고 해”",
+   "verified_at": "2026-12-30",
+   "verified_source": "Threads 프로필·최신 게시물 직접 확인(2026-12-30)"
+  },
+  {
+   "rank": 51,
    "category": "C",
    "category_name": "생활꿀팁·노하우",
    "handle": "salim__go",
@@ -896,7 +957,22 @@
    "verified_source": "Threads 프로필·최신 게시물 직접 확인(2026-12-29)"
   },
   {
-   "rank": 48,
+   "rank": 52,
+   "category": "B",
+   "category_name": "절약·생활비·짠테크",
+   "handle": "u._.juuun",
+   "name": "우리집 잘살기",
+   "url": "https://www.threads.com/@u._.juuun",
+   "followers": 239,
+   "followers_display": "239",
+   "posts_or_note": "최근 게시 8시간 전 · 텍스트 주간 가계부·생활비 도전 기록",
+   "format_style": "텍스트 주간 가계부·생활비 도전 기록",
+   "hook_pattern": "“<<3인 가족 생활비 주25만원 도전🐰🐰🐯>> 📌12월 5주차 [Tuesday] • 점심 -0원(점심식대) • 저녁장보기 -13,480원(양배추+상추+닭다리살) • 쿠팡 -19,040원 … 오늘 -32,520원 총 누적 💶 -82,520원 남은 예산 💰 167,480원” · “🏆오늘의 잘한 소비: 엄마표 반찬으로 든든하게 저녁 0원” · “이번주 24,687원 오버...🥲 방학때 돌봄비 지출한걸로 생각. 정신승리🫣”",
+   "verified_at": "2026-12-30",
+   "verified_source": "Threads 프로필·최신 게시물 직접 확인(2026-12-30)"
+  },
+  {
+   "rank": 53,
    "category": "E",
    "category_name": "1인가구·자취·주방",
    "handle": "firsthome.note",
@@ -911,7 +987,7 @@
    "verified_source": "Threads 프로필·최신 게시물 직접 확인(2026-12-27)"
   },
   {
-   "rank": 49,
+   "rank": 54,
    "category": "C",
    "category_name": "생활꿀팁·노하우",
    "handle": "_quiett_",
@@ -926,7 +1002,7 @@
    "verified_source": "Threads 프로필 임베드(팔로워) + 웹 검색 최신 게시물 교차 확인(2026-12-27)"
   },
   {
-   "rank": 50,
+   "rank": 55,
    "category": "C",
    "category_name": "생활꿀팁·노하우",
    "handle": "thelove_housewife",
@@ -941,7 +1017,7 @@
    "verified_source": "Threads 프로필 임베드(팔로워) + 웹 검색 최신 게시물 교차 확인(2026-12-27)"
   },
   {
-   "rank": 51,
+   "rank": 56,
    "category": "B",
    "category_name": "절약·생활비·짠테크",
    "handle": "todayjalsam",
@@ -956,7 +1032,7 @@
    "verified_source": "Threads 프로필·최신 게시물 직접 확인(2026-12-29)"
   },
   {
-   "rank": 52,
+   "rank": 57,
    "category": "E",
    "category_name": "1인가구·자취·주방",
    "handle": "after6.jachwi",
@@ -971,7 +1047,7 @@
    "verified_source": "Threads 프로필 임베드(팔로워) + 웹 검색 최신 게시물 교차 확인(2026-12-27)"
   },
   {
-   "rank": 53,
+   "rank": 58,
    "category": "D",
    "category_name": "가성비·다이소·쿠팡템",
    "handle": "just_1_items",
@@ -986,7 +1062,7 @@
    "verified_source": "Threads 프로필 임베드(팔로워) + 웹 검색 최신 게시물 교차 확인(2026-12-27)"
   },
   {
-   "rank": 54,
+   "rank": 59,
    "category": "E",
    "category_name": "1인가구·자취·주방",
    "handle": "honey_tip1004",
@@ -1001,7 +1077,7 @@
    "verified_source": "Threads 프로필·최신 게시물 직접 확인(2026-12-28)"
   },
   {
-   "rank": 55,
+   "rank": 60,
    "category": "E",
    "category_name": "1인가구·자취·주방",
    "handle": "jachibang.log",
@@ -1016,7 +1092,7 @@
    "verified_source": "Threads 프로필 임베드(팔로워) + 웹 검색 최신 게시물 교차 확인(2026-12-27)"
   },
   {
-   "rank": 56,
+   "rank": 61,
    "category": "A",
    "category_name": "살림·청소·수납",
    "handle": "salimjari.note",
@@ -1031,7 +1107,7 @@
    "verified_source": "Threads 프로필 임베드(팔로워) + 웹 검색 최신 게시물 교차 확인(2026-12-27)"
   },
   {
-   "rank": 57,
+   "rank": 62,
    "category": "C",
    "category_name": "생활꿀팁·노하우",
    "handle": "cost_research_lab",
@@ -1046,7 +1122,7 @@
    "verified_source": "Threads 프로필·최신 게시물 직접 확인(2026-12-28)"
   },
   {
-   "rank": 58,
+   "rank": 63,
    "category": "E",
    "category_name": "1인가구·자취·주방",
    "handle": "oneroom.mate",
@@ -1061,7 +1137,7 @@
    "verified_source": "Threads 프로필 임베드(팔로워) + 웹 검색 최신 게시물 교차 확인(2026-12-27)"
   },
   {
-   "rank": 59,
+   "rank": 64,
    "category": "A",
    "category_name": "살림·청소·수납",
    "handle": "salim_haru",
@@ -1076,7 +1152,7 @@
    "verified_source": "Threads 프로필 임베드(팔로워) + 웹 검색 최신 게시물 교차 확인(2026-12-27)"
   },
   {
-   "rank": 60,
+   "rank": 65,
    "category": "D",
    "category_name": "가성비·다이소·쿠팡템",
    "handle": "o.ggultem",
@@ -1091,7 +1167,7 @@
    "verified_source": "Threads 프로필 임베드(팔로워) + 웹 검색 최신 게시물 교차 확인(2026-12-27)"
   },
   {
-   "rank": 61,
+   "rank": 66,
    "category": "A",
    "category_name": "살림·청소·수납",
    "handle": "salim.checklist",
@@ -1106,7 +1182,7 @@
    "verified_source": "Threads 프로필 임베드(팔로워) + 웹 검색 최신 게시물 교차 확인(2026-12-27)"
   },
   {
-   "rank": 62,
+   "rank": 67,
    "category": "C",
    "category_name": "생활꿀팁·노하우",
    "handle": "oneul.dangsin.ege",
@@ -1121,7 +1197,7 @@
    "verified_source": "Threads 프로필 임베드(팔로워) + 웹 검색 최신 게시물 교차 확인(2026-12-27)"
   },
   {
-   "rank": 63,
+   "rank": 68,
    "category": "B",
    "category_name": "절약·생활비·짠테크",
    "handle": "livingdiet_kr",
@@ -1136,7 +1212,7 @@
    "verified_source": "Threads 프로필·최신 게시물 직접 확인(2026-12-28)"
   },
   {
-   "rank": 64,
+   "rank": 69,
    "category": "D",
    "category_name": "가성비·다이소·쿠팡템",
    "handle": "ggul.temtoday",
@@ -1151,7 +1227,7 @@
    "verified_source": "Threads 프로필 임베드(팔로워) + 웹 검색 최신 게시물 교차 확인(2026-12-27)"
   },
   {
-   "rank": 65,
+   "rank": 70,
    "category": "D",
    "category_name": "가성비·다이소·쿠팡템",
    "handle": "kkultems_pick",
@@ -1166,7 +1242,7 @@
    "verified_source": "Threads 프로필·최신 게시물 직접 확인(2026-12-28)"
   },
   {
-   "rank": 66,
+   "rank": 71,
    "category": "A",
    "category_name": "살림·청소·수납",
    "handle": "soso.salim.note",
@@ -1181,7 +1257,7 @@
    "verified_source": "Threads 프로필 임베드(팔로워) + 웹 검색 최신 게시물 교차 확인(2026-12-27)"
   },
   {
-   "rank": 67,
+   "rank": 72,
    "category": "D",
    "category_name": "가성비·다이소·쿠팡템",
    "handle": "vividly_honey_tem",
@@ -1196,7 +1272,7 @@
    "verified_source": "Threads 프로필 임베드(팔로워) + 웹 검색 최신 게시물 교차 확인(2026-12-27)"
   },
   {
-   "rank": 68,
+   "rank": 73,
    "category": "C",
    "category_name": "생활꿀팁·노하우",
    "handle": "scq.kr",
@@ -1211,7 +1287,7 @@
    "verified_source": "Threads 프로필 임베드(팔로워) + 웹 검색 최신 게시물 교차 확인(2026-12-27)"
   },
   {
-   "rank": 69,
+   "rank": 74,
    "category": "D",
    "category_name": "가성비·다이소·쿠팡템",
    "handle": "salimpick_daily",
@@ -1226,7 +1302,7 @@
    "verified_source": "Threads 프로필 임베드(팔로워) + 웹 검색 최신 게시물 교차 확인(2026-12-27)"
   },
   {
-   "rank": 70,
+   "rank": 75,
    "category": "D",
    "category_name": "가성비·다이소·쿠팡템",
    "handle": "salim.ggultem.note",
@@ -1241,7 +1317,7 @@
    "verified_source": "Threads 프로필 임베드(팔로워) + 웹 검색 최신 게시물 교차 확인(2026-12-27)"
   },
   {
-   "rank": 71,
+   "rank": 76,
    "category": "D",
    "category_name": "가성비·다이소·쿠팡템",
    "handle": "popo___tem",
@@ -1256,7 +1332,7 @@
    "verified_source": "Threads 프로필 임베드(팔로워) + 웹 검색 최신 게시물 교차 확인(2026-12-27)"
   },
   {
-   "rank": 72,
+   "rank": 77,
    "category": "C",
    "category_name": "생활꿀팁·노하우",
    "handle": "dailyhoney_tip",
