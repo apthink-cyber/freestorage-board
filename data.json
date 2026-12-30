@@ -1,6 +1,16 @@
 {
  "shorts": [
   {
+   "id": "mcFWL1f1Swk",
+   "title": "겨울 욕실 냄새, 방향제로 덮지 마세요…봉수 50mm, 17주면 바닥납니다",
+   "kind": "issue",
+   "published": "2026-12-30T02:17:30+00:00",
+   "date": "2026-12-30",
+   "slot": "11:00",
+   "link": "https://www.youtube.com/shorts/mcFWL1f1Swk",
+   "instagram_url": "https://www.instagram.com/reel/DhjkQoJv0eJ/"
+  },
+  {
    "id": "5TAmQG8ePkA",
    "title": "1월 월급에서 8,319원 더 빠집니다…국민연금 10%·장기요양료 인상",
    "kind": "issue",
@@ -646,7 +656,7 @@
    },
    "yt": {
     "done": true,
-    "url": "https://youtube.com/shorts/5TAmQG8ePkA",
+    "url": "https://www.youtube.com/shorts/5TAmQG8ePkA",
     "title": "1월 월급에서 8,319원 더 빠집니다…국민연금 10%·장기요양료 인상",
     "ep": null,
     "id": "5TAmQG8ePkA"
@@ -656,8 +666,8 @@
     "url": null
    },
    "ig": {
-    "done": false,
-    "url": null
+    "done": true,
+    "url": "https://www.instagram.com/reel/DhjNi_dPN6l/"
    }
   },
   {
@@ -671,19 +681,19 @@
     "ig": "11:12"
    },
    "yt": {
-    "done": false,
-    "url": null,
-    "title": null,
+    "done": true,
+    "url": "https://www.youtube.com/shorts/mcFWL1f1Swk",
+    "title": "겨울 욕실 냄새, 방향제로 덮지 마세요…봉수 50mm, 17주면 바닥납니다",
     "ep": null,
-    "id": null
+    "id": "mcFWL1f1Swk"
    },
    "th": {
     "done": false,
     "url": null
    },
    "ig": {
-    "done": false,
-    "url": null
+    "done": true,
+    "url": "https://www.instagram.com/reel/DhjkQoJv0eJ/"
    }
   },
   {
@@ -796,11 +806,11 @@
    "date": "2026-12-30",
    "weekday": "수",
    "is_today": true,
-   "yt_done": 1,
+   "yt_done": 2,
    "th_done": 0,
-   "ig_done": 0,
+   "ig_done": 2,
    "complete_slots": 0,
-   "missing": 17,
+   "missing": 14,
    "slots": [
     {
      "slot": "07:30",
@@ -814,7 +824,7 @@
      },
      "yt": {
       "done": true,
-      "url": "https://youtube.com/shorts/5TAmQG8ePkA",
+      "url": "https://www.youtube.com/shorts/5TAmQG8ePkA",
       "title": "1월 월급에서 8,319원 더 빠집니다…국민연금 10%·장기요양료 인상",
       "ep": null,
       "id": "5TAmQG8ePkA"
@@ -824,8 +834,8 @@
       "url": null
      },
      "ig": {
-      "done": false,
-      "url": null
+      "done": true,
+      "url": "https://www.instagram.com/reel/DhjNi_dPN6l/"
      }
     },
     {
@@ -839,19 +849,19 @@
       "ig": "11:12"
      },
      "yt": {
-      "done": false,
-      "url": null,
-      "title": null,
+      "done": true,
+      "url": "https://www.youtube.com/shorts/mcFWL1f1Swk",
+      "title": "겨울 욕실 냄새, 방향제로 덮지 마세요…봉수 50mm, 17주면 바닥납니다",
       "ep": null,
-      "id": null
+      "id": "mcFWL1f1Swk"
      },
      "th": {
       "done": false,
       "url": null
      },
      "ig": {
-      "done": false,
-      "url": null
+      "done": true,
+      "url": "https://www.instagram.com/reel/DhjkQoJv0eJ/"
      }
     },
     {
@@ -4530,19 +4540,19 @@
   "source": "사용자 캡처(12-19, ~12/18 집계)"
  },
  "summary": {
-  "shorts_total": 49,
-  "shorts_issue": 30,
+  "shorts_total": 50,
+  "shorts_issue": 31,
   "shorts_coupang": 19,
   "th_total": 86,
-  "ig_total": 79,
+  "ig_total": 81,
   "today": "2026-12-30",
-  "today_yt": 1,
+  "today_yt": 2,
   "today_th": 0,
-  "today_ig": 0,
+  "today_ig": 2,
   "deals_count": 52,
   "deals_latest": 52,
   "deals_updated": "2026-12-29",
-  "last_published": "2026-12-29T22:51:49+00:00",
+  "last_published": "2026-12-30T02:17:30+00:00",
   "channel": "프리스토리지",
   "channel_url": "https://www.youtube.com/@프리스토리지",
   "threads_url": "https://www.threads.com/@freestorage_kr",
@@ -4550,7 +4560,7 @@
   "deals_url": "https://apthink-cyber.github.io/deals/",
   "partners_id": "AF5328756",
   "target": 150000,
-  "generated_at": "2026-12-30T08:01:28+09:00"
+  "generated_at": "2026-12-30T11:27:07+09:00"
  },
  "benchmark": {
   "title": "살림·절약·생활꿀팁 TOP 100 벤치마킹",
