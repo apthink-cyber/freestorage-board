@@ -1,6 +1,15 @@
 {
  "shorts": [
   {
+   "id": "yeoULlaCO-s",
+   "title": "다이소 욕실 꿀템의 진실ㄷㄷ…4개 다 해도 7,000원, 리뷰 1,445개",
+   "kind": "issue",
+   "published": "2026-12-30T08:50:48+00:00",
+   "date": "2026-12-30",
+   "slot": "17:30",
+   "link": "https://www.youtube.com/shorts/yeoULlaCO-s"
+  },
+  {
    "id": "M1pHVfw3tRs",
    "title": "패딩 드라이클리닝 맡기지 마세요…5번이면 보온율 87.3%, 99.8%로 지키는 법",
    "kind": "issue",
@@ -742,11 +751,11 @@
     "ig": "17:42"
    },
    "yt": {
-    "done": false,
-    "url": null,
-    "title": null,
+    "done": true,
+    "url": "https://www.youtube.com/shorts/yeoULlaCO-s",
+    "title": "다이소 욕실 꿀템의 진실ㄷㄷ…4개 다 해도 7,000원, 리뷰 1,445개",
     "ep": null,
-    "id": null
+    "id": "yeoULlaCO-s"
    },
    "th": {
     "done": false,
@@ -815,11 +824,11 @@
    "date": "2026-12-30",
    "weekday": "수",
    "is_today": true,
-   "yt_done": 3,
+   "yt_done": 4,
    "th_done": 0,
    "ig_done": 2,
    "complete_slots": 0,
-   "missing": 13,
+   "missing": 12,
    "slots": [
     {
      "slot": "07:30",
@@ -910,11 +919,11 @@
       "ig": "17:42"
      },
      "yt": {
-      "done": false,
-      "url": null,
-      "title": null,
+      "done": true,
+      "url": "https://www.youtube.com/shorts/yeoULlaCO-s",
+      "title": "다이소 욕실 꿀템의 진실ㄷㄷ…4개 다 해도 7,000원, 리뷰 1,445개",
       "ep": null,
-      "id": null
+      "id": "yeoULlaCO-s"
      },
      "th": {
       "done": false,
@@ -4549,19 +4558,19 @@
   "source": "사용자 캡처(12-19, ~12/18 집계)"
  },
  "summary": {
-  "shorts_total": 51,
-  "shorts_issue": 32,
+  "shorts_total": 52,
+  "shorts_issue": 33,
   "shorts_coupang": 19,
   "th_total": 86,
   "ig_total": 81,
   "today": "2026-12-30",
-  "today_yt": 3,
+  "today_yt": 4,
   "today_th": 0,
   "today_ig": 2,
   "deals_count": 52,
   "deals_latest": 52,
   "deals_updated": "2026-12-29",
-  "last_published": "2026-12-30T05:47:41+00:00",
+  "last_published": "2026-12-30T08:50:48+00:00",
   "channel": "프리스토리지",
   "channel_url": "https://www.youtube.com/@프리스토리지",
   "threads_url": "https://www.threads.com/@freestorage_kr",
@@ -4569,7 +4578,7 @@
   "deals_url": "https://apthink-cyber.github.io/deals/",
   "partners_id": "AF5328756",
   "target": 150000,
-  "generated_at": "2026-12-30T14:53:17+09:00"
+  "generated_at": "2026-12-30T17:56:00+09:00"
  },
  "benchmark": {
   "title": "살림·절약·생활꿀팁 TOP 100 벤치마킹",
