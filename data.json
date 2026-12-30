@@ -1,6 +1,16 @@
 {
  "shorts": [
   {
+   "id": "GH2tIcl1Xq0",
+   "title": "새벽 4시부터 교통비 반값?…모두의카드 확대, 40% 소득공제는 폐지",
+   "kind": "issue",
+   "published": "2026-12-30T22:50:26+00:00",
+   "date": "2026-12-31",
+   "slot": "07:30",
+   "link": "https://www.youtube.com/shorts/GH2tIcl1Xq0",
+   "approx": true
+  },
+  {
    "id": "BXQYxvihmiU",
    "title": "자취생 냉동고 꽉 채우지 마세요…70%·100~150g·12시간, 3단계 정리 루틴",
    "kind": "issue",
@@ -694,18 +704,18 @@
    },
    "yt": {
     "done": true,
-    "url": "https://www.youtube.com/shorts/5TAmQG8ePkA",
-    "title": "1월 월급에서 8,319원 더 빠집니다…국민연금 10%·장기요양료 인상",
+    "url": "https://youtube.com/shorts/GH2tIcl1Xq0",
+    "title": "새벽 4시부터 교통비 반값?…모두의카드 확대, 40% 소득공제는 폐지",
     "ep": null,
-    "id": "5TAmQG8ePkA"
+    "id": "GH2tIcl1Xq0"
    },
    "th": {
     "done": false,
     "url": null
    },
    "ig": {
-    "done": true,
-    "url": "https://www.instagram.com/reel/DhjNi_dPN6l/"
+    "done": false,
+    "url": null
    }
   },
   {
@@ -719,19 +729,19 @@
     "ig": "11:12"
    },
    "yt": {
-    "done": true,
-    "url": "https://www.youtube.com/shorts/mcFWL1f1Swk",
-    "title": "겨울 욕실 냄새, 방향제로 덮지 마세요…봉수 50mm, 17주면 바닥납니다",
+    "done": false,
+    "url": null,
+    "title": null,
     "ep": null,
-    "id": "mcFWL1f1Swk"
+    "id": null
    },
    "th": {
     "done": false,
     "url": null
    },
    "ig": {
-    "done": true,
-    "url": "https://www.instagram.com/reel/DhjkQoJv0eJ/"
+    "done": false,
+    "url": null
    }
   },
   {
@@ -745,19 +755,19 @@
     "ig": "14:42"
    },
    "yt": {
-    "done": true,
-    "url": "https://www.youtube.com/shorts/M1pHVfw3tRs",
-    "title": "패딩 드라이클리닝 맡기지 마세요…5번이면 보온율 87.3%, 99.8%로 지키는 법",
+    "done": false,
+    "url": null,
+    "title": null,
     "ep": null,
-    "id": "M1pHVfw3tRs"
+    "id": null
    },
    "th": {
     "done": false,
     "url": null
    },
    "ig": {
-    "done": true,
-    "url": "https://www.instagram.com/reel/Dhj8ekGBnbP/"
+    "done": false,
+    "url": null
    }
   },
   {
@@ -771,19 +781,19 @@
     "ig": "17:42"
    },
    "yt": {
-    "done": true,
-    "url": "https://www.youtube.com/shorts/yeoULlaCO-s",
-    "title": "다이소 욕실 꿀템의 진실ㄷㄷ…4개 다 해도 7,000원, 리뷰 1,445개",
+    "done": false,
+    "url": null,
+    "title": null,
     "ep": null,
-    "id": "yeoULlaCO-s"
+    "id": null
    },
    "th": {
     "done": false,
     "url": null
    },
    "ig": {
-    "done": true,
-    "url": "https://www.instagram.com/reel/DhkRTt8NSlA/"
+    "done": false,
+    "url": null
    }
   },
   {
@@ -797,11 +807,11 @@
     "ig": "19:54"
    },
    "yt": {
-    "done": true,
-    "url": "https://www.youtube.com/shorts/eMPiUO3nvh4",
-    "title": "정가 19,000원 키친타올 8롤, 오늘 골드박스 7,740원… 단점은 '절취선'",
-    "ep": "53",
-    "id": "eMPiUO3nvh4"
+    "done": false,
+    "url": null,
+    "title": null,
+    "ep": null,
+    "id": null
    },
    "th": {
     "done": false,
@@ -823,11 +833,11 @@
     "ig": "22:12"
    },
    "yt": {
-    "done": true,
-    "url": "https://www.youtube.com/shorts/BXQYxvihmiU",
-    "title": "자취생 냉동고 꽉 채우지 마세요…70%·100~150g·12시간, 3단계 정리 루틴",
+    "done": false,
+    "url": null,
+    "title": null,
     "ep": null,
-    "id": "BXQYxvihmiU"
+    "id": null
    },
    "th": {
     "done": false,
@@ -841,9 +851,177 @@
  ],
  "daily_status": [
   {
+   "date": "2026-12-31",
+   "weekday": "목",
+   "is_today": true,
+   "yt_done": 1,
+   "th_done": 0,
+   "ig_done": 0,
+   "complete_slots": 0,
+   "missing": 17,
+   "slots": [
+    {
+     "slot": "07:30",
+     "kind": "issue",
+     "kindLabel": "살림",
+     "label": "절약·생활비",
+     "times": {
+      "yt": "07:30",
+      "th": "07:38",
+      "ig": "07:42"
+     },
+     "yt": {
+      "done": true,
+      "url": "https://youtube.com/shorts/GH2tIcl1Xq0",
+      "title": "새벽 4시부터 교통비 반값?…모두의카드 확대, 40% 소득공제는 폐지",
+      "ep": null,
+      "id": "GH2tIcl1Xq0"
+     },
+     "th": {
+      "done": false,
+      "url": null
+     },
+     "ig": {
+      "done": false,
+      "url": null
+     }
+    },
+    {
+     "slot": "11:00",
+     "kind": "issue",
+     "kindLabel": "살림",
+     "label": "청소·수납·주방",
+     "times": {
+      "yt": "11:00",
+      "th": "11:08",
+      "ig": "11:12"
+     },
+     "yt": {
+      "done": false,
+      "url": null,
+      "title": null,
+      "ep": null,
+      "id": null
+     },
+     "th": {
+      "done": false,
+      "url": null
+     },
+     "ig": {
+      "done": false,
+      "url": null
+     }
+    },
+    {
+     "slot": "14:30",
+     "kind": "issue",
+     "kindLabel": "살림",
+     "label": "생활꿀팁·팩트체크",
+     "times": {
+      "yt": "14:30",
+      "th": "14:38",
+      "ig": "14:42"
+     },
+     "yt": {
+      "done": false,
+      "url": null,
+      "title": null,
+      "ep": null,
+      "id": null
+     },
+     "th": {
+      "done": false,
+      "url": null
+     },
+     "ig": {
+      "done": false,
+      "url": null
+     }
+    },
+    {
+     "slot": "17:30",
+     "kind": "issue",
+     "kindLabel": "살림",
+     "label": "가성비·다이소·쿠팡템",
+     "times": {
+      "yt": "17:30",
+      "th": "17:38",
+      "ig": "17:42"
+     },
+     "yt": {
+      "done": false,
+      "url": null,
+      "title": null,
+      "ep": null,
+      "id": null
+     },
+     "th": {
+      "done": false,
+      "url": null
+     },
+     "ig": {
+      "done": false,
+      "url": null
+     }
+    },
+    {
+     "slot": "19:30",
+     "kind": "coupang",
+     "kindLabel": "쿠팡",
+     "label": "저녁 쿠팡 꿀템 집중",
+     "times": {
+      "yt": "19:30",
+      "th": "19:50",
+      "ig": "19:54"
+     },
+     "yt": {
+      "done": false,
+      "url": null,
+      "title": null,
+      "ep": null,
+      "id": null
+     },
+     "th": {
+      "done": false,
+      "url": null
+     },
+     "ig": {
+      "done": false,
+      "url": null
+     }
+    },
+    {
+     "slot": "22:00",
+     "kind": "issue",
+     "kindLabel": "살림",
+     "label": "1인가구·자취·주방",
+     "times": {
+      "yt": "22:00",
+      "th": "22:08",
+      "ig": "22:12"
+     },
+     "yt": {
+      "done": false,
+      "url": null,
+      "title": null,
+      "ep": null,
+      "id": null
+     },
+     "th": {
+      "done": false,
+      "url": null
+     },
+     "ig": {
+      "done": false,
+      "url": null
+     }
+    }
+   ]
+  },
+  {
    "date": "2026-12-30",
    "weekday": "수",
-   "is_today": true,
+   "is_today": false,
    "yt_done": 6,
    "th_done": 0,
    "ig_done": 4,
@@ -5767,19 +5945,19 @@
   "source": "사용자 캡처(12-19, ~12/18 집계)"
  },
  "summary": {
-  "shorts_total": 54,
-  "shorts_issue": 34,
+  "shorts_total": 55,
+  "shorts_issue": 35,
   "shorts_coupang": 20,
   "th_total": 86,
   "ig_total": 85,
-  "today": "2026-12-30",
-  "today_yt": 6,
+  "today": "2026-12-31",
+  "today_yt": 1,
   "today_th": 0,
-  "today_ig": 4,
+  "today_ig": 0,
   "deals_count": 53,
   "deals_latest": 53,
   "deals_updated": "2026-12-30",
-  "last_published": "2026-12-30T13:19:51+00:00",
+  "last_published": "2026-12-30T22:50:26+00:00",
   "channel": "프리스토리지",
   "channel_url": "https://www.youtube.com/@프리스토리지",
   "threads_url": "https://www.threads.com/@freestorage_kr",
@@ -5787,7 +5965,7 @@
   "deals_url": "https://apthink-cyber.github.io/deals/",
   "partners_id": "AF5328756",
   "target": 150000,
-  "generated_at": "2026-12-30T22:26:00+09:00"
+  "generated_at": "2026-12-31T07:58:00+09:00"
  },
  "benchmark": {
   "title": "살림·절약·생활꿀팁 TOP 100 벤치마킹",
