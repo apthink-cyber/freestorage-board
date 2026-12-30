@@ -1,6 +1,17 @@
 {
  "shorts": [
   {
+   "id": "eMPiUO3nvh4",
+   "title": "정가 19,000원 키친타올 8롤, 오늘 골드박스 7,740원… 단점은 '절취선'",
+   "kind": "coupang",
+   "published": "2026-12-30T11:11:53+00:00",
+   "date": "2026-12-30",
+   "slot": "19:30",
+   "link": "https://www.youtube.com/shorts/eMPiUO3nvh4",
+   "ep": "53",
+   "product": "코멧 천연펄프 키친타올 2겹 200매, 4롤, 2개"
+  },
+  {
    "id": "yeoULlaCO-s",
    "title": "다이소 욕실 꿀템의 진실ㄷㄷ…4개 다 해도 7,000원, 리뷰 1,445개",
    "kind": "issue",
@@ -222,6 +233,19 @@
    "instagram_url": "https://www.instagram.com/reel/DhbdmSfObGn/"
   },
   {
+   "id": "FM-YYIpGDng",
+   "title": "굴 안 먹었는데 걸린다?…노로바이러스 7주 만에 3.5배, 집단감염 69%는 사람 간 전파",
+   "kind": "issue",
+   "published": "2026-12-26T14:30:00+09:00",
+   "date": "2026-12-26",
+   "slot": "14:30",
+   "link": "https://youtube.com/shorts/FM-YYIpGDng",
+   "approx": true,
+   "threads_url": "https://www.threads.com/@freestorage_kr/post/DhZomItk_98",
+   "threads_reply_url": "https://www.threads.com/@freestorage_kr/post/DhZouBqk4dZ",
+   "instagram_url": "https://www.instagram.com/reel/DhZoq7Bhk04/"
+  },
+  {
    "id": "eEl30eNhZfw",
    "title": "정가 20,900원 코멧 매트리스 패드, 오늘 8,410원… 단점은 '얇은 누빔 두께'",
    "kind": "coupang",
@@ -234,6 +258,21 @@
    "threads_url": "https://www.threads.com/@freestorage_kr/post/Dhafa3VE3IE",
    "threads_reply_url": "https://www.threads.com/@freestorage_kr/post/DhaffDVk1h0",
    "instagram_url": "https://www.instagram.com/reel/Dhaf0TnP-2P/"
+  },
+  {
+   "id": "h7vjyZ5TVC8",
+   "title": "다우니 실내건조 초고농축 섬유유연제 프레시 클린 본품, 2L, 3개",
+   "kind": "coupang",
+   "published": "2026-12-26T11:18:00+09:00",
+   "date": "2026-12-26",
+   "slot": "11:00",
+   "link": "https://youtube.com/shorts/h7vjyZ5TVC8",
+   "ep": "48",
+   "product": "다우니 실내건조 초고농축 섬유유연제 프레시 클린 본품, 2L, 3개",
+   "approx": true,
+   "threads_url": "https://www.threads.com/@freestorage_kr/post/DhZRMOKEyD6",
+   "threads_reply_url": "https://www.threads.com/@freestorage_kr/post/DhZRQtvE5f7",
+   "instagram_url": "https://www.instagram.com/reel/DhZRj2KBmxh/"
   },
   {
    "id": "D3keAsPLFa4",
@@ -260,34 +299,6 @@
    "threads_url": "https://www.threads.com/@freestorage_kr/post/DhaKWbBk6k0",
    "threads_reply_url": "https://www.threads.com/@freestorage_kr/post/DhaKaO0E9kv",
    "instagram_url": "https://www.instagram.com/reel/DhaKqxdhGed/"
-  },
-  {
-   "id": "FM-YYIpGDng",
-   "title": "굴 안 먹었는데 걸린다?…노로바이러스 7주 만에 3.5배, 집단감염 69%는 사람 간 전파",
-   "kind": "issue",
-   "published": "2026-12-26T14:30:00+09:00",
-   "date": "2026-12-26",
-   "slot": "14:30",
-   "link": "https://youtube.com/shorts/FM-YYIpGDng",
-   "approx": true,
-   "threads_url": "https://www.threads.com/@freestorage_kr/post/DhZomItk_98",
-   "threads_reply_url": "https://www.threads.com/@freestorage_kr/post/DhZouBqk4dZ",
-   "instagram_url": "https://www.instagram.com/reel/DhZoq7Bhk04/"
-  },
-  {
-   "id": "h7vjyZ5TVC8",
-   "title": "다우니 실내건조 초고농축 섬유유연제 프레시 클린 본품, 2L, 3개",
-   "kind": "coupang",
-   "published": "2026-12-26T11:18:00+09:00",
-   "date": "2026-12-26",
-   "slot": "11:00",
-   "link": "https://youtube.com/shorts/h7vjyZ5TVC8",
-   "ep": "48",
-   "product": "다우니 실내건조 초고농축 섬유유연제 프레시 클린 본품, 2L, 3개",
-   "approx": true,
-   "threads_url": "https://www.threads.com/@freestorage_kr/post/DhZRMOKEyD6",
-   "threads_reply_url": "https://www.threads.com/@freestorage_kr/post/DhZRQtvE5f7",
-   "instagram_url": "https://www.instagram.com/reel/DhZRj2KBmxh/"
   },
   {
    "id": "p78krc9c3oA",
@@ -736,8 +747,8 @@
     "url": null
    },
    "ig": {
-    "done": false,
-    "url": null
+    "done": true,
+    "url": "https://www.instagram.com/reel/Dhj8ekGBnbP/"
    }
   },
   {
@@ -762,8 +773,8 @@
     "url": null
    },
    "ig": {
-    "done": false,
-    "url": null
+    "done": true,
+    "url": "https://www.instagram.com/reel/DhkRTt8NSlA/"
    }
   },
   {
@@ -777,11 +788,11 @@
     "ig": "19:54"
    },
    "yt": {
-    "done": false,
-    "url": null,
-    "title": null,
-    "ep": null,
-    "id": null
+    "done": true,
+    "url": "https://www.youtube.com/shorts/eMPiUO3nvh4",
+    "title": "정가 19,000원 키친타올 8롤, 오늘 골드박스 7,740원… 단점은 '절취선'",
+    "ep": "53",
+    "id": "eMPiUO3nvh4"
    },
    "th": {
     "done": false,
@@ -824,11 +835,11 @@
    "date": "2026-12-30",
    "weekday": "수",
    "is_today": true,
-   "yt_done": 4,
+   "yt_done": 5,
    "th_done": 0,
-   "ig_done": 2,
+   "ig_done": 4,
    "complete_slots": 0,
-   "missing": 12,
+   "missing": 9,
    "slots": [
     {
      "slot": "07:30",
@@ -904,8 +915,8 @@
       "url": null
      },
      "ig": {
-      "done": false,
-      "url": null
+      "done": true,
+      "url": "https://www.instagram.com/reel/Dhj8ekGBnbP/"
      }
     },
     {
@@ -930,8 +941,8 @@
       "url": null
      },
      "ig": {
-      "done": false,
-      "url": null
+      "done": true,
+      "url": "https://www.instagram.com/reel/DhkRTt8NSlA/"
      }
     },
     {
@@ -945,11 +956,11 @@
       "ig": "19:54"
      },
      "yt": {
-      "done": false,
-      "url": null,
-      "title": null,
-      "ep": null,
-      "id": null
+      "done": true,
+      "url": "https://www.youtube.com/shorts/eMPiUO3nvh4",
+      "title": "정가 19,000원 키친타올 8롤, 오늘 골드박스 7,740원… 단점은 '절취선'",
+      "ep": "53",
+      "id": "eMPiUO3nvh4"
      },
      "th": {
       "done": false,
@@ -994,9 +1005,9 @@
    "is_today": false,
    "yt_done": 5,
    "th_done": 2,
-   "ig_done": 2,
+   "ig_done": 3,
    "complete_slots": 2,
-   "missing": 9,
+   "missing": 8,
    "slots": [
     {
      "slot": "07:30",
@@ -1098,8 +1109,8 @@
       "url": null
      },
      "ig": {
-      "done": false,
-      "url": null
+      "done": true,
+      "url": "https://www.instagram.com/reel/Dhka9mHhhYb/"
      }
     },
     {
@@ -1372,7 +1383,7 @@
      },
      "yt": {
       "done": true,
-      "url": "https://www.youtube.com/shorts/ZykSD7ndRqk",
+      "url": "https://youtube.com/shorts/ZykSD7ndRqk",
       "title": "세탁조에 식초 붓지 마세요…월 1회 300ml면 끝납니다",
       "ep": null,
       "id": "ZykSD7ndRqk"
@@ -1398,7 +1409,7 @@
      },
      "yt": {
       "done": true,
-      "url": "https://www.youtube.com/shorts/u_spoWTBs-Q",
+      "url": "https://youtube.com/shorts/u_spoWTBs-Q",
       "title": "전기장판 접어서 보관했다면…꺼내기 전 3가지만 확인하세요",
       "ep": null,
       "id": "u_spoWTBs-Q"
@@ -1424,7 +1435,7 @@
      },
      "yt": {
       "done": true,
-      "url": "https://www.youtube.com/shorts/uyTMoOFfmt8",
+      "url": "https://youtube.com/shorts/uyTMoOFfmt8",
       "title": "다이소에 뺏긴 장바구니…마트의 반격은 1,000원",
       "ep": null,
       "id": "uyTMoOFfmt8"
@@ -1450,8 +1461,8 @@
      },
      "yt": {
       "done": true,
-      "url": "https://www.youtube.com/shorts/kg_3W6yaLuU",
-      "title": "정가 25,000원 코멧 후라이팬, 오늘 12,790원… 단점은 '인덕션 사용 불가'",
+      "url": "https://youtube.com/shorts/kg_3W6yaLuU",
+      "title": "코멧 키친 티타늄코팅 후라이팬, 28 cm, 1개",
       "ep": "51",
       "id": "kg_3W6yaLuU"
      },
@@ -1476,7 +1487,7 @@
      },
      "yt": {
       "done": true,
-      "url": "https://www.youtube.com/shorts/mEaiDl1E4ME",
+      "url": "https://youtube.com/shorts/mEaiDl1E4ME",
       "title": "감자·양파·토마토, 냉장고에 넣지 마세요…1인가구 12.2%가 버리는 이유",
       "ep": null,
       "id": "mEaiDl1E4ME"
@@ -2672,11 +2683,11 @@
    "date": "2026-12-19",
    "weekday": "토",
    "is_today": false,
-   "yt_done": 0,
+   "yt_done": 6,
    "th_done": 6,
    "ig_done": 6,
-   "complete_slots": 0,
-   "missing": 6,
+   "complete_slots": 6,
+   "missing": 0,
    "slots": [
     {
      "slot": "07:30",
@@ -2689,11 +2700,11 @@
       "ig": "07:42"
      },
      "yt": {
-      "done": false,
-      "url": null,
-      "title": null,
+      "done": true,
+      "url": "https://youtube.com/shorts/zSeXkAlaI_8",
+      "title": "AI가 비트코인 암호 뚫었다고?…GPU 100만 대도 279조년 걸리는 이유",
       "ep": null,
-      "id": null
+      "id": "zSeXkAlaI_8"
      },
      "th": {
       "done": true,
@@ -2715,11 +2726,11 @@
       "ig": "11:24"
      },
      "yt": {
-      "done": false,
-      "url": null,
-      "title": null,
-      "ep": null,
-      "id": null
+      "done": true,
+      "url": "https://youtube.com/shorts/FIIq67yI5Z0",
+      "title": "쿠팡 베이직 천연펄프 3겹 롤 화장지 (30m × 30개입 × 1개, 총 900m)",
+      "ep": "31",
+      "id": "FIIq67yI5Z0"
      },
      "th": {
       "done": true,
@@ -2741,11 +2752,11 @@
       "ig": "14:42"
      },
      "yt": {
-      "done": false,
-      "url": null,
-      "title": null,
+      "done": true,
+      "url": "https://youtube.com/shorts/5H0rnqsQ96c",
+      "title": "챗GPT 구독료·마라탕도 소비자물가에…땅콩·도라지 빠진 이유",
       "ep": null,
-      "id": null
+      "id": "5H0rnqsQ96c"
      },
      "th": {
       "done": true,
@@ -2767,11 +2778,11 @@
       "ig": "17:54"
      },
      "yt": {
-      "done": false,
-      "url": null,
-      "title": null,
-      "ep": null,
-      "id": null
+      "done": true,
+      "url": "https://youtube.com/shorts/r9JfL93dBtw",
+      "title": "한경희 초저소음 그래핀 PTC 가정용 온풍기 PTC-2280AY (화이트)",
+      "ep": "32",
+      "id": "r9JfL93dBtw"
      },
      "th": {
       "done": true,
@@ -2793,11 +2804,11 @@
       "ig": "20:12"
      },
      "yt": {
-      "done": false,
-      "url": null,
-      "title": null,
+      "done": true,
+      "url": "https://youtube.com/shorts/T0X6P0zsQX4",
+      "title": "한국에선 흔한 냉동김밥인데…중국서 580만 줄 팔린 이유",
       "ep": null,
-      "id": null
+      "id": "T0X6P0zsQX4"
      },
      "th": {
       "done": true,
@@ -2819,11 +2830,11 @@
       "ig": "22:54"
      },
      "yt": {
-      "done": false,
-      "url": null,
-      "title": null,
-      "ep": null,
-      "id": null
+      "done": true,
+      "url": "https://youtube.com/shorts/4Cz7jHhshVk",
+      "title": "필립스 1000 시리즈 에어프라이어 6.2L, NA130/00, 블랙",
+      "ep": "33",
+      "id": "4Cz7jHhshVk"
      },
      "th": {
       "done": true,
@@ -2840,11 +2851,11 @@
    "date": "2026-12-18",
    "weekday": "금",
    "is_today": false,
-   "yt_done": 0,
+   "yt_done": 4,
    "th_done": 4,
    "ig_done": 4,
-   "complete_slots": 0,
-   "missing": 10,
+   "complete_slots": 4,
+   "missing": 6,
    "slots": [
     {
      "slot": "07:30",
@@ -2857,11 +2868,11 @@
       "ig": "07:42"
      },
      "yt": {
-      "done": false,
-      "url": null,
-      "title": null,
+      "done": true,
+      "url": "https://youtube.com/shorts/jBq96u0OHHY",
+      "title": "100만 원이던 금 한 돈이 60만 원…값 떨어지는데 한은이 산 이유",
       "ep": null,
-      "id": null
+      "id": "jBq96u0OHHY"
      },
      "th": {
       "done": true,
@@ -2883,11 +2894,11 @@
       "ig": "11:24"
      },
      "yt": {
-      "done": false,
-      "url": null,
-      "title": null,
-      "ep": null,
-      "id": null
+      "done": true,
+      "url": "https://youtube.com/shorts/OPN3Lck-gdc",
+      "title": "유한락스 멀티액션 세탁조 세정제 500ml × 3개 (일반·드럼 겸용)",
+      "ep": "29",
+      "id": "OPN3Lck-gdc"
      },
      "th": {
       "done": true,
@@ -2909,11 +2920,11 @@
       "ig": "14:42"
      },
      "yt": {
-      "done": false,
-      "url": null,
-      "title": null,
+      "done": true,
+      "url": "https://youtube.com/shorts/xMIbaZXQzio",
+      "title": "서울 집값 3주째 내렸는데…토허제 6개월 더 연장한 이유",
       "ep": null,
-      "id": null
+      "id": "xMIbaZXQzio"
      },
      "th": {
       "done": true,
@@ -2935,11 +2946,11 @@
       "ig": "17:54"
      },
      "yt": {
-      "done": false,
-      "url": null,
-      "title": null,
-      "ep": null,
-      "id": null
+      "done": true,
+      "url": "https://youtube.com/shorts/k5xcBrXWEBo",
+      "title": "자연퐁 스팀워시 식기세척기용 세제 베이킹소다 55입 × 2개 (총 110알)",
+      "ep": "30",
+      "id": "k5xcBrXWEBo"
      },
      "th": {
       "done": true,
@@ -3008,11 +3019,11 @@
    "date": "2026-12-17",
    "weekday": "목",
    "is_today": false,
-   "yt_done": 0,
+   "yt_done": 6,
    "th_done": 6,
    "ig_done": 6,
-   "complete_slots": 0,
-   "missing": 6,
+   "complete_slots": 6,
+   "missing": 0,
    "slots": [
     {
      "slot": "07:30",
@@ -3025,11 +3036,11 @@
       "ig": "07:42"
      },
      "yt": {
-      "done": false,
-      "url": null,
-      "title": null,
+      "done": true,
+      "url": "https://youtube.com/shorts/uTwxsBCyf-k",
+      "title": "삼성전자 107조 벌었는데…임원 600명 연봉 동결된 진짜 이유",
       "ep": null,
-      "id": null
+      "id": "uTwxsBCyf-k"
      },
      "th": {
       "done": true,
@@ -3051,11 +3062,11 @@
       "ig": "11:24"
      },
      "yt": {
-      "done": false,
-      "url": null,
-      "title": null,
-      "ep": null,
-      "id": null
+      "done": true,
+      "url": "https://youtube.com/shorts/AL3ypeaQYHg",
+      "title": "앤커 사운드코어 셀렉트4 Go 블루투스 스피커 미니 휴대용 무선 방수 (A31X1)",
+      "ep": "26",
+      "id": "AL3ypeaQYHg"
      },
      "th": {
       "done": true,
@@ -3077,11 +3088,11 @@
       "ig": "14:42"
      },
      "yt": {
-      "done": false,
-      "url": null,
-      "title": null,
+      "done": true,
+      "url": "https://youtube.com/shorts/lmbogvQoh_g",
+      "title": "오늘 통장에 평균 49만원…110만 가구 근로장려금 받는 이유",
       "ep": null,
-      "id": null
+      "id": "lmbogvQoh_g"
      },
      "th": {
       "done": true,
@@ -3103,11 +3114,11 @@
       "ig": "17:54"
      },
      "yt": {
-      "done": false,
-      "url": null,
-      "title": null,
-      "ep": null,
-      "id": null
+      "done": true,
+      "url": "https://youtube.com/shorts/GBcKqu0Qac8",
+      "title": "스타벅스 네스프레소 하우스블렌드 커피 (5.2g × 10개입 × 2개, 총 20캡슐)",
+      "ep": "27",
+      "id": "GBcKqu0Qac8"
      },
      "th": {
       "done": true,
@@ -3129,11 +3140,11 @@
       "ig": "20:12"
      },
      "yt": {
-      "done": false,
-      "url": null,
-      "title": null,
+      "done": true,
+      "url": "https://youtube.com/shorts/yxQKwTROnbE",
+      "title": "운 좋았다던 우리은행도…4대 은행 다 뚫린 이유",
       "ep": null,
-      "id": null
+      "id": "yxQKwTROnbE"
      },
      "th": {
       "done": true,
@@ -3155,11 +3166,11 @@
       "ig": "22:54"
      },
      "yt": {
-      "done": false,
-      "url": null,
-      "title": null,
-      "ep": null,
-      "id": null
+      "done": true,
+      "url": "https://youtube.com/shorts/CUreilRUDwg",
+      "title": "한일의료기 탄소열선 고급 전기요 HL-D205(25), 북극곰 / L (135×180cm)",
+      "ep": "28",
+      "id": "CUreilRUDwg"
      },
      "th": {
       "done": true,
@@ -3176,11 +3187,11 @@
    "date": "2026-12-16",
    "weekday": "수",
    "is_today": false,
-   "yt_done": 0,
+   "yt_done": 4,
    "th_done": 4,
    "ig_done": 4,
-   "complete_slots": 0,
-   "missing": 10,
+   "complete_slots": 4,
+   "missing": 6,
    "slots": [
     {
      "slot": "07:30",
@@ -3193,11 +3204,11 @@
       "ig": "07:42"
      },
      "yt": {
-      "done": false,
-      "url": null,
-      "title": null,
+      "done": true,
+      "url": "https://youtube.com/shorts/FH8Ld3Oh2hM",
+      "title": "아파트 지하에 데이터센터가…수돗물이 45도가 된 이유",
       "ep": null,
-      "id": null
+      "id": "FH8Ld3Oh2hM"
      },
      "th": {
       "done": true,
@@ -3219,19 +3230,19 @@
       "ig": "11:24"
      },
      "yt": {
-      "done": false,
-      "url": null,
-      "title": null,
-      "ep": null,
-      "id": null
+      "done": true,
+      "url": "https://youtube.com/shorts/sT0qLWfei_E",
+      "title": "홈플래닛 3in1 23W 멀티 무선 충전기 + CtoC 1.5m 케이블 세트 (삼성 갤럭시워치 전용, 블랙, 1개)",
+      "ep": "24",
+      "id": "sT0qLWfei_E"
      },
      "th": {
       "done": true,
-      "url": "https://www.threads.com/@freestorage_kr/post/Dg_gIL0E_E3"
+      "url": "https://www.threads.com/@freestorage_kr/post/DhAMn0ZkwFt"
      },
      "ig": {
       "done": true,
-      "url": "https://www.instagram.com/p/Dg_gugtJY1s/"
+      "url": "https://www.instagram.com/p/DhCFmsJxA8d/"
      }
     },
     {
@@ -3245,11 +3256,11 @@
       "ig": "14:42"
      },
      "yt": {
-      "done": false,
-      "url": null,
-      "title": null,
+      "done": true,
+      "url": "https://youtube.com/shorts/nOtQZiRol18",
+      "title": "변호사 없이 챗GPT로 소송…대형 보험사 이긴 진짜 이유",
       "ep": null,
-      "id": null
+      "id": "nOtQZiRol18"
      },
      "th": {
       "done": true,
@@ -3271,15 +3282,15 @@
       "ig": "17:54"
      },
      "yt": {
-      "done": false,
-      "url": null,
-      "title": null,
-      "ep": null,
-      "id": null
+      "done": true,
+      "url": "https://youtube.com/shorts/Naropd-R8DM",
+      "title": "에코파워탭 순동 고용량 16A 개별스위치 멀티탭 5구 CSG-40425+안전커버, 3m, 1개",
+      "ep": "25",
+      "id": "Naropd-R8DM"
      },
      "th": {
       "done": true,
-      "url": "https://www.threads.com/@freestorage_kr/post/DhAMn0ZkwFt"
+      "url": "https://www.threads.com/@freestorage_kr/post/DhCFGFGE5Tn"
      },
      "ig": {
       "done": true,
@@ -3344,11 +3355,11 @@
    "date": "2026-12-15",
    "weekday": "화",
    "is_today": false,
-   "yt_done": 0,
+   "yt_done": 4,
    "th_done": 4,
-   "ig_done": 3,
-   "complete_slots": 0,
-   "missing": 11,
+   "ig_done": 4,
+   "complete_slots": 4,
+   "missing": 6,
    "slots": [
     {
      "slot": "07:30",
@@ -3361,11 +3372,11 @@
       "ig": "07:42"
      },
      "yt": {
-      "done": false,
-      "url": null,
-      "title": null,
+      "done": true,
+      "url": "https://youtube.com/shorts/GKKTnWM6nbs",
+      "title": "신혼부부 평균소득 8천만원…그런데 절반은 아이가 없다",
       "ep": null,
-      "id": null
+      "id": "GKKTnWM6nbs"
      },
      "th": {
       "done": true,
@@ -3387,19 +3398,19 @@
       "ig": "11:24"
      },
      "yt": {
-      "done": false,
-      "url": null,
-      "title": null,
-      "ep": null,
-      "id": null
+      "done": true,
+      "url": "https://youtube.com/shorts/SCMRrTxWiZM",
+      "title": "QCY 블루투스 이어폰 QCY-T13 APP (화이트, 1개)",
+      "ep": "22",
+      "id": "SCMRrTxWiZM"
      },
      "th": {
       "done": true,
-      "url": "https://www.threads.com/@freestorage_kr/post/Dg87O4aEwrb"
+      "url": "https://www.threads.com/@freestorage_kr/post/Dg9n7yek0NS"
      },
      "ig": {
       "done": true,
-      "url": "https://www.instagram.com/p/Dg87-SOPsPN/"
+      "url": "https://www.instagram.com/p/Dg_gugtJY1s/"
      }
     },
     {
@@ -3413,11 +3424,11 @@
       "ig": "14:42"
      },
      "yt": {
-      "done": false,
-      "url": null,
-      "title": null,
+      "done": true,
+      "url": "https://youtube.com/shorts/sgQlolNYTL4",
+      "title": "코스피 5000선 붕괴…외국인이 8일 연속 판 이유",
       "ep": null,
-      "id": null
+      "id": "sgQlolNYTL4"
      },
      "th": {
       "done": true,
@@ -3439,19 +3450,19 @@
       "ig": "17:54"
      },
      "yt": {
-      "done": false,
-      "url": null,
-      "title": null,
-      "ep": null,
-      "id": null
+      "done": true,
+      "url": "https://youtube.com/shorts/lJF2Z8sfGTA",
+      "title": "파나소닉 접이식 LED 스탠드 HHLT0339 (화이트, 1개)",
+      "ep": "23",
+      "id": "lJF2Z8sfGTA"
      },
      "th": {
       "done": true,
-      "url": "https://www.threads.com/@freestorage_kr/post/Dg9n7yek0NS"
+      "url": "https://www.threads.com/@freestorage_kr/post/Dg_gIL0E_E3"
      },
      "ig": {
-      "done": false,
-      "url": null
+      "done": true,
+      "url": "https://www.instagram.com/p/DhANLADPlIS/"
      }
     },
     {
@@ -3512,11 +3523,11 @@
    "date": "2026-12-14",
    "weekday": "월",
    "is_today": false,
-   "yt_done": 0,
+   "yt_done": 4,
    "th_done": 4,
-   "ig_done": 3,
-   "complete_slots": 0,
-   "missing": 11,
+   "ig_done": 4,
+   "complete_slots": 4,
+   "missing": 6,
    "slots": [
     {
      "slot": "07:30",
@@ -3529,11 +3540,11 @@
       "ig": "07:42"
      },
      "yt": {
-      "done": false,
-      "url": null,
-      "title": null,
+      "done": true,
+      "url": "https://youtube.com/shorts/110tVkqZnL8",
+      "title": "기사 없는 택시가 서울에 뜬다…운전석 비운 무인 택시, 내일부터 무료",
       "ep": null,
-      "id": null
+      "id": "110tVkqZnL8"
      },
      "th": {
       "done": true,
@@ -3555,15 +3566,15 @@
       "ig": "11:24"
      },
      "yt": {
-      "done": false,
-      "url": null,
-      "title": null,
-      "ep": null,
-      "id": null
+      "done": true,
+      "url": "https://youtube.com/shorts/igdTc4_3Sy4",
+      "title": "세종 참숯 옥 맥반석 허리복부 찜질기 (SH1200, 혼합색상)",
+      "ep": "20",
+      "id": "igdTc4_3Sy4"
      },
      "th": {
       "done": true,
-      "url": "https://www.threads.com/@freestorage_kr/post/Dg6Wv-5E_Cg"
+      "url": "https://www.threads.com/@freestorage_kr/post/Dg7DWMXkw5w"
      },
      "ig": {
       "done": true,
@@ -3581,11 +3592,11 @@
       "ig": "14:42"
      },
      "yt": {
-      "done": false,
-      "url": null,
-      "title": null,
+      "done": true,
+      "url": "https://youtube.com/shorts/ZU0nTwPxOk8",
+      "title": "앱 없이 전화 한 통…내일부터 AI가 기차표 잡아주는 이유",
       "ep": null,
-      "id": null
+      "id": "ZU0nTwPxOk8"
      },
      "th": {
       "done": true,
@@ -3607,6 +3618,32 @@
       "ig": "17:54"
      },
      "yt": {
+      "done": true,
+      "url": "https://youtube.com/shorts/03sWulCge80",
+      "title": "락앤락 메트로 머그 텀블러 (올드타운아이보리, 600ml, 1개)",
+      "ep": "21",
+      "id": "03sWulCge80"
+     },
+     "th": {
+      "done": true,
+      "url": "https://www.threads.com/@freestorage_kr/post/Dg87O4aEwrb"
+     },
+     "ig": {
+      "done": true,
+      "url": "https://www.instagram.com/p/Dg87-SOPsPN/"
+     }
+    },
+    {
+     "slot": "20:00",
+     "kind": "issue",
+     "kindLabel": "이슈",
+     "label": "밤 이슈",
+     "times": {
+      "yt": "20:00",
+      "th": "20:08",
+      "ig": "20:12"
+     },
+     "yt": {
       "done": false,
       "url": null,
       "title": null,
@@ -3614,8 +3651,654 @@
       "id": null
      },
      "th": {
+      "done": false,
+      "url": null
+     },
+     "ig": {
+      "done": false,
+      "url": null
+     }
+    },
+    {
+     "slot": "22:30",
+     "kind": "coupang",
+     "kindLabel": "쿠팡",
+     "label": "야간 쿠팡",
+     "times": {
+      "yt": "22:30",
+      "th": "22:50",
+      "ig": "22:54"
+     },
+     "yt": {
+      "done": false,
+      "url": null,
+      "title": null,
+      "ep": null,
+      "id": null
+     },
+     "th": {
+      "done": false,
+      "url": null
+     },
+     "ig": {
+      "done": false,
+      "url": null
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-12-13",
+   "weekday": "일",
+   "is_today": false,
+   "yt_done": 6,
+   "th_done": 6,
+   "ig_done": 1,
+   "complete_slots": 1,
+   "missing": 5,
+   "slots": [
+    {
+     "slot": "07:30",
+     "kind": "issue",
+     "kindLabel": "이슈",
+     "label": "아침 이슈",
+     "times": {
+      "yt": "07:30",
+      "th": "07:38",
+      "ig": "07:42"
+     },
+     "yt": {
       "done": true,
-      "url": "https://www.threads.com/@freestorage_kr/post/Dg7DWMXkw5w"
+      "url": "https://youtube.com/shorts/Ey2V7IjgFag",
+      "title": "카트 끌고 약 쇼핑…약사 대신 챗GPT에 묻는 진짜 이유",
+      "ep": null,
+      "id": "Ey2V7IjgFag"
+     },
+     "th": {
+      "done": true,
+      "url": "https://www.threads.com/@freestorage_kr/post/Dg4ZI0qk_QL"
+     },
+     "ig": {
+      "done": false,
+      "url": null
+     }
+    },
+    {
+     "slot": "11:00",
+     "kind": "coupang",
+     "kindLabel": "쿠팡",
+     "label": "오전 쿠팡",
+     "times": {
+      "yt": "11:00",
+      "th": "11:20",
+      "ig": "11:24"
+     },
+     "yt": {
+      "done": true,
+      "url": "https://youtube.com/shorts/DKTS3ajsRe0",
+      "title": "로지텍 무선 키보드 마우스 세트 MK235 (혼합색상, 일반형)",
+      "ep": "17",
+      "id": "DKTS3ajsRe0"
+     },
+     "th": {
+      "done": true,
+      "url": "https://www.threads.com/@freestorage_kr/post/Dg4ZQzEE9tC"
+     },
+     "ig": {
+      "done": false,
+      "url": null
+     }
+    },
+    {
+     "slot": "14:30",
+     "kind": "issue",
+     "kindLabel": "이슈",
+     "label": "오후 이슈",
+     "times": {
+      "yt": "14:30",
+      "th": "14:38",
+      "ig": "14:42"
+     },
+     "yt": {
+      "done": true,
+      "url": "https://youtube.com/shorts/6LPupvWNBzs",
+      "title": "월급 500만원 넘어도 안심 못 하는 이유…직장인 3명 중 1명 '구조조정 공포'",
+      "ep": null,
+      "id": "6LPupvWNBzs"
+     },
+     "th": {
+      "done": true,
+      "url": "https://www.threads.com/@freestorage_kr/post/Dg4TIVwE7zT"
+     },
+     "ig": {
+      "done": false,
+      "url": null
+     }
+    },
+    {
+     "slot": "17:30",
+     "kind": "coupang",
+     "kindLabel": "쿠팡",
+     "label": "저녁 쿠팡",
+     "times": {
+      "yt": "17:30",
+      "th": "17:50",
+      "ig": "17:54"
+     },
+     "yt": {
+      "done": true,
+      "url": "https://youtube.com/shorts/p-BZwlWmVrA",
+      "title": "디누스 밤하늘고래 1인용 양면 전기방석 JH1018A (그레이, 44×44cm)",
+      "ep": "18",
+      "id": "p-BZwlWmVrA"
+     },
+     "th": {
+      "done": true,
+      "url": "https://www.threads.com/@freestorage_kr/post/Dg6Wv-5E_Cg"
+     },
+     "ig": {
+      "done": false,
+      "url": null
+     }
+    },
+    {
+     "slot": "20:00",
+     "kind": "issue",
+     "kindLabel": "이슈",
+     "label": "밤 이슈",
+     "times": {
+      "yt": "20:00",
+      "th": "20:08",
+      "ig": "20:12"
+     },
+     "yt": {
+      "done": true,
+      "url": "https://youtube.com/shorts/l-fN028s_P4",
+      "title": "택배비 4천원 내려다…270만원 결제된 이유",
+      "ep": null,
+      "id": "l-fN028s_P4"
+     },
+     "th": {
+      "done": true,
+      "url": "https://www.threads.com/@freestorage_kr/post/Dg48ehvk9kZ"
+     },
+     "ig": {
+      "done": false,
+      "url": null
+     }
+    },
+    {
+     "slot": "22:30",
+     "kind": "coupang",
+     "kindLabel": "쿠팡",
+     "label": "야간 쿠팡",
+     "times": {
+      "yt": "22:30",
+      "th": "22:50",
+      "ig": "22:54"
+     },
+     "yt": {
+      "done": true,
+      "url": "https://youtube.com/shorts/aV7-9BQPT1M",
+      "title": "에어보나 판넬식 접이식 파티션 히터 AB-992PH (혼합색상, 1000×520mm)",
+      "ep": "19",
+      "id": "aV7-9BQPT1M"
+     },
+     "th": {
+      "done": true,
+      "url": "https://www.threads.com/@freestorage_kr/post/Dg5BngDkw-K"
+     },
+     "ig": {
+      "done": true,
+      "url": "https://www.instagram.com/p/Dg6XVD_AbD8/"
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "weekday": "토",
+   "is_today": false,
+   "yt_done": 4,
+   "th_done": 1,
+   "ig_done": 0,
+   "complete_slots": 0,
+   "missing": 13,
+   "slots": [
+    {
+     "slot": "07:30",
+     "kind": "issue",
+     "kindLabel": "이슈",
+     "label": "아침 이슈",
+     "times": {
+      "yt": "07:30",
+      "th": "07:38",
+      "ig": "07:42"
+     },
+     "yt": {
+      "done": true,
+      "url": "https://youtube.com/shorts/355I6vw2L4k",
+      "title": "수능 만점자 4명 중 유일한 얼굴 공개…중3부터 폴더폰 쓴 진짜 이유",
+      "ep": null,
+      "id": "355I6vw2L4k"
+     },
+     "th": {
+      "done": false,
+      "url": null
+     },
+     "ig": {
+      "done": false,
+      "url": null
+     }
+    },
+    {
+     "slot": "11:00",
+     "kind": "coupang",
+     "kindLabel": "쿠팡",
+     "label": "오전 쿠팡",
+     "times": {
+      "yt": "11:00",
+      "th": "11:20",
+      "ig": "11:24"
+     },
+     "yt": {
+      "done": false,
+      "url": null,
+      "title": null,
+      "ep": null,
+      "id": null
+     },
+     "th": {
+      "done": false,
+      "url": null
+     },
+     "ig": {
+      "done": false,
+      "url": null
+     }
+    },
+    {
+     "slot": "14:30",
+     "kind": "issue",
+     "kindLabel": "이슈",
+     "label": "오후 이슈",
+     "times": {
+      "yt": "14:30",
+      "th": "14:38",
+      "ig": "14:42"
+     },
+     "yt": {
+      "done": false,
+      "url": null,
+      "title": null,
+      "ep": null,
+      "id": null
+     },
+     "th": {
+      "done": false,
+      "url": null
+     },
+     "ig": {
+      "done": false,
+      "url": null
+     }
+    },
+    {
+     "slot": "17:30",
+     "kind": "coupang",
+     "kindLabel": "쿠팡",
+     "label": "저녁 쿠팡",
+     "times": {
+      "yt": "17:30",
+      "th": "17:50",
+      "ig": "17:54"
+     },
+     "yt": {
+      "done": true,
+      "url": "https://youtube.com/shorts/8efjR-25H5M",
+      "title": "듀플렉스 쎄라아이 무선 온열 눈마사지기 (DP-EM50, 화이트)",
+      "ep": "15",
+      "id": "8efjR-25H5M"
+     },
+     "th": {
+      "done": false,
+      "url": null
+     },
+     "ig": {
+      "done": false,
+      "url": null
+     }
+    },
+    {
+     "slot": "20:00",
+     "kind": "issue",
+     "kindLabel": "이슈",
+     "label": "밤 이슈",
+     "times": {
+      "yt": "20:00",
+      "th": "20:08",
+      "ig": "20:12"
+     },
+     "yt": {
+      "done": true,
+      "url": "https://youtube.com/shorts/mQCrJHe5Z5k",
+      "title": "일 맡기면 24시간 혼자 하는 AI…오픈AI가 3주 만에 또 낸 이유",
+      "ep": null,
+      "id": "mQCrJHe5Z5k"
+     },
+     "th": {
+      "done": false,
+      "url": null
+     },
+     "ig": {
+      "done": false,
+      "url": null
+     }
+    },
+    {
+     "slot": "22:30",
+     "kind": "coupang",
+     "kindLabel": "쿠팡",
+     "label": "야간 쿠팡",
+     "times": {
+      "yt": "22:30",
+      "th": "22:50",
+      "ig": "22:54"
+     },
+     "yt": {
+      "done": true,
+      "url": "https://youtube.com/shorts/V98DsK4VKHM",
+      "title": "레토 2단 서랍형 모니터 받침대 LMS-DT08 (혼합 색상, 1개)",
+      "ep": "16",
+      "id": "V98DsK4VKHM"
+     },
+     "th": {
+      "done": true,
+      "url": "https://www.threads.com/@freestorage_kr/post/Dg4ZXsdE1bq"
+     },
+     "ig": {
+      "done": false,
+      "url": null
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "weekday": "금",
+   "is_today": false,
+   "yt_done": 5,
+   "th_done": 1,
+   "ig_done": 0,
+   "complete_slots": 0,
+   "missing": 12,
+   "slots": [
+    {
+     "slot": "07:30",
+     "kind": "issue",
+     "kindLabel": "이슈",
+     "label": "아침 이슈",
+     "times": {
+      "yt": "07:30",
+      "th": "07:38",
+      "ig": "07:42"
+     },
+     "yt": {
+      "done": false,
+      "url": null,
+      "title": null,
+      "ep": null,
+      "id": null
+     },
+     "th": {
+      "done": false,
+      "url": null
+     },
+     "ig": {
+      "done": false,
+      "url": null
+     }
+    },
+    {
+     "slot": "11:00",
+     "kind": "coupang",
+     "kindLabel": "쿠팡",
+     "label": "오전 쿠팡",
+     "times": {
+      "yt": "11:00",
+      "th": "11:20",
+      "ig": "11:24"
+     },
+     "yt": {
+      "done": true,
+      "url": "https://youtube.com/shorts/f5gAAIXR_fo",
+      "title": "모드에버 디지털 온열 데스크 마우스 매트 (gray, 1개)",
+      "ep": "12",
+      "id": "f5gAAIXR_fo"
+     },
+     "th": {
+      "done": false,
+      "url": null
+     },
+     "ig": {
+      "done": false,
+      "url": null
+     }
+    },
+    {
+     "slot": "14:30",
+     "kind": "issue",
+     "kindLabel": "이슈",
+     "label": "오후 이슈",
+     "times": {
+      "yt": "14:30",
+      "th": "14:38",
+      "ig": "14:42"
+     },
+     "yt": {
+      "done": true,
+      "url": "https://youtube.com/shorts/_nPV6CzTCuE",
+      "title": "딸에게 5천만 원 줬더니…7년 뒤 6억 6천만 원 된 진짜 이유",
+      "ep": null,
+      "id": "_nPV6CzTCuE"
+     },
+     "th": {
+      "done": false,
+      "url": null
+     },
+     "ig": {
+      "done": false,
+      "url": null
+     }
+    },
+    {
+     "slot": "17:30",
+     "kind": "coupang",
+     "kindLabel": "쿠팡",
+     "label": "저녁 쿠팡",
+     "times": {
+      "yt": "17:30",
+      "th": "17:50",
+      "ig": "17:54"
+     },
+     "yt": {
+      "done": true,
+      "url": "https://youtube.com/shorts/27_FbvyaXsQ",
+      "title": "프리옴 푸드워머 접이식 보온 패드 (아이보리, BK-059Ivory, 473×324mm)",
+      "ep": "13",
+      "id": "27_FbvyaXsQ"
+     },
+     "th": {
+      "done": false,
+      "url": null
+     },
+     "ig": {
+      "done": false,
+      "url": null
+     }
+    },
+    {
+     "slot": "20:00",
+     "kind": "issue",
+     "kindLabel": "이슈",
+     "label": "밤 이슈",
+     "times": {
+      "yt": "20:00",
+      "th": "20:08",
+      "ig": "20:12"
+     },
+     "yt": {
+      "done": true,
+      "url": "https://youtube.com/shorts/meVrdlNZLd0",
+      "title": "0.00% 무알콜 믿고 마셨는데…식약처가 경고한 진짜 이유",
+      "ep": null,
+      "id": "meVrdlNZLd0"
+     },
+     "th": {
+      "done": false,
+      "url": null
+     },
+     "ig": {
+      "done": false,
+      "url": null
+     }
+    },
+    {
+     "slot": "22:30",
+     "kind": "coupang",
+     "kindLabel": "쿠팡",
+     "label": "야간 쿠팡",
+     "times": {
+      "yt": "22:30",
+      "th": "22:50",
+      "ig": "22:54"
+     },
+     "yt": {
+      "done": true,
+      "url": "https://youtube.com/shorts/7dtbBhWhxC0",
+      "title": "알로코리아 휴대용 충전식 손난로 보조배터리 알밤 + C타입 충전 케이블 세트 (WM503, 베이지)",
+      "ep": "14",
+      "id": "7dtbBhWhxC0"
+     },
+     "th": {
+      "done": true,
+      "url": "https://www.threads.com/@freestorage_kr/post/Dg4ZexIk8RE"
+     },
+     "ig": {
+      "done": false,
+      "url": null
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "weekday": "목",
+   "is_today": false,
+   "yt_done": 2,
+   "th_done": 0,
+   "ig_done": 0,
+   "complete_slots": 0,
+   "missing": 16,
+   "slots": [
+    {
+     "slot": "07:30",
+     "kind": "issue",
+     "kindLabel": "이슈",
+     "label": "아침 이슈",
+     "times": {
+      "yt": "07:30",
+      "th": "07:38",
+      "ig": "07:42"
+     },
+     "yt": {
+      "done": false,
+      "url": null,
+      "title": null,
+      "ep": null,
+      "id": null
+     },
+     "th": {
+      "done": false,
+      "url": null
+     },
+     "ig": {
+      "done": false,
+      "url": null
+     }
+    },
+    {
+     "slot": "11:00",
+     "kind": "coupang",
+     "kindLabel": "쿠팡",
+     "label": "오전 쿠팡",
+     "times": {
+      "yt": "11:00",
+      "th": "11:20",
+      "ig": "11:24"
+     },
+     "yt": {
+      "done": true,
+      "url": "https://youtube.com/shorts/k6u-EBnUwjM",
+      "title": "에르먼 국내 제조 PIO 2단 쿠션 발받침대 기본형 (그레이, 460x320x330mm)",
+      "ep": "10",
+      "id": "k6u-EBnUwjM"
+     },
+     "th": {
+      "done": false,
+      "url": null
+     },
+     "ig": {
+      "done": false,
+      "url": null
+     }
+    },
+    {
+     "slot": "14:30",
+     "kind": "issue",
+     "kindLabel": "이슈",
+     "label": "오후 이슈",
+     "times": {
+      "yt": "14:30",
+      "th": "14:38",
+      "ig": "14:42"
+     },
+     "yt": {
+      "done": true,
+      "url": "https://youtube.com/shorts/yYDWZFQr8js",
+      "title": "귀여운 여인 찍던 톱스타가 아카데미에서 20년 쫓겨난 진짜 이유",
+      "ep": null,
+      "id": "yYDWZFQr8js"
+     },
+     "th": {
+      "done": false,
+      "url": null
+     },
+     "ig": {
+      "done": false,
+      "url": null
+     }
+    },
+    {
+     "slot": "17:30",
+     "kind": "coupang",
+     "kindLabel": "쿠팡",
+     "label": "저녁 쿠팡",
+     "times": {
+      "yt": "17:30",
+      "th": "17:50",
+      "ig": "17:54"
+     },
+     "yt": {
+      "done": false,
+      "url": null,
+      "title": null,
+      "ep": null,
+      "id": null
+     },
+     "th": {
+      "done": false,
+      "url": null
      },
      "ig": {
       "done": false,
@@ -3677,14 +4360,14 @@
    ]
   },
   {
-   "date": "2026-12-13",
-   "weekday": "일",
+   "date": "2026-12-09",
+   "weekday": "수",
    "is_today": false,
-   "yt_done": 0,
-   "th_done": 4,
+   "yt_done": 2,
+   "th_done": 0,
    "ig_done": 0,
    "complete_slots": 0,
-   "missing": 14,
+   "missing": 16,
    "slots": [
     {
      "slot": "07:30",
@@ -3749,15 +4432,15 @@
       "ig": "14:42"
      },
      "yt": {
-      "done": false,
-      "url": null,
-      "title": null,
+      "done": true,
+      "url": "https://youtube.com/shorts/EQ1XDtraTP8",
+      "title": "반차 쓰고도 4시간 반 회사에 있던 직장인…내일부터 30분 더 안 기다려도 됩니다",
       "ep": null,
-      "id": null
+      "id": "EQ1XDtraTP8"
      },
      "th": {
-      "done": true,
-      "url": "https://www.threads.com/@freestorage_kr/post/Dg4ZI0qk_QL"
+      "done": false,
+      "url": null
      },
      "ig": {
       "done": false,
@@ -3782,8 +4465,8 @@
       "id": null
      },
      "th": {
-      "done": true,
-      "url": "https://www.threads.com/@freestorage_kr/post/Dg4ZQzEE9tC"
+      "done": false,
+      "url": null
      },
      "ig": {
       "done": false,
@@ -3808,8 +4491,176 @@
       "id": null
      },
      "th": {
+      "done": false,
+      "url": null
+     },
+     "ig": {
+      "done": false,
+      "url": null
+     }
+    },
+    {
+     "slot": "22:30",
+     "kind": "coupang",
+     "kindLabel": "쿠팡",
+     "label": "야간 쿠팡",
+     "times": {
+      "yt": "22:30",
+      "th": "22:50",
+      "ig": "22:54"
+     },
+     "yt": {
       "done": true,
-      "url": "https://www.threads.com/@freestorage_kr/post/Dg48ehvk9kZ"
+      "url": "https://youtube.com/shorts/TgZmV5f_9Dc",
+      "title": "일상담다 하루종일 편한 체중분산 메모리폼 방석 (대형 45×45×5cm, 그레이)",
+      "ep": "9",
+      "id": "TgZmV5f_9Dc"
+     },
+     "th": {
+      "done": false,
+      "url": null
+     },
+     "ig": {
+      "done": false,
+      "url": null
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "weekday": "화",
+   "is_today": false,
+   "yt_done": 3,
+   "th_done": 0,
+   "ig_done": 0,
+   "complete_slots": 0,
+   "missing": 15,
+   "slots": [
+    {
+     "slot": "07:30",
+     "kind": "issue",
+     "kindLabel": "이슈",
+     "label": "아침 이슈",
+     "times": {
+      "yt": "07:30",
+      "th": "07:38",
+      "ig": "07:42"
+     },
+     "yt": {
+      "done": false,
+      "url": null,
+      "title": null,
+      "ep": null,
+      "id": null
+     },
+     "th": {
+      "done": false,
+      "url": null
+     },
+     "ig": {
+      "done": false,
+      "url": null
+     }
+    },
+    {
+     "slot": "11:00",
+     "kind": "coupang",
+     "kindLabel": "쿠팡",
+     "label": "오전 쿠팡",
+     "times": {
+      "yt": "11:00",
+      "th": "11:20",
+      "ig": "11:24"
+     },
+     "yt": {
+      "done": true,
+      "url": "https://youtube.com/shorts/-SxHg2NwXgw",
+      "title": "하리엘 따뜻한 리멤버 꽃무늬 조끼 (44~66, 5color)",
+      "ep": "7",
+      "id": "-SxHg2NwXgw"
+     },
+     "th": {
+      "done": false,
+      "url": null
+     },
+     "ig": {
+      "done": false,
+      "url": null
+     }
+    },
+    {
+     "slot": "14:30",
+     "kind": "issue",
+     "kindLabel": "이슈",
+     "label": "오후 이슈",
+     "times": {
+      "yt": "14:30",
+      "th": "14:38",
+      "ig": "14:42"
+     },
+     "yt": {
+      "done": true,
+      "url": "https://youtube.com/shorts/o5KaWp5rgbs",
+      "title": "\"평생 모은 6억 몽땅 날렸다\"…올해 5,130건 당한 '가짜 주식 앱'",
+      "ep": null,
+      "id": "o5KaWp5rgbs"
+     },
+     "th": {
+      "done": false,
+      "url": null
+     },
+     "ig": {
+      "done": false,
+      "url": null
+     }
+    },
+    {
+     "slot": "17:30",
+     "kind": "coupang",
+     "kindLabel": "쿠팡",
+     "label": "저녁 쿠팡",
+     "times": {
+      "yt": "17:30",
+      "th": "17:50",
+      "ig": "17:54"
+     },
+     "yt": {
+      "done": true,
+      "url": "https://youtube.com/shorts/oq_eecQnMZU",
+      "title": "가그린 제로 구강청결제 1.2L x 2개 (동아제약)",
+      "ep": "8",
+      "id": "oq_eecQnMZU"
+     },
+     "th": {
+      "done": false,
+      "url": null
+     },
+     "ig": {
+      "done": false,
+      "url": null
+     }
+    },
+    {
+     "slot": "20:00",
+     "kind": "issue",
+     "kindLabel": "이슈",
+     "label": "밤 이슈",
+     "times": {
+      "yt": "20:00",
+      "th": "20:08",
+      "ig": "20:12"
+     },
+     "yt": {
+      "done": false,
+      "url": null,
+      "title": null,
+      "ep": null,
+      "id": null
+     },
+     "th": {
+      "done": false,
+      "url": null
      },
      "ig": {
       "done": false,
@@ -3834,8 +4685,344 @@
       "id": null
      },
      "th": {
+      "done": false,
+      "url": null
+     },
+     "ig": {
+      "done": false,
+      "url": null
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "weekday": "월",
+   "is_today": false,
+   "yt_done": 2,
+   "th_done": 0,
+   "ig_done": 0,
+   "complete_slots": 0,
+   "missing": 16,
+   "slots": [
+    {
+     "slot": "07:30",
+     "kind": "issue",
+     "kindLabel": "이슈",
+     "label": "아침 이슈",
+     "times": {
+      "yt": "07:30",
+      "th": "07:38",
+      "ig": "07:42"
+     },
+     "yt": {
+      "done": false,
+      "url": null,
+      "title": null,
+      "ep": null,
+      "id": null
+     },
+     "th": {
+      "done": false,
+      "url": null
+     },
+     "ig": {
+      "done": false,
+      "url": null
+     }
+    },
+    {
+     "slot": "11:00",
+     "kind": "coupang",
+     "kindLabel": "쿠팡",
+     "label": "오전 쿠팡",
+     "times": {
+      "yt": "11:00",
+      "th": "11:20",
+      "ig": "11:24"
+     },
+     "yt": {
       "done": true,
-      "url": "https://www.threads.com/@freestorage_kr/post/Dg5BngDkw-K"
+      "url": "https://youtube.com/shorts/heLV5PQMMYA",
+      "title": "오아 듀얼미스트 미니 휴대용 초음파 탁상용 무선가습기 (OA-HM048, 화이트)",
+      "ep": "6",
+      "id": "heLV5PQMMYA"
+     },
+     "th": {
+      "done": false,
+      "url": null
+     },
+     "ig": {
+      "done": false,
+      "url": null
+     }
+    },
+    {
+     "slot": "14:30",
+     "kind": "issue",
+     "kindLabel": "이슈",
+     "label": "오후 이슈",
+     "times": {
+      "yt": "14:30",
+      "th": "14:38",
+      "ig": "14:42"
+     },
+     "yt": {
+      "done": true,
+      "url": "https://youtube.com/shorts/m6D8OVO525M",
+      "title": "집에 두면 부자 된다는 은행 달력…2027년 것 벌써 품귀, 웃돈까지",
+      "ep": null,
+      "id": "m6D8OVO525M"
+     },
+     "th": {
+      "done": false,
+      "url": null
+     },
+     "ig": {
+      "done": false,
+      "url": null
+     }
+    },
+    {
+     "slot": "17:30",
+     "kind": "coupang",
+     "kindLabel": "쿠팡",
+     "label": "저녁 쿠팡",
+     "times": {
+      "yt": "17:30",
+      "th": "17:50",
+      "ig": "17:54"
+     },
+     "yt": {
+      "done": false,
+      "url": null,
+      "title": null,
+      "ep": null,
+      "id": null
+     },
+     "th": {
+      "done": false,
+      "url": null
+     },
+     "ig": {
+      "done": false,
+      "url": null
+     }
+    },
+    {
+     "slot": "20:00",
+     "kind": "issue",
+     "kindLabel": "이슈",
+     "label": "밤 이슈",
+     "times": {
+      "yt": "20:00",
+      "th": "20:08",
+      "ig": "20:12"
+     },
+     "yt": {
+      "done": false,
+      "url": null,
+      "title": null,
+      "ep": null,
+      "id": null
+     },
+     "th": {
+      "done": false,
+      "url": null
+     },
+     "ig": {
+      "done": false,
+      "url": null
+     }
+    },
+    {
+     "slot": "22:30",
+     "kind": "coupang",
+     "kindLabel": "쿠팡",
+     "label": "야간 쿠팡",
+     "times": {
+      "yt": "22:30",
+      "th": "22:50",
+      "ig": "22:54"
+     },
+     "yt": {
+      "done": false,
+      "url": null,
+      "title": null,
+      "ep": null,
+      "id": null
+     },
+     "th": {
+      "done": false,
+      "url": null
+     },
+     "ig": {
+      "done": false,
+      "url": null
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-12-06",
+   "weekday": "일",
+   "is_today": false,
+   "yt_done": 2,
+   "th_done": 0,
+   "ig_done": 0,
+   "complete_slots": 0,
+   "missing": 16,
+   "slots": [
+    {
+     "slot": "07:30",
+     "kind": "issue",
+     "kindLabel": "이슈",
+     "label": "아침 이슈",
+     "times": {
+      "yt": "07:30",
+      "th": "07:38",
+      "ig": "07:42"
+     },
+     "yt": {
+      "done": false,
+      "url": null,
+      "title": null,
+      "ep": null,
+      "id": null
+     },
+     "th": {
+      "done": false,
+      "url": null
+     },
+     "ig": {
+      "done": false,
+      "url": null
+     }
+    },
+    {
+     "slot": "11:00",
+     "kind": "coupang",
+     "kindLabel": "쿠팡",
+     "label": "오전 쿠팡",
+     "times": {
+      "yt": "11:00",
+      "th": "11:20",
+      "ig": "11:24"
+     },
+     "yt": {
+      "done": true,
+      "url": "https://youtube.com/shorts/zqBgxq3ube4",
+      "title": "홈플래닛 LED 모니터 조명 터치식 스크린바 (블랙)",
+      "ep": "5",
+      "id": "zqBgxq3ube4"
+     },
+     "th": {
+      "done": false,
+      "url": null
+     },
+     "ig": {
+      "done": false,
+      "url": null
+     }
+    },
+    {
+     "slot": "14:30",
+     "kind": "issue",
+     "kindLabel": "이슈",
+     "label": "오후 이슈",
+     "times": {
+      "yt": "14:30",
+      "th": "14:38",
+      "ig": "14:42"
+     },
+     "yt": {
+      "done": true,
+      "url": "https://youtube.com/shorts/Ovs75NXekTU",
+      "title": "AI한테 13만원 주고 \"사업해봐\" 했더니…10개월 만에 4억 벌어온 썰",
+      "ep": null,
+      "id": "Ovs75NXekTU"
+     },
+     "th": {
+      "done": false,
+      "url": null
+     },
+     "ig": {
+      "done": false,
+      "url": null
+     }
+    },
+    {
+     "slot": "17:30",
+     "kind": "coupang",
+     "kindLabel": "쿠팡",
+     "label": "저녁 쿠팡",
+     "times": {
+      "yt": "17:30",
+      "th": "17:50",
+      "ig": "17:54"
+     },
+     "yt": {
+      "done": false,
+      "url": null,
+      "title": null,
+      "ep": null,
+      "id": null
+     },
+     "th": {
+      "done": false,
+      "url": null
+     },
+     "ig": {
+      "done": false,
+      "url": null
+     }
+    },
+    {
+     "slot": "20:00",
+     "kind": "issue",
+     "kindLabel": "이슈",
+     "label": "밤 이슈",
+     "times": {
+      "yt": "20:00",
+      "th": "20:08",
+      "ig": "20:12"
+     },
+     "yt": {
+      "done": false,
+      "url": null,
+      "title": null,
+      "ep": null,
+      "id": null
+     },
+     "th": {
+      "done": false,
+      "url": null
+     },
+     "ig": {
+      "done": false,
+      "url": null
+     }
+    },
+    {
+     "slot": "22:30",
+     "kind": "coupang",
+     "kindLabel": "쿠팡",
+     "label": "야간 쿠팡",
+     "times": {
+      "yt": "22:30",
+      "th": "22:50",
+      "ig": "22:54"
+     },
+     "yt": {
+      "done": false,
+      "url": null,
+      "title": null,
+      "ep": null,
+      "id": null
+     },
+     "th": {
+      "done": false,
+      "url": null
      },
      "ig": {
       "done": false,
@@ -3846,6 +5033,19 @@
   }
  ],
  "deals": [
+  {
+   "id": 53,
+   "name": "코멧 천연펄프 키친타올 2겹 200매, 4롤, 2개",
+   "point": "정가 19,000→7,740원, 코멧 천연펄프 키친타올 8롤(와우 6,980원·12/31 07시까지)",
+   "category": "주방·생활",
+   "price": 7740,
+   "listPrice": 19000,
+   "discount": 59,
+   "url": "https://link.coupang.com/a/jT1TIEii84",
+   "updated": "2026-12-30",
+   "reason": "코멧 천연펄프 키친타올 2겹 200매, 4롤, 2개입니다. 2026년 12월 30일 오늘의 골드박스 특가로 일반회원 7,740원(정가 19,000원, 59% 할인), 와우회원 6,980원(63% 할인, 1롤당 약 873원)입니다. 골드박스 마감은 12월 31일(목) 오",
+   "image": "images/p53.jpg"
+  },
   {
    "id": 52,
    "name": "탐사 주방세제 리필, 1.2L, 4개",
@@ -4440,7 +5640,7 @@
    "listPrice": 17800,
    "discount": 38,
    "url": "https://link.coupang.com/a/jiRw4AFvHg",
-   "updated": "2026-12-29",
+   "updated": "2026-12-30",
    "reason": "김장철 할머니·엄마 조끼로 인기, 꽃무늬 누빔에 무료배송 10,900원(38% 할인) — 상품평 799개 평점 4.5",
    "image": "images/p7.jpg"
   },
@@ -4453,7 +5653,7 @@
    "listPrice": null,
    "discount": 31,
    "url": "https://link.coupang.com/a/jhWPexWT4m",
-   "updated": "2026-12-29",
+   "updated": "2026-12-30",
    "reason": "선 없이 책상에 두는 충전식 500ml 가습기, 듀얼 분사에 무드등까지 2만 원대",
    "image": "images/p6.jpg"
   },
@@ -4466,7 +5666,7 @@
    "listPrice": 28500,
    "discount": 41,
    "url": "https://link.coupang.com/a/jgeYrAvo3E",
-   "updated": "2026-12-29",
+   "updated": "2026-12-30",
    "reason": "모니터 위에 얹기만 하면 화면 반사 없이 책상만 밝히는 1만 원대 눈편한 조명",
    "image": "images/p5.jpg"
   },
@@ -4479,7 +5679,7 @@
    "listPrice": 22500,
    "discount": 28,
    "url": "https://link.coupang.com/a/jfAE5cr86m",
-   "updated": "2026-12-29",
+   "updated": "2026-12-30",
    "reason": "C타입 포트 부족할 때 HDMI·USB 한 번에 해결하는 5포트 허브",
    "image": "images/p4.jpg"
   },
@@ -4492,7 +5692,7 @@
    "listPrice": 32000,
    "discount": 15,
    "url": "https://link.coupang.com/a/jfADC6vWoK",
-   "updated": "2026-12-29",
+   "updated": "2026-12-30",
    "reason": "오래 마우스 잡아도 손목 편한 저소음 충전식 버티컬 마우스",
    "image": "images/p3.jpg"
   },
@@ -4505,7 +5705,7 @@
    "listPrice": null,
    "discount": null,
    "url": "https://link.coupang.com/a/jfACk4qBpY",
-   "updated": "2026-12-29",
+   "updated": "2026-12-30",
    "reason": "노트북·폰·워치 한 번에 65W 초고속 충전, 책상 위 선 정리 끝",
    "image": "images/p2.jpg"
   },
@@ -4518,7 +5718,7 @@
    "listPrice": null,
    "discount": null,
    "url": "https://link.coupang.com/a/jfAAUo3fiu",
-   "updated": "2026-12-29",
+   "updated": "2026-12-30",
    "reason": "목·어깨 뻐근할 때 시선 높이 딱 잡아 주는 1만 원대 국민 거치대",
    "image": "images/p1.jpg"
   }
@@ -4558,19 +5758,19 @@
   "source": "사용자 캡처(12-19, ~12/18 집계)"
  },
  "summary": {
-  "shorts_total": 52,
+  "shorts_total": 53,
   "shorts_issue": 33,
-  "shorts_coupang": 19,
+  "shorts_coupang": 20,
   "th_total": 86,
-  "ig_total": 81,
+  "ig_total": 85,
   "today": "2026-12-30",
-  "today_yt": 4,
+  "today_yt": 5,
   "today_th": 0,
-  "today_ig": 2,
-  "deals_count": 52,
-  "deals_latest": 52,
-  "deals_updated": "2026-12-29",
-  "last_published": "2026-12-30T08:50:48+00:00",
+  "today_ig": 4,
+  "deals_count": 53,
+  "deals_latest": 53,
+  "deals_updated": "2026-12-30",
+  "last_published": "2026-12-30T11:11:53+00:00",
   "channel": "프리스토리지",
   "channel_url": "https://www.youtube.com/@프리스토리지",
   "threads_url": "https://www.threads.com/@freestorage_kr",
@@ -4578,7 +5778,7 @@
   "deals_url": "https://apthink-cyber.github.io/deals/",
   "partners_id": "AF5328756",
   "target": 150000,
-  "generated_at": "2026-12-30T17:56:00+09:00"
+  "generated_at": "2026-12-30T20:16:51+09:00"
  },
  "benchmark": {
   "title": "살림·절약·생활꿀팁 TOP 100 벤치마킹",
