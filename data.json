@@ -1,6 +1,16 @@
 {
  "shorts": [
   {
+   "id": "3S1JoF4m9lo",
+   "title": "가습기에 정수기 물 넣지 마세요…매일 갈면 미생물 87.3%, 이틀 세척 98.8%",
+   "kind": "issue",
+   "published": "2026-12-31T05:48:58+00:00",
+   "date": "2026-12-31",
+   "slot": "14:30",
+   "link": "https://youtube.com/shorts/3S1JoF4m9lo",
+   "approx": true
+  },
+  {
    "id": "QQGZHg_lmxs",
    "title": "겨울 옷장 그냥 넣지 마세요…옷장 80%·습도 50%, 곰팡이·좀벌레 막는 3단계 정리 루틴",
    "kind": "issue",
@@ -764,11 +774,11 @@
     "ig": "14:42"
    },
    "yt": {
-    "done": false,
-    "url": null,
-    "title": null,
+    "done": true,
+    "url": "https://youtube.com/shorts/3S1JoF4m9lo",
+    "title": "가습기에 정수기 물 넣지 마세요…매일 갈면 미생물 87.3%, 이틀 세척 98.8%",
     "ep": null,
-    "id": null
+    "id": "3S1JoF4m9lo"
    },
    "th": {
     "done": false,
@@ -863,11 +873,11 @@
    "date": "2026-12-31",
    "weekday": "목",
    "is_today": true,
-   "yt_done": 2,
+   "yt_done": 3,
    "th_done": 0,
    "ig_done": 0,
    "complete_slots": 0,
-   "missing": 16,
+   "missing": 15,
    "slots": [
     {
      "slot": "07:30",
@@ -932,11 +942,11 @@
       "ig": "14:42"
      },
      "yt": {
-      "done": false,
-      "url": null,
-      "title": null,
+      "done": true,
+      "url": "https://youtube.com/shorts/3S1JoF4m9lo",
+      "title": "가습기에 정수기 물 넣지 마세요…매일 갈면 미생물 87.3%, 이틀 세척 98.8%",
       "ep": null,
-      "id": null
+      "id": "3S1JoF4m9lo"
      },
      "th": {
       "done": false,
@@ -5954,19 +5964,19 @@
   "source": "사용자 캡처(12-19, ~12/18 집계)"
  },
  "summary": {
-  "shorts_total": 56,
-  "shorts_issue": 36,
+  "shorts_total": 57,
+  "shorts_issue": 37,
   "shorts_coupang": 20,
   "th_total": 86,
   "ig_total": 85,
   "today": "2026-12-31",
-  "today_yt": 2,
+  "today_yt": 3,
   "today_th": 0,
   "today_ig": 0,
   "deals_count": 53,
   "deals_latest": 53,
   "deals_updated": "2026-12-30",
-  "last_published": "2026-12-31T02:18:55+00:00",
+  "last_published": "2026-12-31T05:48:58+00:00",
   "channel": "프리스토리지",
   "channel_url": "https://www.youtube.com/@프리스토리지",
   "threads_url": "https://www.threads.com/@freestorage_kr",
@@ -5974,7 +5984,7 @@
   "deals_url": "https://apthink-cyber.github.io/deals/",
   "partners_id": "AF5328756",
   "target": 150000,
-  "generated_at": "2026-12-31T11:35:00+09:00"
+  "generated_at": "2026-12-31T14:58:00+09:00"
  },
  "benchmark": {
   "title": "살림·절약·생활꿀팁 TOP 100 벤치마킹",
