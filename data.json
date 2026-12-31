@@ -820,8 +820,8 @@
         "url": null
       },
       "ig": {
-        "done": false,
-        "url": null
+        "done": true,
+        "url": "https://www.instagram.com/reel/Dhm1nyttBBy/"
       }
     },
     {
@@ -884,9 +884,9 @@
       "is_today": true,
       "yt_done": 4,
       "th_done": 0,
-      "ig_done": 3,
+      "ig_done": 4,
       "complete_slots": 0,
-      "missing": 11,
+      "missing": 10,
       "slots": [
         {
           "slot": "07:30",
@@ -988,8 +988,8 @@
             "url": null
           },
           "ig": {
-            "done": false,
-            "url": null
+            "done": true,
+            "url": "https://www.instagram.com/reel/Dhm1nyttBBy/"
           }
         },
         {
@@ -5977,11 +5977,11 @@
     "shorts_issue": 38,
     "shorts_coupang": 20,
     "th_total": 86,
-    "ig_total": 91,
+    "ig_total": 92,
     "today": "2026-12-31",
     "today_yt": 4,
     "today_th": 0,
-    "today_ig": 3,
+    "today_ig": 4,
     "deals_count": 53,
     "deals_latest": 53,
     "deals_updated": "2026-12-30",
@@ -5993,7 +5993,7 @@
     "deals_url": "https://apthink-cyber.github.io/deals/",
     "partners_id": "AF5328756",
     "target": 150000,
-    "generated_at": "2026-12-31T17:49:00+09:00"
+    "generated_at": "2026-12-31T17:53:30+09:00"
   },
   "benchmark": {
     "title": "살림·절약·생활꿀팁 TOP 100 벤치마킹",
