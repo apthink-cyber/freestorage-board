@@ -1,12 +1,12 @@
 {
-  "updated_at": "2027-01-01 07:31 KST",
+  "updated_at": "2027-01-01 08:31 KST",
   "summary": {
     "coupang_clicks": 46,
     "coupang_orders": 0,
     "approval_target_krw": 150000,
     "deals_count": 54,
-    "total_runs": 11,
-    "deployed_count": 4,
+    "total_runs": 12,
+    "deployed_count": 5,
     "draft_count": 6,
     "paused_count": 1,
     "stats_as_of": "클릭·구매는 2026-12-26 기준, deals·실행 로그는 2027-01-01 기준"
@@ -78,6 +78,24 @@
     }
   ],
   "runs": [
+    {
+      "id": 12,
+      "time": "2027-01-01 08:31",
+      "mode": "주간",
+      "status": "배포됨",
+      "category": "전환율",
+      "title": "deals 대표 카드 실절약 금액(−X원 절약) 표시 추가",
+      "idea": "단순 할인율(%) 대신 실제 아끼는 금액(−27,720원 절약)을 히어로 카드에 노출해 구매 설득력 강화",
+      "benchmark": "쿠팡 파트너스 최종 승인 전환율 25.8~37% 실사용·체감 절약 후기 사례(네이버 블로그 2곳)",
+      "action": "deals/index.html priceHTML()에 정가 대비 절약 금액(−X원 절약) 표시 추가 배포",
+      "impact": "방문자 체감 이득 명확화 → 첫 구매(15만 원 최종 승인 목표) 마찰 감소",
+      "commit": "6c2db57",
+      "artifact": "deals/index.html",
+      "links": [
+        { "label": "deals 바로가기", "url": "https://apthink-cyber.github.io/deals/" },
+        { "label": "커밋 6c2db57", "url": "https://github.com/apthink-cyber/deals/commit/6c2db57" }
+      ]
+    },
     {
       "id": 11,
       "time": "2027-01-01 07:31",
