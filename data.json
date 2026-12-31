@@ -857,8 +857,9 @@
         "url": null
       },
       "ig": {
-        "done": false,
-        "url": null
+        "done": true,
+        "url": "https://www.instagram.com/reel/DhnIT1sh6h2/",
+        "title": "[쿠팡꿀템 #54] 코멧 의류용 압축팩 50×60cm 12개입"
       }
     },
     {
@@ -895,9 +896,9 @@
       "is_today": true,
       "yt_done": 5,
       "th_done": 0,
-      "ig_done": 4,
+      "ig_done": 5,
       "complete_slots": 0,
-      "missing": 9,
+      "missing": 8,
       "slots": [
         {
           "slot": "07:30",
@@ -1025,8 +1026,9 @@
             "url": null
           },
           "ig": {
-            "done": false,
-            "url": null
+            "done": true,
+            "url": "https://www.instagram.com/reel/DhnIT1sh6h2/",
+            "title": "[쿠팡꿀템 #54] 코멧 의류용 압축팩 50×60cm 12개입"
           }
         },
         {
@@ -6001,11 +6003,11 @@
     "shorts_issue": 38,
     "shorts_coupang": 21,
     "th_total": 86,
-    "ig_total": 92,
+    "ig_total": 93,
     "today": "2026-12-31",
     "today_yt": 5,
     "today_th": 0,
-    "today_ig": 4,
+    "today_ig": 5,
     "deals_count": 54,
     "deals_latest": 54,
     "deals_updated": "2026-12-31",
@@ -6017,7 +6019,7 @@
     "deals_url": "https://apthink-cyber.github.io/deals/",
     "partners_id": "AF5328756",
     "target": 150000,
-    "generated_at": "2026-12-31T20:30:54+09:00"
+    "generated_at": "2026-12-31T20:36:44+09:00"
   },
   "benchmark": {
     "title": "살림·절약·생활꿀팁 TOP 100 벤치마킹",
