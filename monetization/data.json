@@ -1,13 +1,13 @@
 {
-  "updated_at": "2027-01-01 05:52 KST",
+  "updated_at": "2027-01-01 06:18 KST",
   "summary": {
     "coupang_clicks": 46,
     "coupang_orders": 0,
     "approval_target_krw": 150000,
     "deals_count": 54,
-    "total_runs": 8,
+    "total_runs": 9,
     "deployed_count": 2,
-    "draft_count": 5,
+    "draft_count": 6,
     "paused_count": 1,
     "stats_as_of": "클릭·구매는 2026-12-26 기준, deals·실행 로그는 2027-01-01 기준"
   },
@@ -34,6 +34,13 @@
     }
   ],
   "backlog": [
+    {
+      "id": "b6",
+      "priority": "높음",
+      "category": "다중 제휴",
+      "title": "자체 시황 수익화 트랙 선택 (구독 vs 대시보드 구축)",
+      "detail": "1차 공개 데이터 전용 리포트(유사투자자문업·저작권 안전선 준수). 베타 2주 반응 검증 후 유료화"
+    },
     {
       "id": "b1",
       "priority": "높음",
@@ -71,6 +78,24 @@
     }
   ],
   "runs": [
+    {
+      "id": 9,
+      "time": "2027-01-01 06:18",
+      "mode": "주간",
+      "status": "초안·분석",
+      "category": "다중 제휴",
+      "title": "자체 시황(market-briefing) 수익화 3트랙 사업화 초안",
+      "idea": "매일 자동 생성되는 자체 시황·BTC 대시보드를 구독/트래픽/구축대행 3트랙으로 수익화 연결",
+      "benchmark": "내부 보유 자산(market-briefing + btc-cycle-dashboard) 및 국내 유사투자자문업·저작권 안전선 점검",
+      "action": "트랙 A(네프콘/뉴스레터 구독)·트랙 B(무료 요약 유입+제휴)·트랙 C(시황 대시보드 구축·유지보수) 비교표 및 3단계 로드맵 저장",
+      "impact": "팬딩 구독료 절감 → 자체 데이터 상품 매출화 기반 마련",
+      "commit": "",
+      "artifact": "work/monetization/run09_market_briefing_business.md",
+      "links": [
+        { "label": "시황 대시보드", "url": "https://apthink-cyber.github.io/market-briefing/" },
+        { "label": "BTC 대시보드", "url": "https://apthink-cyber.github.io/btc-cycle-dashboard/" }
+      ]
+    },
     {
       "id": 8,
       "time": "2027-01-01 03:29",
