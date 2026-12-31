@@ -938,10 +938,9 @@
             "done": false,
             "url": null
           },
-          "ig": {
-            "done": false,
-            "url": null
-          }
+          "ig": true,
+          "ig_url": "https://www.instagram.com/p/DhoXer9GQ7j/",
+          "ig_title": "월세 세액공제 1,400만원 4:5 카드뉴스 6장"
         },
         {
           "slot": "11:00",
@@ -6189,11 +6188,11 @@
     "shorts_issue": 40,
     "shorts_coupang": 21,
     "th_total": 86,
-    "ig_total": 94,
+    "ig_total": 95,
     "today": "2027-01-01",
     "today_yt": 1,
     "today_th": 0,
-    "today_ig": 0,
+    "today_ig": 1,
     "deals_count": 54,
     "deals_latest": 54,
     "deals_updated": "2026-12-31",
@@ -13359,5 +13358,6 @@
         }
       ]
     }
-  }
+  },
+  "updated_at": "2027-01-01 08:10 KST"
 }
