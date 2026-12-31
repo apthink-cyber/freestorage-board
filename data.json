@@ -1,6 +1,15 @@
 {
   "shorts": [
     {
+      "id": "zfD-FK8cbqA",
+      "title": "월세 세액공제 1,400만원, 이번 연말정산에는 아직 1,000만원…청년 17% 최대 238만원",
+      "kind": "issue",
+      "published": "2026-12-31T22:54:55+00:00",
+      "date": "2027-01-01",
+      "slot": "07:30",
+      "link": "https://www.youtube.com/shorts/zfD-FK8cbqA"
+    },
+    {
       "id": "L38MrMbwEQA",
       "title": "자취생 전기밥솥, 보온 그대로 두지 마세요…12시간·패킹 1년, 3단계 관리 루틴",
       "kind": "issue",
@@ -752,18 +761,18 @@
       },
       "yt": {
         "done": true,
-        "url": "https://youtube.com/shorts/GH2tIcl1Xq0",
-        "title": "새벽 4시부터 교통비 반값?…모두의카드 확대, 40% 소득공제는 폐지",
+        "url": "https://www.youtube.com/shorts/zfD-FK8cbqA",
+        "title": "월세 세액공제 1,400만원, 이번 연말정산에는 아직 1,000만원…청년 17% 최대 238만원",
         "ep": null,
-        "id": "GH2tIcl1Xq0"
+        "id": "zfD-FK8cbqA"
       },
       "th": {
         "done": false,
         "url": null
       },
       "ig": {
-        "done": true,
-        "url": "https://www.instagram.com/p/DhlzbweGPbf/"
+        "done": false,
+        "url": null
       }
     },
     {
@@ -777,19 +786,19 @@
         "ig": "11:12"
       },
       "yt": {
-        "done": true,
-        "url": "https://youtube.com/shorts/QQGZHg_lmxs",
-        "title": "겨울 옷장 그냥 넣지 마세요…옷장 80%·습도 50%, 곰팡이·좀벌레 막는 3단계 정리 루틴",
+        "done": false,
+        "url": null,
+        "title": null,
         "ep": null,
-        "id": "QQGZHg_lmxs"
+        "id": null
       },
       "th": {
         "done": false,
         "url": null
       },
       "ig": {
-        "done": true,
-        "url": "https://www.instagram.com/p/DhmJPFYvGTn/"
+        "done": false,
+        "url": null
       }
     },
     {
@@ -803,19 +812,19 @@
         "ig": "14:42"
       },
       "yt": {
-        "done": true,
-        "url": "https://youtube.com/shorts/3S1JoF4m9lo",
-        "title": "가습기에 정수기 물 넣지 마세요…매일 갈면 미생물 87.3%, 이틀 세척 98.8%",
+        "done": false,
+        "url": null,
+        "title": null,
         "ep": null,
-        "id": "3S1JoF4m9lo"
+        "id": null
       },
       "th": {
         "done": false,
         "url": null
       },
       "ig": {
-        "done": true,
-        "url": "https://www.instagram.com/p/Dhmh-PNmO7u/"
+        "done": false,
+        "url": null
       }
     },
     {
@@ -829,19 +838,19 @@
         "ig": "17:42"
       },
       "yt": {
-        "done": true,
-        "url": "https://youtube.com/shorts/dYZiZgc2GSc",
-        "title": "다이소 옷장·수납 꿀템의 진실ㄷㄷ…4개 다 해도 16,000원, 리뷰 1,412개",
+        "done": false,
+        "url": null,
+        "title": null,
         "ep": null,
-        "id": "dYZiZgc2GSc"
+        "id": null
       },
       "th": {
         "done": false,
         "url": null
       },
       "ig": {
-        "done": true,
-        "url": "https://www.instagram.com/reel/Dhm1nyttBBy/"
+        "done": false,
+        "url": null
       }
     },
     {
@@ -855,20 +864,19 @@
         "ig": "19:54"
       },
       "yt": {
-        "done": true,
-        "url": "https://youtube.com/shorts/0wnlx2HoIAo",
-        "title": "정가 34,800원 압축팩 12개, 오늘 7,080원… 단점은 '청소기 필요'",
-        "ep": "54",
-        "id": "0wnlx2HoIAo"
+        "done": false,
+        "url": null,
+        "title": null,
+        "ep": null,
+        "id": null
       },
       "th": {
         "done": false,
         "url": null
       },
       "ig": {
-        "done": true,
-        "url": "https://www.instagram.com/reel/DhnIT1sh6h2/",
-        "title": "[쿠팡꿀템 #54] 코멧 의류용 압축팩 50×60cm 12개입"
+        "done": false,
+        "url": null
       }
     },
     {
@@ -882,28 +890,195 @@
         "ig": "22:12"
       },
       "yt": {
-        "done": true,
-        "url": "https://youtube.com/shorts/L38MrMbwEQA",
-        "title": "자취생 전기밥솥, 보온 그대로 두지 마세요…12시간·패킹 1년, 3단계 관리 루틴",
+        "done": false,
+        "url": null,
+        "title": null,
         "ep": null,
-        "id": "L38MrMbwEQA"
+        "id": null
       },
       "th": {
         "done": false,
         "url": null
       },
       "ig": {
-        "done": true,
-        "url": "https://www.instagram.com/reel/DhnWMb3PqiA/",
-        "title": "[살림꿀팁 15] 자취생 전기밥솥 3단계 관리 루틴"
+        "done": false,
+        "url": null
       }
     }
   ],
   "daily_status": [
     {
+      "date": "2027-01-01",
+      "weekday": "금",
+      "is_today": true,
+      "yt_done": 1,
+      "th_done": 0,
+      "ig_done": 0,
+      "complete_slots": 0,
+      "missing": 17,
+      "slots": [
+        {
+          "slot": "07:30",
+          "kind": "issue",
+          "kindLabel": "살림",
+          "label": "절약·생활비",
+          "times": {
+            "yt": "07:30",
+            "th": "07:38",
+            "ig": "07:42"
+          },
+          "yt": {
+            "done": true,
+            "url": "https://www.youtube.com/shorts/zfD-FK8cbqA",
+            "title": "월세 세액공제 1,400만원, 이번 연말정산에는 아직 1,000만원…청년 17% 최대 238만원",
+            "ep": null,
+            "id": "zfD-FK8cbqA"
+          },
+          "th": {
+            "done": false,
+            "url": null
+          },
+          "ig": {
+            "done": false,
+            "url": null
+          }
+        },
+        {
+          "slot": "11:00",
+          "kind": "issue",
+          "kindLabel": "살림",
+          "label": "청소·수납·주방",
+          "times": {
+            "yt": "11:00",
+            "th": "11:08",
+            "ig": "11:12"
+          },
+          "yt": {
+            "done": false,
+            "url": null,
+            "title": null,
+            "ep": null,
+            "id": null
+          },
+          "th": {
+            "done": false,
+            "url": null
+          },
+          "ig": {
+            "done": false,
+            "url": null
+          }
+        },
+        {
+          "slot": "14:30",
+          "kind": "issue",
+          "kindLabel": "살림",
+          "label": "생활꿀팁·팩트체크",
+          "times": {
+            "yt": "14:30",
+            "th": "14:38",
+            "ig": "14:42"
+          },
+          "yt": {
+            "done": false,
+            "url": null,
+            "title": null,
+            "ep": null,
+            "id": null
+          },
+          "th": {
+            "done": false,
+            "url": null
+          },
+          "ig": {
+            "done": false,
+            "url": null
+          }
+        },
+        {
+          "slot": "17:30",
+          "kind": "issue",
+          "kindLabel": "살림",
+          "label": "가성비·다이소·쿠팡템",
+          "times": {
+            "yt": "17:30",
+            "th": "17:38",
+            "ig": "17:42"
+          },
+          "yt": {
+            "done": false,
+            "url": null,
+            "title": null,
+            "ep": null,
+            "id": null
+          },
+          "th": {
+            "done": false,
+            "url": null
+          },
+          "ig": {
+            "done": false,
+            "url": null
+          }
+        },
+        {
+          "slot": "19:30",
+          "kind": "coupang",
+          "kindLabel": "쿠팡",
+          "label": "저녁 쿠팡 꿀템 집중",
+          "times": {
+            "yt": "19:30",
+            "th": "19:50",
+            "ig": "19:54"
+          },
+          "yt": {
+            "done": false,
+            "url": null,
+            "title": null,
+            "ep": null,
+            "id": null
+          },
+          "th": {
+            "done": false,
+            "url": null
+          },
+          "ig": {
+            "done": false,
+            "url": null
+          }
+        },
+        {
+          "slot": "22:00",
+          "kind": "issue",
+          "kindLabel": "살림",
+          "label": "1인가구·자취·주방",
+          "times": {
+            "yt": "22:00",
+            "th": "22:08",
+            "ig": "22:12"
+          },
+          "yt": {
+            "done": false,
+            "url": null,
+            "title": null,
+            "ep": null,
+            "id": null
+          },
+          "th": {
+            "done": false,
+            "url": null
+          },
+          "ig": {
+            "done": false,
+            "url": null
+          }
+        }
+      ]
+    },
+    {
       "date": "2026-12-31",
       "weekday": "목",
-      "is_today": true,
+      "is_today": false,
       "yt_done": 6,
       "th_done": 0,
       "ig_done": 6,
@@ -6010,19 +6185,19 @@
     "source": "사용자 캡처(12-19, ~12/18 집계)"
   },
   "summary": {
-    "shorts_total": 60,
-    "shorts_issue": 39,
+    "shorts_total": 61,
+    "shorts_issue": 40,
     "shorts_coupang": 21,
     "th_total": 86,
     "ig_total": 94,
-    "today": "2026-12-31",
-    "today_yt": 6,
+    "today": "2027-01-01",
+    "today_yt": 1,
     "today_th": 0,
-    "today_ig": 6,
+    "today_ig": 0,
     "deals_count": 54,
     "deals_latest": 54,
     "deals_updated": "2026-12-31",
-    "last_published": "2026-12-31T13:24:43+00:00",
+    "last_published": "2026-12-31T22:54:55+00:00",
     "channel": "프리스토리지",
     "channel_url": "https://www.youtube.com/@프리스토리지",
     "threads_url": "https://www.threads.com/@freestorage_kr",
@@ -6030,7 +6205,7 @@
     "deals_url": "https://apthink-cyber.github.io/deals/",
     "partners_id": "AF5328756",
     "target": 150000,
-    "generated_at": "2026-12-31T22:38:35+09:00"
+    "generated_at": "2027-01-01T08:01:13+09:00"
   },
   "benchmark": {
     "title": "살림·절약·생활꿀팁 TOP 100 벤치마킹",
