@@ -1,6 +1,17 @@
 {
   "shorts": [
     {
+      "id": "0wnlx2HoIAo",
+      "title": "정가 34,800원 압축팩 12개, 오늘 7,080원… 단점은 '청소기 필요'",
+      "kind": "coupang",
+      "published": "2026-12-31T11:29:03+00:00",
+      "date": "2026-12-31",
+      "slot": "19:30",
+      "link": "https://youtube.com/shorts/0wnlx2HoIAo",
+      "ep": "54",
+      "product": "코멧 의류용 압축팩, 50 x 60 cm, 12개입"
+    },
+    {
       "id": "dYZiZgc2GSc",
       "title": "다이소 옷장·수납 꿀템의 진실ㄷㄷ…4개 다 해도 16,000원, 리뷰 1,412개",
       "kind": "issue",
@@ -835,11 +846,11 @@
         "ig": "19:54"
       },
       "yt": {
-        "done": false,
-        "url": null,
-        "title": null,
-        "ep": null,
-        "id": null
+        "done": true,
+        "url": "https://youtube.com/shorts/0wnlx2HoIAo",
+        "title": "정가 34,800원 압축팩 12개, 오늘 7,080원… 단점은 '청소기 필요'",
+        "ep": "54",
+        "id": "0wnlx2HoIAo"
       },
       "th": {
         "done": false,
@@ -882,11 +893,11 @@
       "date": "2026-12-31",
       "weekday": "목",
       "is_today": true,
-      "yt_done": 4,
+      "yt_done": 5,
       "th_done": 0,
       "ig_done": 4,
       "complete_slots": 0,
-      "missing": 10,
+      "missing": 9,
       "slots": [
         {
           "slot": "07:30",
@@ -1003,11 +1014,11 @@
             "ig": "19:54"
           },
           "yt": {
-            "done": false,
-            "url": null,
-            "title": null,
-            "ep": null,
-            "id": null
+            "done": true,
+            "url": "https://youtube.com/shorts/0wnlx2HoIAo",
+            "title": "정가 34,800원 압축팩 12개, 오늘 7,080원… 단점은 '청소기 필요'",
+            "ep": "54",
+            "id": "0wnlx2HoIAo"
           },
           "th": {
             "done": false,
@@ -5249,6 +5260,19 @@
   ],
   "deals": [
     {
+      "id": 54,
+      "name": "코멧 의류용 압축팩, 50 x 60 cm, 12개입",
+      "point": "정가 34,800→7,080원, 코멧 의류용 압축팩 50×60cm 12개입",
+      "category": "생활·인테리어",
+      "price": 7080,
+      "listPrice": 34800,
+      "discount": 79,
+      "url": "https://link.coupang.com/a/jVIVqPV4UK",
+      "updated": "2026-12-31",
+      "reason": "코멧 의류용 압축팩, 50 x 60 cm, 12개입입니다. 2026년 12월 31일 기준 7,080원(정가 34,800원, 79% 할인, 1매당 590원, 로켓배송)이고 6개입 4,990원(1매당 832원)보다 장당 더 쌉니다. 평점 4.6·리뷰 1만 6천 개 이상(굿",
+      "image": "images/p54.jpg"
+    },
+    {
       "id": 53,
       "name": "코멧 천연펄프 키친타올 2겹 200매, 4롤, 2개",
       "point": "정가 19,000→7,740원, 코멧 천연펄프 키친타올 8롤(와우 6,980원·12/31 07시까지)",
@@ -5973,19 +5997,19 @@
     "source": "사용자 캡처(12-19, ~12/18 집계)"
   },
   "summary": {
-    "shorts_total": 58,
+    "shorts_total": 59,
     "shorts_issue": 38,
-    "shorts_coupang": 20,
+    "shorts_coupang": 21,
     "th_total": 86,
     "ig_total": 92,
     "today": "2026-12-31",
-    "today_yt": 4,
+    "today_yt": 5,
     "today_th": 0,
     "today_ig": 4,
-    "deals_count": 53,
-    "deals_latest": 53,
-    "deals_updated": "2026-12-30",
-    "last_published": "2026-12-31T08:45:24+00:00",
+    "deals_count": 54,
+    "deals_latest": 54,
+    "deals_updated": "2026-12-31",
+    "last_published": "2026-12-31T11:29:03+00:00",
     "channel": "프리스토리지",
     "channel_url": "https://www.youtube.com/@프리스토리지",
     "threads_url": "https://www.threads.com/@freestorage_kr",
@@ -5993,7 +6017,7 @@
     "deals_url": "https://apthink-cyber.github.io/deals/",
     "partners_id": "AF5328756",
     "target": 150000,
-    "generated_at": "2026-12-31T17:53:30+09:00"
+    "generated_at": "2026-12-31T20:30:54+09:00"
   },
   "benchmark": {
     "title": "살림·절약·생활꿀팁 TOP 100 벤치마킹",
