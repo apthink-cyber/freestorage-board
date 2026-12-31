@@ -1,6 +1,15 @@
 {
   "shorts": [
     {
+      "id": "dYZiZgc2GSc",
+      "title": "다이소 옷장·수납 꿀템의 진실ㄷㄷ…4개 다 해도 16,000원, 리뷰 1,412개",
+      "kind": "issue",
+      "published": "2026-12-31T08:45:24+00:00",
+      "date": "2026-12-31",
+      "slot": "17:30",
+      "link": "https://youtube.com/shorts/dYZiZgc2GSc"
+    },
+    {
       "id": "3S1JoF4m9lo",
       "title": "가습기에 정수기 물 넣지 마세요…매일 갈면 미생물 87.3%, 이틀 세척 98.8%",
       "kind": "issue",
@@ -800,11 +809,11 @@
         "ig": "17:42"
       },
       "yt": {
-        "done": false,
-        "url": null,
-        "title": null,
+        "done": true,
+        "url": "https://youtube.com/shorts/dYZiZgc2GSc",
+        "title": "다이소 옷장·수납 꿀템의 진실ㄷㄷ…4개 다 해도 16,000원, 리뷰 1,412개",
         "ep": null,
-        "id": null
+        "id": "dYZiZgc2GSc"
       },
       "th": {
         "done": false,
@@ -873,11 +882,11 @@
       "date": "2026-12-31",
       "weekday": "목",
       "is_today": true,
-      "yt_done": 3,
+      "yt_done": 4,
       "th_done": 0,
       "ig_done": 3,
       "complete_slots": 0,
-      "missing": 12,
+      "missing": 11,
       "slots": [
         {
           "slot": "07:30",
@@ -968,11 +977,11 @@
             "ig": "17:42"
           },
           "yt": {
-            "done": false,
-            "url": null,
-            "title": null,
+            "done": true,
+            "url": "https://youtube.com/shorts/dYZiZgc2GSc",
+            "title": "다이소 옷장·수납 꿀템의 진실ㄷㄷ…4개 다 해도 16,000원, 리뷰 1,412개",
             "ep": null,
-            "id": null
+            "id": "dYZiZgc2GSc"
           },
           "th": {
             "done": false,
@@ -5964,19 +5973,19 @@
     "source": "사용자 캡처(12-19, ~12/18 집계)"
   },
   "summary": {
-    "shorts_total": 57,
-    "shorts_issue": 37,
+    "shorts_total": 58,
+    "shorts_issue": 38,
     "shorts_coupang": 20,
     "th_total": 86,
     "ig_total": 91,
     "today": "2026-12-31",
-    "today_yt": 3,
+    "today_yt": 4,
     "today_th": 0,
     "today_ig": 3,
     "deals_count": 53,
     "deals_latest": 53,
     "deals_updated": "2026-12-30",
-    "last_published": "2026-12-31T05:48:58+00:00",
+    "last_published": "2026-12-31T08:45:24+00:00",
     "channel": "프리스토리지",
     "channel_url": "https://www.youtube.com/@프리스토리지",
     "threads_url": "https://www.threads.com/@freestorage_kr",
@@ -5984,7 +5993,7 @@
     "deals_url": "https://apthink-cyber.github.io/deals/",
     "partners_id": "AF5328756",
     "target": 150000,
-    "generated_at": "2026-12-31T17:12:00+09:00"
+    "generated_at": "2026-12-31T17:49:00+09:00"
   },
   "benchmark": {
     "title": "살림·절약·생활꿀팁 TOP 100 벤치마킹",
