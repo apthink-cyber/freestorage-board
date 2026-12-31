@@ -1,6 +1,15 @@
 {
   "shorts": [
     {
+      "id": "L38MrMbwEQA",
+      "title": "자취생 전기밥솥, 보온 그대로 두지 마세요…12시간·패킹 1년, 3단계 관리 루틴",
+      "kind": "issue",
+      "published": "2026-12-31T13:24:43+00:00",
+      "date": "2026-12-31",
+      "slot": "22:00",
+      "link": "https://youtube.com/shorts/L38MrMbwEQA"
+    },
+    {
       "id": "0wnlx2HoIAo",
       "title": "정가 34,800원 압축팩 12개, 오늘 7,080원… 단점은 '청소기 필요'",
       "kind": "coupang",
@@ -873,11 +882,11 @@
         "ig": "22:12"
       },
       "yt": {
-        "done": false,
-        "url": null,
-        "title": null,
+        "done": true,
+        "url": "https://youtube.com/shorts/L38MrMbwEQA",
+        "title": "자취생 전기밥솥, 보온 그대로 두지 마세요…12시간·패킹 1년, 3단계 관리 루틴",
         "ep": null,
-        "id": null
+        "id": "L38MrMbwEQA"
       },
       "th": {
         "done": false,
@@ -894,11 +903,11 @@
       "date": "2026-12-31",
       "weekday": "목",
       "is_today": true,
-      "yt_done": 5,
+      "yt_done": 6,
       "th_done": 0,
       "ig_done": 5,
       "complete_slots": 0,
-      "missing": 8,
+      "missing": 7,
       "slots": [
         {
           "slot": "07:30",
@@ -1042,11 +1051,11 @@
             "ig": "22:12"
           },
           "yt": {
-            "done": false,
-            "url": null,
-            "title": null,
+            "done": true,
+            "url": "https://youtube.com/shorts/L38MrMbwEQA",
+            "title": "자취생 전기밥솥, 보온 그대로 두지 마세요…12시간·패킹 1년, 3단계 관리 루틴",
             "ep": null,
-            "id": null
+            "id": "L38MrMbwEQA"
           },
           "th": {
             "done": false,
@@ -5999,19 +6008,19 @@
     "source": "사용자 캡처(12-19, ~12/18 집계)"
   },
   "summary": {
-    "shorts_total": 59,
-    "shorts_issue": 38,
+    "shorts_total": 60,
+    "shorts_issue": 39,
     "shorts_coupang": 21,
     "th_total": 86,
     "ig_total": 93,
     "today": "2026-12-31",
-    "today_yt": 5,
+    "today_yt": 6,
     "today_th": 0,
     "today_ig": 5,
     "deals_count": 54,
     "deals_latest": 54,
     "deals_updated": "2026-12-31",
-    "last_published": "2026-12-31T11:29:03+00:00",
+    "last_published": "2026-12-31T13:24:43+00:00",
     "channel": "프리스토리지",
     "channel_url": "https://www.youtube.com/@프리스토리지",
     "threads_url": "https://www.threads.com/@freestorage_kr",
@@ -6019,7 +6028,7 @@
     "deals_url": "https://apthink-cyber.github.io/deals/",
     "partners_id": "AF5328756",
     "target": 150000,
-    "generated_at": "2026-12-31T20:36:44+09:00"
+    "generated_at": "2026-12-31T22:27:24+09:00"
   },
   "benchmark": {
     "title": "살림·절약·생활꿀팁 TOP 100 벤치마킹",
