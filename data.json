@@ -893,8 +893,9 @@
         "url": null
       },
       "ig": {
-        "done": false,
-        "url": null
+        "done": true,
+        "url": "https://www.instagram.com/reel/DhnWMb3PqiA/",
+        "title": "[살림꿀팁 15] 자취생 전기밥솥 3단계 관리 루틴"
       }
     }
   ],
@@ -905,9 +906,9 @@
       "is_today": true,
       "yt_done": 6,
       "th_done": 0,
-      "ig_done": 5,
+      "ig_done": 6,
       "complete_slots": 0,
-      "missing": 7,
+      "missing": 6,
       "slots": [
         {
           "slot": "07:30",
@@ -1062,8 +1063,9 @@
             "url": null
           },
           "ig": {
-            "done": false,
-            "url": null
+            "done": true,
+            "url": "https://www.instagram.com/reel/DhnWMb3PqiA/",
+            "title": "[살림꿀팁 15] 자취생 전기밥솥 3단계 관리 루틴"
           }
         }
       ]
@@ -6012,11 +6014,11 @@
     "shorts_issue": 39,
     "shorts_coupang": 21,
     "th_total": 86,
-    "ig_total": 93,
+    "ig_total": 94,
     "today": "2026-12-31",
     "today_yt": 6,
     "today_th": 0,
-    "today_ig": 5,
+    "today_ig": 6,
     "deals_count": 54,
     "deals_latest": 54,
     "deals_updated": "2026-12-31",
@@ -6028,7 +6030,7 @@
     "deals_url": "https://apthink-cyber.github.io/deals/",
     "partners_id": "AF5328756",
     "target": 150000,
-    "generated_at": "2026-12-31T22:27:24+09:00"
+    "generated_at": "2026-12-31T22:38:35+09:00"
   },
   "benchmark": {
     "title": "살림·절약·생활꿀팁 TOP 100 벤치마킹",
