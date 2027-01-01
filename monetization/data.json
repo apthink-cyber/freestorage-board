@@ -1,15 +1,15 @@
 {
   "updated_at": "2027-01-01 11:31 KST",
   "summary": {
-    "coupang_clicks": 46,
-    "coupang_orders": 0,
+    "coupang_clicks": null,
+    "coupang_orders": null,
     "approval_target_krw": 150000,
     "deals_count": 54,
     "total_runs": 15,
     "deployed_count": 7,
     "draft_count": 7,
     "paused_count": 1,
-    "stats_as_of": "클릭·구매는 2026-12-26 기준, deals·실행 로그는 2027-01-01 기준"
+    "stats_as_of": "파트너스 클릭·구매·전환율은 운영정책에 따라 비공개(−) 처리 · deals·실행 로그는 2027-01-01 기준"
   },
   "core_principles": [
     {
@@ -327,7 +327,7 @@
       "status": "초안·분석",
       "category": "deals UX",
       "title": "리틀리·인포크링크 벤치마킹 & deals 전환 개선 스펙 설계",
-      "idea": "링크 허브 전환율 패턴을 우리 deals 페이지에 이식해 46클릭·0구매 병목 해소",
+      "idea": "링크 허브 전환율 패턴을 우리 deals 페이지에 이식해 초기 구매 병목 해소",
       "benchmark": "리틀리(start.litt.ly), 사이드랩(sidelab.kr), 인포크링크(blog.inpock.co.kr)",
       "action": "정렬 바 부재·구버전 검색 예시·배지 약화 3가지 진단 후 run01 개선 스펙 저장 (#54 푸시 충돌 회피)",
       "impact": "#2 회차에서 즉시 커밋·배포 완료",

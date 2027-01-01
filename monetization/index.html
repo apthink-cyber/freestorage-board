@@ -505,8 +505,8 @@
       </div>
       <div class="kpi">
         <div class="kpi-label">파트너스 클릭 / 구매</div>
-        <div class="kpi-value" id="kpiCoupang">-</div>
-        <div class="kpi-sub">최종 승인 목표 15만 원</div>
+        <div class="kpi-value" id="kpiCoupang">−</div>
+        <div class="kpi-sub">운영정책상 비공개 · 목표 15만 원</div>
       </div>
       <div class="kpi">
         <div class="kpi-label">deals 등록 상품</div>
@@ -706,7 +706,9 @@
         $('kpiRuns').textContent = `${s.total_runs}회`;
         $('kpiRunsSub').textContent = `배포 ${s.deployed_count} · 초안 ${s.draft_count} · 보류 ${s.paused_count}`;
         $('kpiDeployed').textContent = `${s.deployed_count}건`;
-        $('kpiCoupang').textContent = `${s.coupang_clicks} / ${s.coupang_orders}`;
+        $('kpiCoupang').textContent = (s.coupang_clicks == null || s.coupang_orders == null)
+          ? '−'
+          : `${s.coupang_clicks} / ${s.coupang_orders}`;
         $('kpiDeals').textContent = `${s.deals_count}종`;
         $('footerNote').textContent = s.stats_as_of;
 
