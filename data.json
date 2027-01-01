@@ -806,10 +806,8 @@
         "done": false,
         "url": null
       },
-      "ig": {
-        "done": false,
-        "url": null
-      }
+      "ig": true,
+      "ig_url": "https://www.instagram.com/reel/DhouGkkuZMo/"
     },
     {
       "slot": "14:30",
@@ -923,7 +921,7 @@
       "is_today": true,
       "yt_done": 2,
       "th_done": 0,
-      "ig_done": 0,
+      "ig_done": 2,
       "complete_slots": 0,
       "missing": 17,
       "slots": [
@@ -973,10 +971,8 @@
             "done": false,
             "url": null
           },
-          "ig": {
-            "done": false,
-            "url": null
-          }
+          "ig": true,
+          "ig_url": "https://www.instagram.com/reel/DhouGkkuZMo/"
         },
         {
           "slot": "14:30",
@@ -6198,11 +6194,11 @@
     "shorts_issue": 41,
     "shorts_coupang": 21,
     "th_total": 86,
-    "ig_total": 95,
+    "ig_total": 96,
     "today": "2027-01-01",
     "today_yt": 2,
     "today_th": 0,
-    "today_ig": 1,
+    "today_ig": 2,
     "deals_count": 54,
     "deals_latest": 54,
     "deals_updated": "2026-12-31",
