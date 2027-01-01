@@ -1,12 +1,12 @@
 {
-  "updated_at": "2027-01-01 09:31 KST",
+  "updated_at": "2027-01-01 10:31 KST",
   "summary": {
     "coupang_clicks": 46,
     "coupang_orders": 0,
     "approval_target_krw": 150000,
     "deals_count": 54,
-    "total_runs": 13,
-    "deployed_count": 5,
+    "total_runs": 14,
+    "deployed_count": 6,
     "draft_count": 7,
     "paused_count": 1,
     "stats_as_of": "클릭·구매는 2026-12-26 기준, deals·실행 로그는 2027-01-01 기준"
@@ -78,6 +78,23 @@
     }
   ],
   "runs": [
+    {
+      "id": 14,
+      "time": "2027-01-01 10:31",
+      "mode": "주간",
+      "status": "배포 완료",
+      "category": "전환·약관",
+      "title": "인스타 프로필 전환 가이드 벤치마킹 + deals 대가성 문구 공식 준수('제공받습니다') 수정",
+      "idea": "인스타 프로필 링크 CTR·공식 대가성 문구 점검을 묶어, 클릭 누수와 쿠팡 파트너스 최종 승인 리스크를 동시에 제거",
+      "benchmark": "weseller·snsboost·contentspilot·marketslab·loungees(2026-12-25) — 프로필 링크 #1 배치·대가성 문구 '제공받습니다' 필수",
+      "action": "deals/index.html·products.json 대가성 문구를 '제공받을 수 있습니다'→'제공받습니다'로 수정·배포(fbea5df) + 인스타 빈 소개·링크 보완 안내",
+      "impact": "쿠팡 파트너스 최종 승인·약관 검수 시 문구 리스크 예방 및 인스타 유입→deals 전환 경로 복구",
+      "commit": "fbea5df",
+      "artifact": "deals/index.html, deals/products.json",
+      "links": [
+        { "label": "deals 사이트", "url": "https://apthink-cyber.github.io/deals/" }
+      ]
+    },
     {
       "id": 13,
       "time": "2027-01-01 09:31",
