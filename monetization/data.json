@@ -1,12 +1,12 @@
 {
-  "updated_at": "2027-01-01 13:30 KST",
+  "updated_at": "2027-01-01 14:30 KST",
   "summary": {
     "coupang_clicks": null,
     "coupang_orders": null,
     "approval_target_krw": 150000,
     "deals_count": 54,
-    "total_runs": 17,
-    "deployed_count": 9,
+    "total_runs": 18,
+    "deployed_count": 10,
     "draft_count": 7,
     "paused_count": 1,
     "stats_as_of": "파트너스 클릭·구매·전환율은 운영정책에 따라 비공개(−) 처리 · deals·실행 로그는 2027-01-01 기준"
@@ -78,6 +78,24 @@
     }
   ],
   "runs": [
+    {
+      "id": 18,
+      "time": "2027-01-01 14:30",
+      "mode": "주간",
+      "status": "배포 완료",
+      "category": "다중 제휴·UX",
+      "title": "오늘의집 큐레이터·네이버 쇼핑커넥트 비교 + deals 대표 카드 원클릭 '#번호 링크 복사' 버튼 배포",
+      "idea": "쿠팡 파트너스 외 다중 제휴 후보(오늘의집 이웃 3%·네이버 쇼핑커넥트 5~20%)를 비교 정리하고, 직전 배포한 딥링크(#54)를 한 번에 복사할 버튼 추가",
+      "benchmark": "llily.co.kr(2026-12-20)·webkidsnews.com(2026-11-23)·zdnet.co.kr(2026-07-10) — 오늘의집 이웃 등급(팔로워 기준 없음·1원 정산), 쇼핑커넥트(5~20%·간접 1.8%)",
+      "action": "deals/index.html 대표(히어로) 카드에 '#54 링크 복사' 버튼 추가·배포(571946d) + 다중 제휴 도입 후보 메모",
+      "impact": "인스타 스토리 스티커·지인 공유·댓글 안내용 상품 딥링크를 1탭으로 즉시 복사 · 쿠팡 외 2차 수익원 후보 확정",
+      "commit": "571946d",
+      "artifact": "deals/index.html",
+      "links": [
+        { "label": "deals 사이트", "url": "https://apthink-cyber.github.io/deals/" },
+        { "label": "커밋 571946d", "url": "https://github.com/apthink-cyber/deals/commit/571946d" }
+      ]
+    },
     {
       "id": 17,
       "time": "2027-01-01 13:30",
