@@ -1604,6 +1604,45 @@
     .bench-list > .empty { grid-column: 1 / -1; }
     .formula-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
   }
+  /* 수익화 아이디어 점검 리스트 */
+  .monet-filters { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 10px; }
+  .monet-fbtn {
+    border: 1px solid var(--line);
+    background: var(--panel-2);
+    color: var(--dim);
+    border-radius: 999px;
+    padding: 5px 11px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .monet-fbtn[aria-pressed="true"] {
+    background: var(--ink);
+    color: var(--panel);
+    border-color: var(--ink);
+  }
+  .monet-list { display: grid; gap: 8px; }
+  .monet-item {
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 10px 12px;
+    background: var(--panel-2);
+  }
+  .monet-top { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; font-size: 11px; color: var(--dim); margin-bottom: 4px; }
+  .monet-badge {
+    font-weight: 700;
+    padding: 1px 7px;
+    border-radius: 999px;
+    font-size: 10.5px;
+    background: var(--line);
+    color: var(--ink);
+  }
+  .monet-badge.done { background: rgba(22, 163, 74, 0.14); color: #15803d; }
+  html[data-theme="dark"] .monet-badge.done { background: rgba(34, 197, 94, 0.22); color: #86efac; }
+  .monet-title { font-size: 13px; font-weight: 700; color: var(--ink); line-height: 1.4; }
+  .monet-desc { font-size: 12px; color: var(--dim); margin-top: 3px; line-height: 1.45; }
+  .monet-links { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 6px; font-size: 11.5px; }
+  .monet-links a { color: var(--ink); text-decoration: underline; text-underline-offset: 2px; }
 </style>
 </head>
 <body>
@@ -1795,6 +1834,20 @@
           <div><dt>목표까지</dt><dd id="dLeft">150,000<small>원</small></dd></div>
           <div><dt>수수료율</dt><dd id="dRate">–</dd></div>
         </dl>
+      </div>
+
+      <div class="card" id="monetCard">
+        <div class="card-h">
+          <h2>수익화 아이디어 점검</h2>
+          <span id="monetMeta">매일 16:00 · 불러오는 중</span>
+        </div>
+        <p style="font-size:12px;color:var(--dim);margin:-2px 0 10px;line-height:1.45">유튜브 쇼츠 · 인스타 릴스/카드뉴스 · deals · 쿠팡 파트너스 집중 (대시보드·시황 별도)</p>
+        <div class="monet-filters" id="monetFilters" role="group" aria-label="상태 필터">
+          <button type="button" class="monet-fbtn" data-mf="all" aria-pressed="true">전체</button>
+          <button type="button" class="monet-fbtn" data-mf="done" aria-pressed="false">배포 완료</button>
+          <button type="button" class="monet-fbtn" data-mf="draft" aria-pressed="false">초안·대기</button>
+        </div>
+        <div class="monet-list" id="monetList"></div>
       </div>
 
       <div class="card">
@@ -2720,6 +2773,66 @@
 
   /* ---------------------------------------------------------------- tabs */
 
+  var monetState = { loaded: false, filter: "all", data: null };
+  function escMonet(v) {
+    return String(v == null ? "" : v).replace(/[&<>"']/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", "\"": "&quot;", "'": "&#39;" }[c];
+    });
+  }
+  function renderMonet() {
+    var listEl = $("#monetList"), metaEl = $("#monetMeta");
+    if (!listEl || !monetState.data) return;
+    var runs = Array.isArray(monetState.data.runs) ? monetState.data.runs : [];
+    var s = monetState.data.summary || {};
+    if (metaEl) metaEl.textContent = "매일 16:00 · 총 " + (s.total_runs || runs.length) + "건 (배포 " + (s.deployed_count || 0) + ")";
+    var filtered = runs.filter(function (r) {
+      var isDone = String(r.status || "").indexOf("배포") !== -1;
+      if (monetState.filter === "done") return isDone;
+      if (monetState.filter === "draft") return !isDone;
+      return true;
+    });
+    if (!filtered.length) {
+      listEl.innerHTML = "<div class=\"monet-item\"><div class=\"monet-desc\">해당 항목이 없습니다.</div></div>";
+      return;
+    }
+    listEl.innerHTML = filtered.map(function (r) {
+      var isDone = String(r.status || "").indexOf("배포") !== -1;
+      var links = (r.links || []).map(function (lk) {
+        return "<a href=\"" + escMonet(lk.url) + "\" target=\"_blank\" rel=\"noopener noreferrer\">" + escMonet(lk.label) + " ↗</a>";
+      }).join("");
+      return "<div class=\"monet-item\">"
+        + "<div class=\"monet-top\"><span class=\"monet-badge" + (isDone ? " done" : "") + "\">" + escMonet(r.status) + "</span>"
+        + "<span>#" + escMonet(r.id) + " · " + escMonet(r.time) + " · " + escMonet(r.category) + "</span></div>"
+        + "<div class=\"monet-title\">" + escMonet(r.title) + "</div>"
+        + "<div class=\"monet-desc\">" + escMonet(r.action || r.idea || "") + "</div>"
+        + (links ? "<div class=\"monet-links\">" + links + "</div>" : "")
+        + "</div>";
+    }).join("");
+  }
+  function loadMonet() {
+    if (monetState.loaded) { renderMonet(); return; }
+    var filtersEl = $("#monetFilters");
+    if (filtersEl && !filtersEl.dataset.bound) {
+      filtersEl.dataset.bound = "1";
+      filtersEl.addEventListener("click", function (ev) {
+        var btn = ev.target.closest("[data-mf]");
+        if (!btn) return;
+        monetState.filter = btn.getAttribute("data-mf") || "all";
+        filtersEl.querySelectorAll("[data-mf]").forEach(function (b) {
+          b.setAttribute("aria-pressed", b === btn ? "true" : "false");
+        });
+        renderMonet();
+      });
+    }
+    fetch("monetization_data.json?t=" + Date.now(), { cache: "no-store" })
+      .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+      .then(function (d) { monetState.data = d; monetState.loaded = true; renderMonet(); })
+      .catch(function () {
+        var metaEl = $("#monetMeta");
+        if (metaEl) metaEl.textContent = "불러오기 실패";
+      });
+  }
+
   function setTab(name) {
     if (["feed", "deals", "routine", "bench"].indexOf(name) < 0) name = "feed";
     state.tab = name;
@@ -2731,7 +2844,7 @@
     $("#panel-deals").hidden = name !== "deals";
     $("#panel-routine").hidden = name !== "routine";
     if ($("#panel-bench")) $("#panel-bench").hidden = name !== "bench";
-    if (name === "routine") renderRoutine();
+    if (name === "routine") { renderRoutine(); loadMonet(); }
     if (name === "bench") renderBench();
   }
 
