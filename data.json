@@ -9,7 +9,7 @@
       "date_kst": "2027-01-01",
       "slot": "22:00",
       "approx": false,
-      "instagram_url": "",
+      "instagram_url": "https://www.instagram.com/reel/Dhq0ozhutgR/",
       "threads_url": ""
     },
     {
@@ -1089,8 +1089,8 @@
             "url": null
           },
           "ig": {
-            "done": false,
-            "url": null
+            "done": true,
+            "url": "https://www.instagram.com/reel/Dhq0ozhutgR/"
           }
         },
         {
@@ -6235,11 +6235,11 @@
     "shorts_issue": 44,
     "shorts_coupang": 21,
     "th_total": 86,
-    "ig_total": 98,
+    "ig_total": 99,
     "today": "2027-01-01",
     "today_yt": 5,
     "today_th": 0,
-    "today_ig": 4,
+    "today_ig": 5,
     "deals_count": 54,
     "deals_latest": 54,
     "deals_updated": "2026-12-31",
