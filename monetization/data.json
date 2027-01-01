@@ -1,12 +1,12 @@
 {
-  "updated_at": "2027-01-01 10:31 KST",
+  "updated_at": "2027-01-01 11:31 KST",
   "summary": {
     "coupang_clicks": 46,
     "coupang_orders": 0,
     "approval_target_krw": 150000,
     "deals_count": 54,
-    "total_runs": 14,
-    "deployed_count": 6,
+    "total_runs": 15,
+    "deployed_count": 7,
     "draft_count": 7,
     "paused_count": 1,
     "stats_as_of": "클릭·구매는 2026-12-26 기준, deals·실행 로그는 2027-01-01 기준"
@@ -78,6 +78,24 @@
     }
   ],
   "runs": [
+    {
+      "id": 15,
+      "time": "2027-01-01 11:31",
+      "mode": "주간",
+      "status": "배포 완료",
+      "category": "전환·약관",
+      "title": "쿠팡 파트너스 2026 운영정책 점검 + deals 인스타 유입 문구·CTA('쿠팡에서 보기') 통일",
+      "idea": "인스타 프로필(@freestorage_kr) 링크 복구에 맞춰 deals 문구를 유튜브·인스타 공통으로 맞추고, 2026 운영정책의 클릭수·전환율 공개 금지 리스크 점검",
+      "benchmark": "부업로그(raonbyeori.com)·MakeK·UUP·마켓파일럿(2026-08~12) — 클릭수·전환율 외부 공개 금지 및 명확한 CTA·대가성 위치 규정",
+      "action": "deals/index.html 제목·부제·검색 안내를 유튜브·인스타 공통으로 수정 + 2열 타일 CTA '보러가기'→'쿠팡에서 보기' 변경·배포(15ee02c)",
+      "impact": "인스타 유입자의 혼선 감소 및 클릭 목적 명확화 · 공개 아카이브 페이지 클릭수 마스킹 필요성 확인",
+      "commit": "15ee02c",
+      "artifact": "deals/index.html",
+      "links": [
+        { "label": "deals 사이트", "url": "https://apthink-cyber.github.io/deals/" },
+        { "label": "커밋 15ee02c", "url": "https://github.com/apthink-cyber/deals/commit/15ee02c" }
+      ]
+    },
     {
       "id": 14,
       "time": "2027-01-01 10:31",
