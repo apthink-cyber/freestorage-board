@@ -1,12 +1,12 @@
 {
-  "updated_at": "2027-01-01 12:30 KST",
+  "updated_at": "2027-01-01 13:30 KST",
   "summary": {
     "coupang_clicks": null,
     "coupang_orders": null,
     "approval_target_krw": 150000,
     "deals_count": 54,
-    "total_runs": 16,
-    "deployed_count": 8,
+    "total_runs": 17,
+    "deployed_count": 9,
     "draft_count": 7,
     "paused_count": 1,
     "stats_as_of": "파트너스 클릭·구매·전환율은 운영정책에 따라 비공개(−) 처리 · deals·실행 로그는 2027-01-01 기준"
@@ -78,6 +78,24 @@
     }
   ],
   "runs": [
+    {
+      "id": 17,
+      "time": "2027-01-01 13:30",
+      "mode": "주간",
+      "status": "배포 완료",
+      "category": "전환·딥링크",
+      "title": "쇼츠·릴스 딥링크·고정댓글 동선 벤치마킹 + deals URL 딥링크(#54·?q=) 배포",
+      "idea": "인스타 스토리 스티커·유튜브 프로필 안내에서 번호(#54)를 다시 타이핑하지 않고 바로 해당 상품 카드가 열리게 하면 이탈을 크게 줄일 수 있음",
+      "benchmark": "UUP(2026-10)·픽데스크(2026-11)·Tranfox Creator(2026-12)·비볼디(2026-07)·CHEDLAB(2026-11) — 쇼츠 설명/댓글 URL 클릭 불가, 프로필 링크+#번호 안내+딥링크 조합",
+      "action": "deals/index.html에 #54·#p54·?q= URL 딥링크 파싱 및 hashchange 자동 필터링 추가·배포(1607e64)",
+      "impact": "deals/#54 한 번 터치로 검색 과정 없이 해당 상품 대표 카드로 직행 · 스토리 스티커/하이라이트 링크별 유입 정밀 연결 가능",
+      "commit": "1607e64",
+      "artifact": "deals/index.html",
+      "links": [
+        { "label": "딥링크 예시(#54)", "url": "https://apthink-cyber.github.io/deals/#54" },
+        { "label": "커밋 1607e64", "url": "https://github.com/apthink-cyber/deals/commit/1607e64" }
+      ]
+    },
     {
       "id": 16,
       "time": "2027-01-01 12:30",
