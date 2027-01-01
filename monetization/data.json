@@ -1,13 +1,13 @@
 {
-  "updated_at": "2027-01-01 08:31 KST",
+  "updated_at": "2027-01-01 09:31 KST",
   "summary": {
     "coupang_clicks": 46,
     "coupang_orders": 0,
     "approval_target_krw": 150000,
     "deals_count": 54,
-    "total_runs": 12,
+    "total_runs": 13,
     "deployed_count": 5,
-    "draft_count": 6,
+    "draft_count": 7,
     "paused_count": 1,
     "stats_as_of": "클릭·구매는 2026-12-26 기준, deals·실행 로그는 2027-01-01 기준"
   },
@@ -78,6 +78,23 @@
     }
   ],
   "runs": [
+    {
+      "id": 13,
+      "time": "2027-01-01 09:31",
+      "mode": "주간",
+      "status": "초안 저장",
+      "category": "사업·신규",
+      "title": "크몽 업무자동화·대시보드 2026 실판매가 벤치마킹 및 트랙 C 3단 패키지안",
+      "idea": "트랙 C(시황 대시보드 구축) 가설 가격(10~30만 원)을 크몽 실제 3단 패키지 및 월 유지보수 시세로 검증",
+      "benchmark": "크몽 실판매가 2건(3.9~15.9만 / 5.5~30만 원)·그래피스타 B2B AX(월 운영 20만 원~)",
+      "action": "work/monetization/run13_kmong_pricing_benchmark.md 저장 (5.9만/15만/29만 + 월 유지보수 옵션·신뢰 문구)",
+      "impact": "트랙 C 상품 등록 시 시세 근거 확보 · 계정 비수신/14일 무상 수리로 초기 의뢰 마찰 축소",
+      "commit": "",
+      "artifact": "work/monetization/run13_kmong_pricing_benchmark.md",
+      "links": [
+        { "label": "크몽 비교 초안", "url": "https://apthink-cyber.github.io/freestorage-board/monetization/compare.html" }
+      ]
+    },
     {
       "id": 12,
       "time": "2027-01-01 08:31",
