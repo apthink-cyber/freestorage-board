@@ -1,12 +1,12 @@
 {
-  "updated_at": "2027-01-01 11:31 KST",
+  "updated_at": "2027-01-01 12:30 KST",
   "summary": {
     "coupang_clicks": null,
     "coupang_orders": null,
     "approval_target_krw": 150000,
     "deals_count": 54,
-    "total_runs": 15,
-    "deployed_count": 7,
+    "total_runs": 16,
+    "deployed_count": 8,
     "draft_count": 7,
     "paused_count": 1,
     "stats_as_of": "파트너스 클릭·구매·전환율은 운영정책에 따라 비공개(−) 처리 · deals·실행 로그는 2027-01-01 기준"
@@ -78,6 +78,24 @@
     }
   ],
   "runs": [
+    {
+      "id": 16,
+      "time": "2027-01-01 12:30",
+      "mode": "주간",
+      "status": "배포 완료",
+      "category": "전환·UX",
+      "title": "인스타 스토리·하이라이트 전환 퍼널 벤치마킹 + deals 사진 클릭 연결·히어로 CTA/푸터 통일",
+      "idea": "인스타 캡션은 링크가 눌리지 않아 스토리 링크 스티커·하이라이트·deals 탭 동선이 핵심. deals 모바일 썸네일 무반응과 히어로/푸터 불일치 제거",
+      "benchmark": "쿠팡 파트너스 공식 블로그·loungees·snspremium(2026-10)·ohouse-curator·UpGrow(2026-11) — 스토리 링크 스티커+하이라이트 고정·멀티포맷 반복 노출",
+      "action": "deals/index.html 히어로·2열 타일 썸네일을 쿠팡 링크로 클릭 연결 + 히어로 CTA '쿠팡에서 보기 →' 및 푸터 유튜브·인스타 공통 문구 통일(228b1cd) + 하이라이트 4칸 구성안 정리",
+      "impact": "모바일 방문자가 사진을 눌러 바로 쿠팡으로 이동(데드 클릭 제거) · 인스타 하이라이트 고정으로 24시간 뒤 유입도 유지",
+      "commit": "228b1cd",
+      "artifact": "deals/index.html",
+      "links": [
+        { "label": "deals 사이트", "url": "https://apthink-cyber.github.io/deals/" },
+        { "label": "커밋 228b1cd", "url": "https://github.com/apthink-cyber/deals/commit/228b1cd" }
+      ]
+    },
     {
       "id": 15,
       "time": "2027-01-01 11:31",
