@@ -8,7 +8,8 @@
       "date": "2027-01-01",
       "slot": "11:00",
       "link": "https://youtube.com/shorts/nVraX4Ateb0",
-      "approx": true
+      "approx": true,
+      "instagram_url": "https://www.instagram.com/reel/DhouGkkuZMo/"
     },
     {
       "id": "zfD-FK8cbqA",
@@ -17,7 +18,8 @@
       "published": "2026-12-31T22:54:55+00:00",
       "date": "2027-01-01",
       "slot": "07:30",
-      "link": "https://www.youtube.com/shorts/zfD-FK8cbqA"
+      "link": "https://www.youtube.com/shorts/zfD-FK8cbqA",
+      "instagram_url": "https://www.instagram.com/p/DhoXer9GQ7j/"
     },
     {
       "id": "L38MrMbwEQA",
@@ -781,8 +783,8 @@
         "url": null
       },
       "ig": {
-        "done": false,
-        "url": null
+        "done": true,
+        "url": "https://www.instagram.com/p/DhoXer9GQ7j/"
       }
     },
     {
@@ -806,8 +808,10 @@
         "done": false,
         "url": null
       },
-      "ig": true,
-      "ig_url": "https://www.instagram.com/reel/DhouGkkuZMo/"
+      "ig": {
+        "done": true,
+        "url": "https://www.instagram.com/reel/DhouGkkuZMo/"
+      }
     },
     {
       "slot": "14:30",
@@ -946,9 +950,10 @@
             "done": false,
             "url": null
           },
-          "ig": true,
-          "ig_url": "https://www.instagram.com/p/DhoXer9GQ7j/",
-          "ig_title": "월세 세액공제 1,400만원 4:5 카드뉴스 6장"
+          "ig": {
+            "done": true,
+            "url": "https://www.instagram.com/p/DhoXer9GQ7j/"
+          }
         },
         {
           "slot": "11:00",
@@ -971,8 +976,10 @@
             "done": false,
             "url": null
           },
-          "ig": true,
-          "ig_url": "https://www.instagram.com/reel/DhouGkkuZMo/"
+          "ig": {
+            "done": true,
+            "url": "https://www.instagram.com/reel/DhouGkkuZMo/"
+          }
         },
         {
           "slot": "14:30",
@@ -13365,5 +13372,5 @@
       ]
     }
   },
-  "updated_at": "2027-01-01 08:10 KST"
+  "updated_at": "2027-01-01 11:42 KST"
 }
