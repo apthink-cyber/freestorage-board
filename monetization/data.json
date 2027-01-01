@@ -1,12 +1,12 @@
 {
-  "updated_at": "2027-01-01 15:30 KST",
+  "updated_at": "2027-01-01 16:30 KST",
   "summary": {
     "coupang_clicks": null,
     "coupang_orders": null,
     "approval_target_krw": 150000,
     "deals_count": 54,
-    "total_runs": 19,
-    "deployed_count": 11,
+    "total_runs": 20,
+    "deployed_count": 12,
     "draft_count": 7,
     "paused_count": 1,
     "stats_as_of": "파트너스 클릭·구매·전환율은 운영정책에 따라 비공개(−) 처리 · deals·실행 로그는 2027-01-01 기준"
@@ -78,6 +78,24 @@
     }
   ],
   "runs": [
+    {
+      "id": 20,
+      "time": "2027-01-01 16:30",
+      "mode": "주간",
+      "status": "배포 완료",
+      "category": "상품·UX",
+      "title": "쿠팡 주방 베스트 PB(#55 후보) 조사 + deals 중복 카테고리 통합",
+      "idea": "14:30 에어프라이어 종이호일 영상과 직결되는 코멧 PB 소모품을 #55 1순위 후보로 적재하고, deals 필터의 중복 카테고리 칩을 정리",
+      "benchmark": "gosomi.net 꾸준템 랭킹 · rankingbox.kr 주방 TOP 100 · salttae.kr · deal.0slife.com · avogato.tistory.com/3 (2026-12-20)",
+      "action": "deals/products.json #13 카테고리를 '생활·주방' → '주방·생활'로 통합(c89c38c), 오늘 19:30 #55 후보로 '코멧 에어프라이어 종이호일 대형 23cm 150매'(6,990원·장당 47원·51% 할인·상품번호 7404855707) 적재",
+      "impact": "모바일 카테고리 바 중복 칩 제거(9→8개) · 14:30 에어프라이어 이슈와 19:30 쿠팡 #55 테마 연결로 클릭→구매 전환 유도",
+      "commit": "c89c38c",
+      "artifact": "deals/products.json",
+      "links": [
+        { "label": "deals 사이트", "url": "https://apthink-cyber.github.io/deals/" },
+        { "label": "커밋 c89c38c", "url": "https://github.com/apthink-cyber/deals/commit/c89c38c" }
+      ]
+    },
     {
       "id": 19,
       "time": "2027-01-01 15:30",
