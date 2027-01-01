@@ -1,6 +1,18 @@
 {
   "shorts": [
     {
+      "id": "hYFCWLaVg3w",
+      "title": "전자레인지 물기 말리려고 빈 채로 돌리지 마세요…물 반 컵·레몬 2~3조각, 1분 30초 3단계 청소 루틴",
+      "kind": "issue",
+      "url": "https://youtube.com/shorts/hYFCWLaVg3w",
+      "published": "2027-01-01T21:55:25+00:00",
+      "date_kst": "2027-01-01",
+      "slot": "22:00",
+      "approx": false,
+      "instagram_url": "",
+      "threads_url": ""
+    },
+    {
       "id": "EDwWVjtQeVY",
       "title": "다이소 겨울 단열 꿀템의 진실ㄷㄷ…4개 다 해도 7,500원, 리뷰 3,014개",
       "kind": "issue",
@@ -1066,11 +1078,11 @@
             "ig": "19:54"
           },
           "yt": {
-            "done": false,
-            "url": null,
-            "title": null,
+            "done": true,
+            "url": "https://youtube.com/shorts/hYFCWLaVg3w",
+            "title": "전자레인지 물기 말리려고 빈 채로 돌리지 마세요…물 반 컵·레몬 2~3조각, 1분 30초 3단계 청소 루틴",
             "ep": null,
-            "id": null
+            "id": "hYFCWLaVg3w"
           },
           "th": {
             "done": false,
@@ -6219,19 +6231,19 @@
     "source": "사용자 캡처(12-19, ~12/18 집계)"
   },
   "summary": {
-    "shorts_total": 64,
-    "shorts_issue": 43,
+    "shorts_total": 65,
+    "shorts_issue": 44,
     "shorts_coupang": 21,
     "th_total": 86,
     "ig_total": 98,
     "today": "2027-01-01",
-    "today_yt": 4,
+    "today_yt": 5,
     "today_th": 0,
     "today_ig": 4,
     "deals_count": 54,
     "deals_latest": 54,
     "deals_updated": "2026-12-31",
-    "last_published": "2027-01-01T08:52:49+00:00",
+    "last_published": "2027-01-01T21:55:25+00:00",
     "channel": "프리스토리지",
     "channel_url": "https://www.youtube.com/@프리스토리지",
     "threads_url": "https://www.threads.com/@freestorage_kr",
