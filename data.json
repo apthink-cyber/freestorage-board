@@ -1,6 +1,16 @@
 {
   "shorts": [
     {
+      "id": "nVraX4Ateb0",
+      "title": "드럼세탁기 고무패킹 그냥 두지 마세요…한 달 1회·표백제 5g, 세제함·배수필터 3단계 관리 루틴",
+      "kind": "issue",
+      "published": "2027-01-01T02:19:46+00:00",
+      "date": "2027-01-01",
+      "slot": "11:00",
+      "link": "https://youtube.com/shorts/nVraX4Ateb0",
+      "approx": true
+    },
+    {
       "id": "zfD-FK8cbqA",
       "title": "월세 세액공제 1,400만원, 이번 연말정산에는 아직 1,000만원…청년 17% 최대 238만원",
       "kind": "issue",
@@ -786,11 +796,11 @@
         "ig": "11:12"
       },
       "yt": {
-        "done": false,
-        "url": null,
-        "title": null,
+        "done": true,
+        "url": "https://youtube.com/shorts/nVraX4Ateb0",
+        "title": "드럼세탁기 고무패킹 그냥 두지 마세요…한 달 1회·표백제 5g, 세제함·배수필터 3단계 관리 루틴",
         "ep": null,
-        "id": null
+        "id": "nVraX4Ateb0"
       },
       "th": {
         "done": false,
@@ -911,7 +921,7 @@
       "date": "2027-01-01",
       "weekday": "금",
       "is_today": true,
-      "yt_done": 1,
+      "yt_done": 2,
       "th_done": 0,
       "ig_done": 0,
       "complete_slots": 0,
@@ -953,11 +963,11 @@
             "ig": "11:12"
           },
           "yt": {
-            "done": false,
-            "url": null,
-            "title": null,
+            "done": true,
+            "url": "https://youtube.com/shorts/nVraX4Ateb0",
+            "title": "드럼세탁기 고무패킹 그냥 두지 마세요…한 달 1회·표백제 5g, 세제함·배수필터 3단계 관리 루틴",
             "ep": null,
-            "id": null
+            "id": "nVraX4Ateb0"
           },
           "th": {
             "done": false,
@@ -6184,19 +6194,19 @@
     "source": "사용자 캡처(12-19, ~12/18 집계)"
   },
   "summary": {
-    "shorts_total": 61,
-    "shorts_issue": 40,
+    "shorts_total": 62,
+    "shorts_issue": 41,
     "shorts_coupang": 21,
     "th_total": 86,
     "ig_total": 95,
     "today": "2027-01-01",
-    "today_yt": 1,
+    "today_yt": 2,
     "today_th": 0,
     "today_ig": 1,
     "deals_count": 54,
     "deals_latest": 54,
     "deals_updated": "2026-12-31",
-    "last_published": "2026-12-31T22:54:55+00:00",
+    "last_published": "2027-01-01T02:19:46+00:00",
     "channel": "프리스토리지",
     "channel_url": "https://www.youtube.com/@프리스토리지",
     "threads_url": "https://www.threads.com/@freestorage_kr",
@@ -6204,7 +6214,7 @@
     "deals_url": "https://apthink-cyber.github.io/deals/",
     "partners_id": "AF5328756",
     "target": 150000,
-    "generated_at": "2027-01-01T08:01:13+09:00"
+    "generated_at": "2027-01-01T11:26:00+09:00"
   },
   "benchmark": {
     "title": "살림·절약·생활꿀팁 TOP 100 벤치마킹",
