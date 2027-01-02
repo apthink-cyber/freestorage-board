@@ -1,6 +1,18 @@
 {
   "shorts": [
     {
+      "id": "XZXKj3LkzDk",
+      "title": "자취생 떡국 떡, 냉장고에 넣지 마세요…찬물 10~20분·냉동 -18℃ 3단계",
+      "kind": "issue",
+      "url": "https://youtube.com/shorts/XZXKj3LkzDk",
+      "published": "2027-01-02T13:11:55+00:00",
+      "date_kst": "2027-01-02",
+      "slot": "22:00",
+      "approx": true,
+      "instagram_url": "",
+      "threads_url": ""
+    },
+    {
       "id": "4AcsNuMHjnM",
       "title": "정가 24,000원 빨래건조대, 오늘 15,210원… 단점은 '얇은 살대'",
       "kind": "coupang",
@@ -1013,11 +1025,11 @@
         "ig": "22:12"
       },
       "yt": {
-        "done": false,
-        "url": null,
-        "title": null,
+        "done": true,
+        "url": "https://youtube.com/shorts/XZXKj3LkzDk",
+        "title": "자취생 떡국 떡, 냉장고에 넣지 마세요…찬물 10~20분·냉동 -18℃ 3단계",
         "ep": null,
-        "id": null
+        "id": "XZXKj3LkzDk"
       },
       "th": {
         "done": false,
@@ -1034,11 +1046,11 @@
       "date": "2027-01-02",
       "weekday": "토",
       "is_today": true,
-      "yt_done": 5,
+      "yt_done": 6,
       "th_done": 0,
       "ig_done": 5,
       "complete_slots": 0,
-      "missing": 8,
+      "missing": 7,
       "slots": [
         {
           "slot": "07:30",
@@ -1181,11 +1193,11 @@
             "ig": "22:12"
           },
           "yt": {
-            "done": false,
-            "url": null,
-            "title": null,
+            "done": true,
+            "url": "https://youtube.com/shorts/XZXKj3LkzDk",
+            "title": "자취생 떡국 떡, 냉장고에 넣지 마세요…찬물 10~20분·냉동 -18℃ 3단계",
             "ep": null,
-            "id": null
+            "id": "XZXKj3LkzDk"
           },
           "th": {
             "done": false,
@@ -6494,19 +6506,19 @@
     "source": "사용자 캡처(12-19, ~12/18 집계)"
   },
   "summary": {
-    "shorts_total": 71,
-    "shorts_issue": 48,
+    "shorts_total": 72,
+    "shorts_issue": 49,
     "shorts_coupang": 23,
     "th_total": 86,
     "ig_total": 105,
     "today": "2027-01-02",
-    "today_yt": 5,
+    "today_yt": 6,
     "today_th": 0,
     "today_ig": 5,
     "deals_count": 56,
     "deals_latest": 56,
     "deals_updated": "2027-01-02",
-    "last_published": "2027-01-02T10:56:00+00:00",
+    "last_published": "2027-01-02T13:11:55+00:00",
     "channel": "프리스토리지",
     "channel_url": "https://www.youtube.com/@프리스토리지",
     "threads_url": "https://www.threads.com/@freestorage_kr",
@@ -6514,7 +6526,7 @@
     "deals_url": "https://apthink-cyber.github.io/deals/",
     "partners_id": "AF5328756",
     "target": 150000,
-    "generated_at": "2027-01-02T19:58:00+09:00"
+    "generated_at": "2027-01-02T22:15:00+09:00"
   },
   "benchmark": {
     "title": "살림·절약·생활꿀팁 TOP 100 벤치마킹",
@@ -13759,6 +13771,6 @@
       ]
     }
   },
-  "updated_at": "2027-01-01 17:57 KST",
+  "updated_at": "2027-01-02 22:15 KST",
   "generated_at": "2027-01-02T14:48:30+09:00"
 }
