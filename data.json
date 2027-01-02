@@ -1,6 +1,18 @@
 {
   "shorts": [
     {
+      "id": "RuPFYoTT8t0",
+      "title": "다이소 겨울 빨래·제습 꿀템의 진실ㄷㄷ…4개 다 해도 10,000원, 리뷰 5,190개",
+      "kind": "issue",
+      "url": "https://youtube.com/shorts/RuPFYoTT8t0",
+      "published": "2027-01-02T08:45:06+00:00",
+      "date_kst": "2027-01-02",
+      "slot": "17:30",
+      "approx": true,
+      "instagram_url": "",
+      "threads_url": ""
+    },
+    {
       "id": "Pxe1KZlFhkM",
       "title": "수도꼭지 조금 트면 동파 예방? 영하 10도 45초·더 추우면 33초…뜨거운 물 붓지 마세요",
       "kind": "issue",
@@ -935,11 +947,11 @@
         "ig": "17:42"
       },
       "yt": {
-        "done": false,
-        "url": null,
-        "title": null,
+        "done": true,
+        "url": "https://youtube.com/shorts/RuPFYoTT8t0",
+        "title": "다이소 겨울 빨래·제습 꿀템의 진실ㄷㄷ…4개 다 해도 10,000원, 리뷰 5,190개",
         "ep": null,
-        "id": null
+        "id": "RuPFYoTT8t0"
       },
       "th": {
         "done": false,
@@ -1008,11 +1020,11 @@
       "date": "2027-01-02",
       "weekday": "토",
       "is_today": true,
-      "yt_done": 3,
+      "yt_done": 4,
       "th_done": 0,
       "ig_done": 3,
       "complete_slots": 0,
-      "missing": 12,
+      "missing": 11,
       "slots": [
         {
           "slot": "07:30",
@@ -1103,11 +1115,11 @@
             "ig": "17:42"
           },
           "yt": {
-            "done": false,
-            "url": null,
-            "title": null,
+            "done": true,
+            "url": "https://youtube.com/shorts/RuPFYoTT8t0",
+            "title": "다이소 겨울 빨래·제습 꿀템의 진실ㄷㄷ…4개 다 해도 10,000원, 리뷰 5,190개",
             "ep": null,
-            "id": null
+            "id": "RuPFYoTT8t0"
           },
           "th": {
             "done": false,
@@ -6459,19 +6471,19 @@
     "source": "사용자 캡처(12-19, ~12/18 집계)"
   },
   "summary": {
-    "shorts_total": 69,
-    "shorts_issue": 47,
+    "shorts_total": 70,
+    "shorts_issue": 48,
     "shorts_coupang": 22,
     "th_total": 86,
     "ig_total": 103,
     "today": "2027-01-02",
-    "today_yt": 3,
+    "today_yt": 4,
     "today_th": 0,
     "today_ig": 3,
     "deals_count": 55,
     "deals_latest": 55,
     "deals_updated": "2027-01-02",
-    "last_published": "2027-01-02T05:42:45+00:00",
+    "last_published": "2027-01-02T08:45:06+00:00",
     "channel": "프리스토리지",
     "channel_url": "https://www.youtube.com/@프리스토리지",
     "threads_url": "https://www.threads.com/@freestorage_kr",
@@ -6479,7 +6491,7 @@
     "deals_url": "https://apthink-cyber.github.io/deals/",
     "partners_id": "AF5328756",
     "target": 150000,
-    "generated_at": "2027-01-02T14:47:00+09:00"
+    "generated_at": "2027-01-02T17:50:00+09:00"
   },
   "benchmark": {
     "title": "살림·절약·생활꿀팁 TOP 100 벤치마킹",
