@@ -1677,7 +1677,7 @@
       <div class="meter">
         <span class="meter-k">오늘 3채널</span>
         <b id="mToday">0<small>회</small></b>
-        <span class="meter-s" id="mTodaySub">YT 0 · TH 0 · IG 0</span>
+        <span class="meter-s" id="mTodaySub">YT 0 · IG 0</span>
       </div>
       <div class="meter">
         <span class="meter-k">Deals 상품</span>
@@ -1746,7 +1746,7 @@
       <div class="matrix-box">
         <div class="matrix-head">
           <h2>3채널 발행 현황<span class="mx-badge" id="mxTodayBadge">오늘</span></h2>
-          <span id="mxDate">YT · TH · IG</span>
+          <span id="mxDate">YT · IG</span>
         </div>
         <div class="mx-nav">
           <button class="mx-arrow" id="mxPrev" type="button" aria-label="이전 날">◀</button>
@@ -1877,7 +1877,6 @@
 
       <div class="chips" style="padding:2px 0 0">
         <a class="chip" href="https://www.youtube.com/@프리스토리지" target="_blank" rel="noopener">YouTube ↗</a>
-        <a class="chip" href="https://www.threads.com/@freestorage_kr" target="_blank" rel="noopener">Threads ↗</a>
         <a class="chip" href="https://www.instagram.com/freestorage_kr/" target="_blank" rel="noopener">Instagram ↗</a>
         <a class="chip" href="https://apthink-cyber.github.io/deals/" target="_blank" rel="noopener">deals ↗</a>
         <a class="chip" href="https://partners.coupang.com/" target="_blank" rel="noopener">파트너스 ↗</a>
@@ -1888,7 +1887,6 @@
       <div class="bench-chseg" id="benchChannelTabs" role="tablist" aria-label="벤치마킹 채널 선택">
         <button type="button" class="bench-chbtn" data-ch="youtube" data-label="YouTube" role="tab" aria-pressed="true">YouTube <b>100</b></button>
         <button type="button" class="bench-chbtn" data-ch="instagram" data-label="Instagram" role="tab" aria-pressed="false">Instagram <b>100</b></button>
-        <button type="button" class="bench-chbtn" data-ch="threads" data-label="Threads" role="tab" aria-pressed="false">Threads <b>62</b></button>
       </div>
       <div class="bench-hero">
         <div class="bench-kpis" id="benchKpis"></div>
@@ -2148,10 +2146,10 @@
     var m = (DATA && DATA.today_matrix) || [];
     if (!m.length) return [];
     var date = s.today || todayKst();
-    var y = s.today_yt || 0, t = s.today_th || 0, i = s.today_ig || 0;
+    var y = s.today_yt || 0, i = s.today_ig || 0;
     return [{
       date: date, weekday: weekdayOf(date), is_today: date === todayKst(),
-      yt_done: y, th_done: t, ig_done: i, missing: 18 - (y + t + i), slots: m
+      yt_done: y, th_done: 0, ig_done: i, missing: 12 - (y + i), slots: m
     }];
   }
 
@@ -2164,11 +2162,11 @@
         var due = parseInt(p[0], 10) * 60 + parseInt(p[1], 10) + 25;
         if (due > cur) continue;
         var m = slots[i];
-        if (!(m.yt && m.yt.done) || !(m.th && m.th.done) || !(m.ig && m.ig.done)) return true;
+        if (!(m.yt && m.yt.done) || !(m.ig && m.ig.done)) return true;
       }
       return false;
     }
-    return (entry.yt_done + entry.th_done + entry.ig_done) < 18;
+    return (entry.yt_done + entry.ig_done) < 12;
   }
 
   function shiftMx(delta) {
@@ -2213,7 +2211,7 @@
     var today = todayKst();
 
     if ($("#mxDate")) {
-      $("#mxDate").textContent = "YT " + (day.yt_done || 0) + "/6 · TH " + (day.th_done || 0) + "/6 · IG " + (day.ig_done || 0) + "/6";
+      $("#mxDate").textContent = "YT " + (day.yt_done || 0) + "/6 · IG " + (day.ig_done || 0) + "/6";
     }
     if ($("#mxCurDate")) $("#mxCurDate").textContent = day.date.slice(5) + " (" + (day.weekday || weekdayOf(day.date)) + ")";
     if ($("#mxCurRel")) {
@@ -2261,7 +2259,7 @@
       }
       el.innerHTML =
         '<div class="mx-top"><b>' + esc(m.slot) + "</b><span>" + esc(m.kindLabel || (m.kind === "coupang" ? "쿠팡" : "이슈")) + "</span></div>" +
-        '<div class="mx-pills">' + pill("yt", "YT", m.yt) + pill("th", "TH", m.th) + pill("ig", "IG", m.ig) + "</div>";
+        '<div class="mx-pills">' + pill("yt", "YT", m.yt) + pill("ig", "IG", m.ig) + "</div>";
       box.appendChild(el);
     });
 
@@ -2280,9 +2278,9 @@
     $("#mDeals").textContent = s.deals_count != null ? nf.format(s.deals_count) : "–";
     $("#mDealsSub").textContent = s.deals_latest ? ("최신 #" + s.deals_latest + (s.deals_updated ? " · " + s.deals_updated.slice(5) : "")) : "";
 
-    var ty = s.today_yt || 0, tt = s.today_th || 0, ti = s.today_ig || 0;
+    var ty = s.today_yt || 0, ti = s.today_ig || 0;
     $("#mToday").innerHTML = ty + "<small>/6</small>";
-    $("#mTodaySub").textContent = "YT " + ty + " · TH " + tt + " · IG " + ti + " (누적 " + (s.shorts_total || 0) + ")";
+    $("#mTodaySub").textContent = "YT " + ty + " · IG " + ti + " (누적 " + (s.shorts_total || 0) + ")";
 
     var clicks = partnerVal(KEY.clicks, "clicks");
     var orders = partnerVal(KEY.orders, "orders");
@@ -2380,7 +2378,6 @@
       '<div class="cue-foot">' +
         '<div class="ch-links">' +
           '<a class="ch-btn yt" href="' + esc(s.link) + '" target="_blank" rel="noopener">YouTube ↗</a>' +
-          (s.threads_url ? '<a class="ch-btn th" href="' + esc(s.threads_url) + '" target="_blank" rel="noopener">Threads ↗</a>' : '<span class="ch-btn off">Threads –</span>') +
           (s.instagram_url ? '<a class="ch-btn ig" href="' + esc(s.instagram_url) + '" target="_blank" rel="noopener">Instagram ↗</a>' : '<span class="ch-btn off">Instagram –</span>') +
         "</div>" +
       "</div>" +
