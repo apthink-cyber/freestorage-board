@@ -9,7 +9,7 @@
       "date_kst": "2027-01-02",
       "slot": "14:30",
       "approx": true,
-      "instagram_url": "",
+      "instagram_url": "https://www.instagram.com/reel/DhrqNQkyiw1/",
       "threads_url": ""
     },
     {
@@ -920,8 +920,8 @@
         "url": null
       },
       "ig": {
-        "done": false,
-        "url": null
+        "done": true,
+        "url": "https://www.instagram.com/reel/DhrqNQkyiw1/"
       }
     },
     {
@@ -1010,9 +1010,9 @@
       "is_today": true,
       "yt_done": 3,
       "th_done": 0,
-      "ig_done": 2,
+      "ig_done": 3,
       "complete_slots": 0,
-      "missing": 13,
+      "missing": 12,
       "slots": [
         {
           "slot": "07:30",
@@ -1088,8 +1088,8 @@
             "url": null
           },
           "ig": {
-            "done": false,
-            "url": null
+            "done": true,
+            "url": "https://www.instagram.com/reel/DhrqNQkyiw1/"
           }
         },
         {
@@ -6463,11 +6463,11 @@
     "shorts_issue": 47,
     "shorts_coupang": 22,
     "th_total": 86,
-    "ig_total": 102,
+    "ig_total": 103,
     "today": "2027-01-02",
     "today_yt": 3,
     "today_th": 0,
-    "today_ig": 2,
+    "today_ig": 3,
     "deals_count": 55,
     "deals_latest": 55,
     "deals_updated": "2027-01-02",
@@ -13725,5 +13725,5 @@
     }
   },
   "updated_at": "2027-01-01 17:57 KST",
-  "generated_at": "2027-01-02T11:24:30+09:00"
+  "generated_at": "2027-01-02T14:48:30+09:00"
 }
