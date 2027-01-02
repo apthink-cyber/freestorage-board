@@ -1,15 +1,15 @@
 {
-  "updated_at": "2027-01-01 16:30 KST",
+  "updated_at": "2027-01-02T16:05:00+09:00",
   "summary": {
     "coupang_clicks": null,
     "coupang_orders": null,
     "approval_target_krw": 150000,
-    "deals_count": 54,
-    "total_runs": 20,
-    "deployed_count": 12,
+    "deals_count": 55,
+    "total_runs": 21,
+    "deployed_count": 13,
     "draft_count": 7,
     "paused_count": 1,
-    "stats_as_of": "파트너스 클릭·구매·전환율은 운영정책에 따라 비공개(−) 처리 · deals·실행 로그는 2027-01-01 기준"
+    "stats_as_of": "파트너스 클릭·구매·전환율은 운영정책에 따라 비공개(−) 처리 · deals·실행 로그는 2027-01-02 기준"
   },
   "core_principles": [
     {
@@ -79,6 +79,30 @@
   ],
   "runs": [
     {
+      "id": 21,
+      "time": "2027-01-02 16:05",
+      "mode": "일일",
+      "status": "배포 완료",
+      "category": "상품·UX",
+      "title": "쿠파스 진통제형·객단가 전략 벤치마킹 + deals 카테고리 칩 개수·정렬·최신 #번호 자동화",
+      "idea": "저단가(5~6천 원)보다 진통제형×1~3만 원대 객단가가 누적 판매 15만 원 달성에 유리하고, deals 필터 칩은 상품 많은 순+개수 표시와 최신 #번호 자동 반영으로 이탈을 줄임",
+      "benchmark": "affirun.com M4(State of 쿠파스 Reels 2026) · startbucks.co.kr 객단가·수수료 전략 · uup.kr 릴스 공식",
+      "action": "deals/index.html 카테고리 칩 개수 표시·많은 순 정렬 + 검색창 예시 newestId() 자동 동기화 배포(417a0a2). 오늘 19:30 #56 후보로 코멧 에어프라이어 종이호일 대형 23cm 150매(6,990원·69일 최저가·7404855707) 재검증 적재",
+      "impact": "방문자가 주력 살림 카테고리(생활·가전 18·주방·생활 12)부터 바로 진입하고, 새 영상 발행 때마다 검색 안내 번호(#55→#56)가 수동 수정 없이 자동 갱신됨",
+      "commit": "417a0a2",
+      "artifact": "deals/index.html",
+      "links": [
+        {
+          "label": "deals 사이트",
+          "url": "https://apthink-cyber.github.io/deals/"
+        },
+        {
+          "label": "커밋 417a0a2",
+          "url": "https://github.com/apthink-cyber/deals/commit/417a0a2"
+        }
+      ]
+    },
+    {
       "id": 20,
       "time": "2027-01-01 16:30",
       "mode": "주간",
@@ -92,8 +116,14 @@
       "commit": "c89c38c",
       "artifact": "deals/products.json",
       "links": [
-        { "label": "deals 사이트", "url": "https://apthink-cyber.github.io/deals/" },
-        { "label": "커밋 c89c38c", "url": "https://github.com/apthink-cyber/deals/commit/c89c38c" }
+        {
+          "label": "deals 사이트",
+          "url": "https://apthink-cyber.github.io/deals/"
+        },
+        {
+          "label": "커밋 c89c38c",
+          "url": "https://github.com/apthink-cyber/deals/commit/c89c38c"
+        }
       ]
     },
     {
@@ -110,8 +140,14 @@
       "commit": "c6a7c2b",
       "artifact": "deals/index.html",
       "links": [
-        { "label": "deals 사이트", "url": "https://apthink-cyber.github.io/deals/" },
-        { "label": "커밋 c6a7c2b", "url": "https://github.com/apthink-cyber/deals/commit/c6a7c2b" }
+        {
+          "label": "deals 사이트",
+          "url": "https://apthink-cyber.github.io/deals/"
+        },
+        {
+          "label": "커밋 c6a7c2b",
+          "url": "https://github.com/apthink-cyber/deals/commit/c6a7c2b"
+        }
       ]
     },
     {
@@ -128,8 +164,14 @@
       "commit": "571946d",
       "artifact": "deals/index.html",
       "links": [
-        { "label": "deals 사이트", "url": "https://apthink-cyber.github.io/deals/" },
-        { "label": "커밋 571946d", "url": "https://github.com/apthink-cyber/deals/commit/571946d" }
+        {
+          "label": "deals 사이트",
+          "url": "https://apthink-cyber.github.io/deals/"
+        },
+        {
+          "label": "커밋 571946d",
+          "url": "https://github.com/apthink-cyber/deals/commit/571946d"
+        }
       ]
     },
     {
@@ -146,8 +188,14 @@
       "commit": "1607e64",
       "artifact": "deals/index.html",
       "links": [
-        { "label": "딥링크 예시(#54)", "url": "https://apthink-cyber.github.io/deals/#54" },
-        { "label": "커밋 1607e64", "url": "https://github.com/apthink-cyber/deals/commit/1607e64" }
+        {
+          "label": "딥링크 예시(#54)",
+          "url": "https://apthink-cyber.github.io/deals/#54"
+        },
+        {
+          "label": "커밋 1607e64",
+          "url": "https://github.com/apthink-cyber/deals/commit/1607e64"
+        }
       ]
     },
     {
@@ -164,8 +212,14 @@
       "commit": "228b1cd",
       "artifact": "deals/index.html",
       "links": [
-        { "label": "deals 사이트", "url": "https://apthink-cyber.github.io/deals/" },
-        { "label": "커밋 228b1cd", "url": "https://github.com/apthink-cyber/deals/commit/228b1cd" }
+        {
+          "label": "deals 사이트",
+          "url": "https://apthink-cyber.github.io/deals/"
+        },
+        {
+          "label": "커밋 228b1cd",
+          "url": "https://github.com/apthink-cyber/deals/commit/228b1cd"
+        }
       ]
     },
     {
@@ -182,8 +236,14 @@
       "commit": "15ee02c",
       "artifact": "deals/index.html",
       "links": [
-        { "label": "deals 사이트", "url": "https://apthink-cyber.github.io/deals/" },
-        { "label": "커밋 15ee02c", "url": "https://github.com/apthink-cyber/deals/commit/15ee02c" }
+        {
+          "label": "deals 사이트",
+          "url": "https://apthink-cyber.github.io/deals/"
+        },
+        {
+          "label": "커밋 15ee02c",
+          "url": "https://github.com/apthink-cyber/deals/commit/15ee02c"
+        }
       ]
     },
     {
@@ -200,7 +260,10 @@
       "commit": "fbea5df",
       "artifact": "deals/index.html, deals/products.json",
       "links": [
-        { "label": "deals 사이트", "url": "https://apthink-cyber.github.io/deals/" }
+        {
+          "label": "deals 사이트",
+          "url": "https://apthink-cyber.github.io/deals/"
+        }
       ]
     },
     {
@@ -217,7 +280,10 @@
       "commit": "",
       "artifact": "work/monetization/run13_kmong_pricing_benchmark.md",
       "links": [
-        { "label": "크몽 비교 초안", "url": "https://apthink-cyber.github.io/freestorage-board/monetization/compare.html" }
+        {
+          "label": "크몽 비교 초안",
+          "url": "https://apthink-cyber.github.io/freestorage-board/monetization/compare.html"
+        }
       ]
     },
     {
@@ -234,8 +300,14 @@
       "commit": "6c2db57",
       "artifact": "deals/index.html",
       "links": [
-        { "label": "deals 바로가기", "url": "https://apthink-cyber.github.io/deals/" },
-        { "label": "커밋 6c2db57", "url": "https://github.com/apthink-cyber/deals/commit/6c2db57" }
+        {
+          "label": "deals 바로가기",
+          "url": "https://apthink-cyber.github.io/deals/"
+        },
+        {
+          "label": "커밋 6c2db57",
+          "url": "https://github.com/apthink-cyber/deals/commit/6c2db57"
+        }
       ]
     },
     {
@@ -252,8 +324,14 @@
       "commit": "65a0821",
       "artifact": "deals/index.html",
       "links": [
-        { "label": "deals 바로가기", "url": "https://apthink-cyber.github.io/deals/" },
-        { "label": "커밋 65a0821", "url": "https://github.com/apthink-cyber/deals/commit/65a0821" }
+        {
+          "label": "deals 바로가기",
+          "url": "https://apthink-cyber.github.io/deals/"
+        },
+        {
+          "label": "커밋 65a0821",
+          "url": "https://github.com/apthink-cyber/deals/commit/65a0821"
+        }
       ]
     },
     {
@@ -270,8 +348,14 @@
       "commit": "e30dff5",
       "artifact": "freestorage-board-repo/monetization/compare.html",
       "links": [
-        { "label": "트랙 A·C 비교 초안", "url": "./compare.html" },
-        { "label": "커밋 e30dff5", "url": "https://github.com/apthink-cyber/freestorage-board/commit/e30dff5" }
+        {
+          "label": "트랙 A·C 비교 초안",
+          "url": "./compare.html"
+        },
+        {
+          "label": "커밋 e30dff5",
+          "url": "https://github.com/apthink-cyber/freestorage-board/commit/e30dff5"
+        }
       ]
     },
     {
@@ -288,8 +372,14 @@
       "commit": "",
       "artifact": "work/monetization/run09_market_briefing_business.md",
       "links": [
-        { "label": "시황 대시보드", "url": "https://apthink-cyber.github.io/market-briefing/" },
-        { "label": "BTC 대시보드", "url": "https://apthink-cyber.github.io/btc-cycle-dashboard/" }
+        {
+          "label": "시황 대시보드",
+          "url": "https://apthink-cyber.github.io/market-briefing/"
+        },
+        {
+          "label": "BTC 대시보드",
+          "url": "https://apthink-cyber.github.io/btc-cycle-dashboard/"
+        }
       ]
     },
     {
@@ -321,8 +411,14 @@
       "commit": "",
       "artifact": "work/monetization/run07_conversion_data_and_ep55_tweak.md",
       "links": [
-        { "label": "affirun 가이드", "url": "https://affirun.com/guide/text/m4" },
-        { "label": "chedlab 가이드", "url": "https://chedlab.org/guides/coupang-partners-shorts" }
+        {
+          "label": "affirun 가이드",
+          "url": "https://affirun.com/guide/text/m4"
+        },
+        {
+          "label": "chedlab 가이드",
+          "url": "https://chedlab.org/guides/coupang-partners-shorts"
+        }
       ]
     },
     {
@@ -339,7 +435,10 @@
       "commit": "",
       "artifact": "work/monetization/run06_dual_affiliate_playbook.md",
       "links": [
-        { "label": "네이버 운영정책", "url": "https://brandconnect.naver.com/service/policy/affiliate/creator" }
+        {
+          "label": "네이버 운영정책",
+          "url": "https://brandconnect.naver.com/service/policy/affiliate/creator"
+        }
       ]
     },
     {
@@ -371,8 +470,14 @@
       "commit": "9c9e51b",
       "artifact": "deals/index.html",
       "links": [
-        { "label": "deals 라이브", "url": "https://apthink-cyber.github.io/deals/" },
-        { "label": "커밋 9c9e51b", "url": "https://github.com/apthink-cyber/deals/commit/9c9e51b" }
+        {
+          "label": "deals 라이브",
+          "url": "https://apthink-cyber.github.io/deals/"
+        },
+        {
+          "label": "커밋 9c9e51b",
+          "url": "https://github.com/apthink-cyber/deals/commit/9c9e51b"
+        }
       ]
     },
     {
@@ -389,7 +494,10 @@
       "commit": "",
       "artifact": "work/monetization/run03_naver_connect_and_pb_pool.md",
       "links": [
-        { "label": "브랜드커넥트", "url": "https://brandconnect.naver.com/" }
+        {
+          "label": "브랜드커넥트",
+          "url": "https://brandconnect.naver.com/"
+        }
       ]
     },
     {
@@ -406,8 +514,14 @@
       "commit": "896c756",
       "artifact": "deals/index.html",
       "links": [
-        { "label": "deals 라이브", "url": "https://apthink-cyber.github.io/deals/" },
-        { "label": "커밋 896c756", "url": "https://github.com/apthink-cyber/deals/commit/896c756" }
+        {
+          "label": "deals 라이브",
+          "url": "https://apthink-cyber.github.io/deals/"
+        },
+        {
+          "label": "커밋 896c756",
+          "url": "https://github.com/apthink-cyber/deals/commit/896c756"
+        }
       ]
     },
     {
