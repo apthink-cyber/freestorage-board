@@ -986,9 +986,9 @@
       "is_today": true,
       "yt_done": 1,
       "th_done": 0,
-      "ig_done": 0,
+      "ig_done": 1,
       "complete_slots": 0,
-      "missing": 17,
+      "missing": 16,
       "slots": [
         {
           "slot": "07:30",
@@ -1012,8 +1012,8 @@
             "url": null
           },
           "ig": {
-            "done": false,
-            "url": null
+            "done": true,
+            "url": "https://www.instagram.com/p/Dhq68k_BPZ2/"
           }
         },
         {
@@ -1152,11 +1152,11 @@
       "date": "2027-01-01",
       "weekday": "금",
       "is_today": false,
-      "yt_done": 4,
+      "yt_done": 6,
       "th_done": 0,
-      "ig_done": 3,
+      "ig_done": 6,
       "complete_slots": 0,
-      "missing": 17,
+      "missing": 6,
       "slots": [
         {
           "slot": "07:30",
@@ -1285,7 +1285,7 @@
           },
           "ig": {
             "done": true,
-            "url": "https://www.instagram.com/reel/Dhq0ozhutgR/"
+            "url": "https://www.instagram.com/reel/Dhq1FT_ujxd/"
           }
         },
         {
@@ -1311,7 +1311,7 @@
           },
           "ig": {
             "done": true,
-            "url": "https://www.instagram.com/reel/Dhq1FT_ujxd/"
+            "url": "https://www.instagram.com/reel/Dhq0ozhutgR/"
           }
         }
       ]
@@ -6455,7 +6455,7 @@
     "deals_url": "https://apthink-cyber.github.io/deals/",
     "partners_id": "AF5328756",
     "target": 150000,
-    "generated_at": "2027-01-02T08:02:30+09:00"
+    "generated_at": "2027-01-02T09:50:30+09:00"
   },
   "benchmark": {
     "title": "살림·절약·생활꿀팁 TOP 100 벤치마킹",
